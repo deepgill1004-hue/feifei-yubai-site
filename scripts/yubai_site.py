@@ -1191,7 +1191,9 @@ CANON_RE = re.compile(r'<link\s+rel="canonical"')
 AEO_RE = re.compile(r"\s*<!--yubai:aeo-->.*?<!--/yubai:aeo-->", re.S)
 POS_RE = re.compile(r"\s*<!--yubai:pos-->.*?<!--/yubai:pos-->", re.S)
 
-AUTHOR_BIO = "專注大健康與自費醫美，護理師、心臟醫材、醫美營運出身。內容僅供衛教與消費判斷參考，不取代醫師診療。"
+# 2026-11-29（凱菲點「四條都加，現在改」）：作者欄寫清楚經歷。年資用首頁她 11/24 選定那一版字卡上的（HERO_A）。
+AUTHOR_BIO = ("蘇菲，前醫學中心護理師 5 年、心臟醫材 10 年，之後擔任醫美診所營運總監，現在專寫大健康與自費醫美的判斷。"
+              "內容僅供衛教與消費判斷參考，不取代醫師診療。")
 
 # 沒有 meta description 的固定頁（主題頁優先用自己的 og:description）
 PAGE_DESC = {
