@@ -947,6 +947,19 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
     </div>
   </section>
 
+  <section class="journal" aria-labelledby="help-t">
+    <div class="hwrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow reveal">After Trouble</p>
+          <h2 id="help-t" class="reveal" style="--d:80ms">已經出事了，先做這幾件事。</h2>
+        </div>
+      </div>
+      <p class="reveal" style="--d:120ms">做醫美出了問題，或在醫美診所上班遇到勞資爭議：先留證據、先知道官方管道。</p>
+      <div class="center reveal"><a class="btn btn-s" href="help.html">看兩種情況各自怎麼開始</a></div>
+    </div>
+  </section>
+
   <section class="band" aria-labelledby="band-t">
     <div class="band-bg par" data-depth="0.10"><img src="{h("hero-plum")}" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></div>
     <div class="hwrap">
@@ -1168,7 +1181,7 @@ def render_llms_txt(repo: Path, extra: dict[str, str] | None = None) -> str:
     out.append(f"- [YouTube 頻道]({YT_CHANNEL}): {BRAND}短影片，每支只講一個判斷題")
     out.append(f"- [Instagram @sophie.beautylab]({IG_URL}): {BRAND}的 Instagram，拆解醫美儀器與療程")
     section("好物清單", [repo / "picks.html"] + sorted((repo / "picks").glob("*.html")))
-    section("關於", [repo / "about.html", repo / "faq.html", repo / "consult.html", repo / "letters" / "index.html"])
+    section("關於", [repo / "about.html", repo / "faq.html", repo / "consult.html", repo / "help.html", repo / "letters" / "index.html"])
     out += [f"- [RSS 訂閱]({SITE_URL}/feed.xml): 文章更新的 RSS feed",
             f"- [Sitemap]({SITE_URL}/sitemap.xml): 全站網址清單", ""]
     return "\n".join(out)
@@ -1200,6 +1213,7 @@ PAGE_DESC = {
     "about.html": "蘇菲餘白不是診所官網，也不是療程銷售頁，而是醫美判斷力網站：把療程原理、諮詢流程、常見話術、風險與預算拆開，讓你知道下一步該問什麼。",
     "treatments.html": "鳳凰電波、音波拉提、玻尿酸、肉毒、水光五個療程主題：每個都從常見誤解開始拆，先問它改善什麼、誰容易失望、諮詢時該問什麼。",
     "faq.html": "蘇菲餘白常見問題：網站定位、諮詢界線、諮詢前要準備什麼，以及療程資訊很多時怎麼不被話術帶走。真正的治療仍需合格醫師面診評估。",
+    "help.html": "做醫美出了問題，或在醫美診所上班遇到勞資爭議：兩種情況分開，各自先留什麼證據、從哪裡開始。整理服務由餘白小舖提供，不是律師或醫師的個案意見。",
     "consult.html": "諮詢前先整理四件事：真正困擾、療程期待、風險與限制、診間問句，另附傳訊息前可以先準備的照片與資料清單。",
 }
 

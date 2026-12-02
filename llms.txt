@@ -198,6 +198,7 @@
 - [關於蘇菲](https://sophieyubai.com/about.html): 關於蘇菲餘白：用醫療、醫材銷售與醫美營運經驗，整理療程判斷、診所諮詢與醫美消費問題。
 - [FAQ](https://sophieyubai.com/faq.html): 蘇菲餘白常見問題：是否提供醫療診斷、如何使用網站內容、諮詢前該準備什麼、療程資訊如何判斷。
 - [諮詢整理](https://sophieyubai.com/consult.html): 蘇菲餘白協助整理醫美諮詢前的問題、療程期待、風險與預算判斷，讓你帶著清楚問題進診間。
+- [出事之後，先做這幾件事](https://sophieyubai.com/help.html): 做醫美出了問題，或在醫美診所上班遇到勞資爭議：兩種情況分開，各自先留什麼證據、從哪裡開始。整理服務由餘白小舖提供，不是律師或醫師的個案意見。
 - [《蘇菲餘白》文章｜醫美判斷力筆記](https://sophieyubai.com/letters/index.html): 蘇菲餘白文章庫：每篇只拆一個醫美判斷題，從療程、預算、風險到診所話術，幫你把問題問對。
 - [RSS 訂閱](https://sophieyubai.com/feed.xml): 文章更新的 RSS feed
 - [Sitemap](https://sophieyubai.com/sitemap.xml): 全站網址清單
