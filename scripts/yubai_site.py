@@ -38,7 +38,7 @@ BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
 POSITIONING = ("蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，"
                "把複雜的健康與療程資訊翻成一般人看得懂的判斷。")
-ASSET_VER = "20261026c"
+ASSET_VER = "20261202a"
 FOOTER_NOTE = "內容僅供衛教與消費判斷參考，不取代醫師診療或個別法律意見。"
 # 文章列表的主題篩選鈕：（顯示文字, 關鍵字以 | 分隔，比對標題＋摘要）
 CHIPS = [
@@ -72,6 +72,14 @@ LINE_FAB = ('<a class="y-line-fab" href="' + LINE_URL + '" rel="noopener" aria-l
 
 # ---------------------------------------------------------------- 共用區塊
 
+# Google「最愛」按鈕（2026-12-02 凱菲看過示意圖說照做）：官方做法＝頁首載入一行、要放的地方一個標籤；
+# 按鈕上的字由 Google 照讀者語言給。官方文件 developers.google.com/search/docs/appearance/favorites
+FAV_SCRIPT = '<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>'
+FAV_ROW = ('<div class="y-fav"><span>想在 Google 搜尋優先看到蘇菲餘白？</span>'
+           '<div google-add-preferred-source-btn data-lang="zh-TW"></div></div>')
+FAV_RE = re.compile(r"\s*<!--yubai:fav-->.*?<!--/yubai:fav-->", re.S)
+
+
 def head_block(p: str, home: bool = False) -> str:
     css = (f'<link rel="stylesheet" href="{p}assets/yubai.css?v={ASSET_VER}" />'
            f'<link rel="stylesheet" href="{p}assets/yubai-home.css?v={HOME_VER}" />' if home else
@@ -80,7 +88,7 @@ def head_block(p: str, home: bool = False) -> str:
     icons = (f'<link rel="icon" href="{p}favicon.ico" sizes="any" />'
              f'<link rel="icon" type="image/png" href="{p}assets/icon-512.png" />'
              f'<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png" />')
-    return f"<!--yubai:head-->\n    {icons}\n    {FONTS}\n    {css}\n    <!--/yubai:head-->"
+    return f"<!--yubai:head-->\n    {icons}\n    {FONTS}\n    {css}\n    {FAV_SCRIPT}\n    <!--/yubai:head-->"
 
 
 def header_block(p: str) -> str:
@@ -385,6 +393,12 @@ def theme_page(text: str, p: str, page_path: Path | None = None, make_webp: bool
             classes.append("y-dark-top")
         return f'<body class="{" ".join(classes)}">' if classes else "<body>"
     text = re.sub(r"<body[^>]*>", body_tag, text, count=1)
+    text = FAV_RE.sub("", text)
+    if page_path is not None and page_path.name == "about.html" and page_path.parent.name != "letters":
+        i = text.rfind("</main>")
+        if i != -1:
+            text = (text[:i] + '<!--yubai:fav--><section class="section"><div class="section-inner">'
+                    + FAV_ROW + "</div></section><!--/yubai:fav-->\n    " + text[i:])
     if page_path is not None:
         text = swap_webp(text, page_path.parent, make_webp)
         text = absolute_og(text, page_path)
@@ -957,6 +971,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
       </div>
       <p class="reveal" style="--d:120ms">做醫美出了問題，或在醫美診所上班遇到勞資爭議：先留證據、先知道官方管道。</p>
       <div class="center reveal"><a class="btn btn-s" href="help.html">看兩種情況各自怎麼開始</a></div>
+      <div class="center reveal">{FAV_ROW}</div>
     </div>
   </section>
 
@@ -1474,7 +1489,7 @@ def article_aeo_block(me: dict, metas: list[dict], with_cta: bool) -> str:
               + "</nav>")
     out = ('<!--yubai:aeo-->\n          '
            f'<aside class="y-author" aria-label="作者"><p class="y-author-name"><span>作者</span><a rel="author" href="../about.html">{BRAND}</a></p>'
-           f'<p>{AUTHOR_BIO}</p></aside>\n          '
+           f'<p>{AUTHOR_BIO}</p>{FAV_ROW}</aside>\n          '
            '<nav class="y-related" aria-label="延伸閱讀"><p class="y-h">延伸閱讀</p><ul>'
            + "".join(_li(f"./{a['file']}", a["title"], f"<small>No.{a['issue']}</small>") for a in rel)
            + f'</ul>{meta_line}</nav>\n          {pn}')

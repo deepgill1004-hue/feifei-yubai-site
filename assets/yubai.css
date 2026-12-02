@@ -282,6 +282,8 @@ h1 { color: var(--y-ink); font-weight: 900; letter-spacing: 0.02em; }
 .page-hero .y-position { margin-top: 16px; max-width: 640px; }
 .y-author { margin: 40px 0 8px; padding: 18px 22px; border-left: 3px solid var(--y-gold); background: var(--y-paper); font-size: 15px; line-height: 1.85; color: var(--y-muted); }
 .y-author p { margin: 0; }
+.y-fav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 14px; font-size: 14px; color: var(--y-muted); }
+.center > .y-fav { justify-content: center; }
 .y-author-name { margin-bottom: 4px !important; color: var(--y-ink); }
 .y-author-name span { margin-right: 10px; font-size: 12.5px; letter-spacing: 0.12em; color: var(--y-wine); }
 .y-author-name a { font-weight: 700; font-size: 17px; color: var(--y-ink); text-decoration: none; border-bottom: 1px solid var(--y-gold); }
