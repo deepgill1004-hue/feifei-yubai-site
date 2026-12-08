@@ -293,13 +293,16 @@ def article_ld(text: str, page_path: Path, site_root: Path) -> list[dict]:
     # 日期只用頁面自己已有的（article:published_time／檔名日期／頁面顯示日期＝article_meta 同一套）；
     # 都沒有就不放 datePublished，dateModified 退而用 sitemap.xml 的 lastmod，再沒有就整個不放，不編
     pub = meta["date"]
+    mod = _meta_content(text, "property", "article:modified_time")[:10]
+    lm = _sitemap_lastmod(site_root, url)
     if pub:
         obj["datePublished"] = ld_datetime(pub)
-        obj["dateModified"] = ld_datetime(pub)
+        best_mod = max((d for d in (pub, mod, lm) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d or "")), default=pub)
+        obj["dateModified"] = ld_datetime(best_mod)
     else:
-        lm = _sitemap_lastmod(site_root, url)
-        if lm:
-            obj["dateModified"] = ld_datetime(lm)
+        best_mod = max((d for d in (mod, lm) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d or "")), default="")
+        if best_mod:
+            obj["dateModified"] = ld_datetime(best_mod)
     img = _meta_content(text, "property", "og:image")
     if img:
         obj["image"] = img if img.startswith("http") else f"{SITE_URL}/{img.lstrip('./')}"
