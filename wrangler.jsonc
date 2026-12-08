@@ -1,11 +1,16 @@
 // sophieyubai.com：Cloudflare Workers 靜態網站（只有靜態檔，沒有 Worker 程式）
 // html_handling "none"：/xxx.html 照原網址回 200，不轉成不帶 .html（站上 canonical、sitemap 都是 .html）
 // _headers、_redirects 放在根目錄，Workers 會讀；.assetsignore 列出不上傳的檔
+// 自訂網域：sophieyubai.com、www.sophieyubai.com（www 由 Cloudflare Redirect Rule 301 到主網域）
 {
   "name": "sophieyubai-site",
   "compatibility_date": "2026-12-01",
-  "workers_dev": true,
+  "workers_dev": false,
   "preview_urls": false,
+  "routes": [
+    { "pattern": "sophieyubai.com", "custom_domain": true },
+    { "pattern": "www.sophieyubai.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./",
     "html_handling": "none",
