@@ -1,2 +1,14 @@
 /index.html / 301
 /letters/index.html /letters/ 301
+/ /index.html 200
+/letters/ /letters/index.html 200
+/letters /letters/ 301
+/about /about.html 301
+/consult /consult.html 301
+/faq /faq.html 301
+/treatments /treatments.html 301
+/videos /videos.html 301
+/picks /picks.html 301
+/privacy /privacy.html 301
+/help /help.html 301
+/checklist /checklist.html 301

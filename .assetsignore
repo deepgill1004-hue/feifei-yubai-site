@@ -1,0 +1,14 @@
+.git
+.github
+.gitignore
+.nojekyll
+.assetsignore
+wrangler.jsonc
+CNAME
+README.md
+vercel.json
+scripts
+data
+__pycache__
+_shot-*.png
+.edge-profile
