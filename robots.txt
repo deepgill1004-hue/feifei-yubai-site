@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# GEO / LLM index files
+# https://sophieyubai.com/llms.txt
+# https://sophieyubai.com/llms-full.txt
+
 Sitemap: https://sophieyubai.com/sitemap.xml

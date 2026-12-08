@@ -1,4 +1,8 @@
 {
   "cf_beacon_token": "",
-  "note": "Cloudflare Web Analytics（網站分析）的 token。Cloudflare 後台 Web Analytics → Add a site → sophieyubai.com → 選手動放 JS 代碼（不用改 DNS），代碼裡 data-cf-beacon 的 token 那串英數字填到上面。填好跑 apply-theme 兩次（第二次要 changed 0 files）、check 沒有 ERROR 再上線。留空＝不裝統計。"
+  "ga4_id": "",
+  "clarity_id": "",
+  "meta_pixel_id": "",
+  "gads_id": "",
+  "note": "全站訪客統計與泛流量再行銷設定（填哪幾個就自動啟用哪幾個，留空不裝）。cf_beacon_token＝Cloudflare Web Analytics token；ga4_id＝G-XXXXXXXXXX；clarity_id＝Microsoft Clarity Project ID；meta_pixel_id＝Meta Pixel 數字 ID；gads_id＝AW-XXXXXXXXXX。填好後執行 python -B scripts/yubai_site.py apply-theme 兩次（第二次應為 changed 0 files）並確認 check 0 errors 後推送。"
 }

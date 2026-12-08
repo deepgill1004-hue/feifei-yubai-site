@@ -2,9 +2,9 @@
 
 > 蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，把複雜的健康與療程資訊翻成一般人看得懂的判斷。網站以醫美判斷力為核心：蘇菲以醫療、護理、醫療器材銷售與醫美營運現場的長期觀察為底，把醫美療程原理、診所諮詢流程、常見話術、風險與預算拆開，讓消費者知道下一步該問什麼。這裡不做診斷，也不取代醫師；內容僅供衛教與消費判斷參考。
 
-網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。
+網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 170 篇文章索引見 https://sophieyubai.com/llms-full.txt。
 
-## 文章
+## 最新指標文章（前 20 篇／共 170 篇）
 
 - [吳紹琥改名吳芮醫師續看診，醫美前怎麼查醫師本名？](https://sophieyubai.com/letters/170-doctor-aesthetic-medicine-20261208.html): 打算做醫美的人，預約前先問醫師本名，到衛福部醫事查詢系統核對。經紀人汪曉虎指稱吳紹琥改用「吳芮醫師」宣傳。
 - [台中和平區衛生所猛健樂案是怎麼回事？](https://sophieyubai.com/letters/169-taichung-health-center-mounjaro-case-20261208.html): 和平區衛生所藥師、護理師涉嫌用衛生所名義訂猛健樂，轉賣給無處方者，案子還在偵查；有人私下賣針，先問哪位醫師開的處方。
@@ -26,164 +26,8 @@
 - [打猛健樂只吃得下幾口，會營養不良還是掉肌肉？](https://sophieyubai.com/letters/153-glp1-small-meals-muscle-loss-20261130.html): 用猛健樂吃得少，是藥讓你早飽；要顧的是那幾口有沒有蛋白質，連均衡都做不到就帶飲食紀錄問醫師。
 - [痘痘跟痘印先處理哪個？痘痘沒停，雷射只在追新痘印](https://sophieyubai.com/letters/152-acne-before-acne-scar-laser-20261127.html): 痘痘還在冒的人，先找皮膚科把新痘痘控制住，再處理痘印；痘印是顏色，痘疤是凹洞，兩種做法不同。
 - [週纖達13.7%、猛健樂20.2%，瘦越多越好嗎？](https://sophieyubai.com/letters/151-semaglutide-tirzepatide-weight-loss-goal-20261128.html): 差別在受體數量：週纖達作用一種腸泌素受體，猛健樂作用兩種；都是每週一針的處方藥，選哪種由醫師依體重與共病判斷。
-- [節食少吃，為什麼腰圍還是超過80公分？](https://sophieyubai.com/letters/150-diet-waist-over-80cm-20261128.html): 體重計和BMI看不出內臟脂肪，要量腰圍。男性超過90公分、女性超過80公分就要小心，飲食之外還要每週運動150分鐘。
-- [皮秒後保養品吸不進去，該擦厚一點還是避開痂皮？](https://sophieyubai.com/letters/149-picosecond-aftercare-skincare-scabs-20261126.html): 第一次打皮秒的人，不用擦更厚。痂皮沒掉前，雷射部位薄塗藥膏，乳液選低敏並先避開雷射點，痂掉後改顧防曬。
-- [減肥針副作用先就醫，誰得在30天內通報？](https://sophieyubai.com/letters/148-weight-loss-complications-20261125.html): 打減肥針後不舒服，先就醫查原因。醫師懷疑跟藥有關且情況嚴重，由醫療機構、藥局、藥商依限通報，你也能主動報。
-- [窮人猛健樂沙拉像打針嗎？針是72週減重20.9%](https://sophieyubai.com/letters/147-weight-loss-injection-20261126.html): 不能當成打針。沙拉是飲食調整；身體質量指數30以上，或27以上合併慢性病，才輪到醫師評估打針。
-- [先吃菜再吃肉，隔5分鐘才吃飯，血糖真的比較穩？](https://sophieyubai.com/letters/146-meal-order-blood-sugar-20261125.html): 有幫助。菜和肉先吃，隔五分鐘再吃飯，能幫忙控制餐後血糖；適合糖尿病友，但飯量照樣要算。先吃菜、再吃肉、最後吃飯，確實能讓餐後血糖比較穩，可是我常遇到的人只做對了一半。
-- [體重機量的體脂準嗎？最多少算約14.5個百分點](https://sophieyubai.com/letters/145-weight-loss-sophie-note-61e7e5-20261124.html): 家用體重機的體脂率和內臟脂肪等級只能看自己的趨勢，不能當診斷；要判斷內臟脂肪，拿皮尺量腰圍比較可靠。
-- [減脂天天吃鮪魚罐頭配海苔，鈉會超標嗎？](https://sophieyubai.com/letters/144-sophie-note-e133cb-20261124.html): 光看一罐判斷不了，要把一天所有包裝標示的鈉加起來算。成人每天不宜超過2400毫克，超過就換掉一部分，並開始量血壓。
-- [24歲第一次醫美先打肉毒？肉毒效果只撐4到6個月](https://sophieyubai.com/letters/143-botulinum-aesthetic-medicine-picosecond-20261123.html): 24歲皮膚還沒鬆，先看臉上要處理什麼：有斑看皮秒，痘疤毛孔看黃金微針，皺眉才有紋再談肉毒；沒有問題就先不做。
-- [鳳凰電波和美國音波差在哪？一個整片熱一個打單點](https://sophieyubai.com/letters/142-radiofrequency-ultrasound-lift-collagen-20261123.html): 電波整片加熱皮下膠原，適合想緊緻膚質的人；音波聚焦單點打肌肉腱膜層，適合想拉下顎線的人。你先問醫師機器是哪一種。
-- [瘦到第幾公斤該顧臉？整形外科先看臉頰有沒有凹？](https://sophieyubai.com/letters/141-doctor-surgery-20261120.html): 沒有固定的公斤數，告訴你瘦到那裡該開始顧臉。大量瘦下來、體重穩住的人，看到臉頰凹下去、下巴皮垂著，就該掛整形外科評估。
-- [雷射術後起水泡能弄破嗎？衛教單把它和傷口寫同一句](https://sophieyubai.com/letters/140-laser-recovery-doctor-20261122.html): 不能弄破。雷射術後起水泡，醫院衛教單要你別擠破、保持清潔乾燥、依醫囑擦藥並回診；結痂脫屑才是能等它自己掉的反應。
-- [嘴唇玻尿酸後人中看起來變短？上唇一變厚，視覺上就會覺得人中短了一截](https://sophieyubai.com/letters/139-hyaluronic-acid-recovery-surgery-20261121.html): 人中看起來變短，常是上唇變厚造成的視覺效果；玻尿酸不會縮短人中，唇部提拉手術才會。我遇過客人打完嘴唇玻尿酸，消腫後站在鏡子前，第一句話是：「我的人中是不是被打短了？
-- [掛對科別沒用，診間醫師只問你一句：飲食運動試過了嗎？5種核准減重藥全自費](https://sophieyubai.com/letters/138-weight-loss-doctor-medication-20261122.html): 不一定要掛新陳代謝科。官方資料只要求醫師專業評估後才能開立；臺灣的臨床指引則建議先試過飲食與運動，仍難達標才考慮用藥。
-- [PDRN唇膏擦完像打過玻尿酸，差在打進哪一層？](https://sophieyubai.com/letters/137-hyaluronic-acid-risk-clinic-20261121.html): 唇膏停在表面，卸妝就回原樣；玻尿酸是打進嘴唇的醫材，有打進血管的風險。只想今天好看，擦唇膏就夠。
-- [糖尿病藥拿來減重出事，藥害救濟賠不賠？關鍵在第8款](https://sophieyubai.com/letters/136-blood-sugar-glp1-weight-loss-medication-20261120.html): 不是一律不給。糖尿病藥減重屬於藥品說明書沒寫的用法，原則不救濟，但符合當時醫學原理與用藥適當性可例外。
-- [打GLP-1針一直吐，是胃排空變慢了嗎？](https://sophieyubai.com/letters/135-glp1-weight-loss-medication-blood-sugar-20261120.html): 用藥初期噁心嘔吐常見，少量多餐、吃六七分飽多能緩解；吐到喝水也留不住，或加量後才吐，回開藥醫師調整，別自己改劑量。
-- [60公斤每天要吃多少蛋白質？不是50，是66公克](https://sophieyubai.com/letters/134-doctor-sophie-note-5986eb-20261119.html): 體重60公斤的成年人，台灣國健署建議每天約吃66公克蛋白質；70歲以上約72公克。現在很多家庭的早餐桌上，是一碗稀飯配幾條醬瓜，長輩吃完還說自己吃得很飽。
-- [打腸泌素針前要查哪些？連家族甲狀腺髓質癌都要問？](https://sophieyubai.com/letters/133-blood-sugar-glp1-weight-loss-allergy-20261119.html): 想打的人都要先確認胰臟炎病史、家族甲狀腺髓質癌、腎功能和是否懷孕哺乳，有任一項就先讓新陳代謝科醫師評估再決定。
-- [找網紅對接人去南京整形出事，對接人要負責嗎？](https://sophieyubai.com/letters/132-recovery-doctor-surgery-20261118.html): 對接人會不會扛，看出發前白紙黑字談了什麼。想透過網紅仲介出國整形的人，先確認出事誰處理、修整誰付錢再出發。
-- [打瘦瘦針後一眼模糊卻不痛，要馬上看醫生嗎？](https://sophieyubai.com/letters/131-glp1-weight-loss-doctor-medication-20261117.html): 要。正在用瘦瘦針這類藥的人，只要一隻眼突然模糊、缺一塊或顏色變淡，就算完全不痛，也要立刻聯絡醫師並轉眼科。
-- [打猛健樂做胃鏡要停藥嗎？美國指引從停1週改成看風險](https://sophieyubai.com/letters/130-risk-glp1-weight-loss-doctor-20261118.html): 每週打一針的瘦瘦針，要做胃鏡或手術，先告訴麻醉醫師，停不停由醫師看你的風險決定，自己不要停。
-- [減脂餐四天瘦好幾公斤，是脂肪嗎？一週才0.5公斤](https://sophieyubai.com/letters/129-glp1-weight-loss-doctor-20261117.html): 四天掉好幾公斤，脂肪追不上這個速度。脂肪一週約掉0.5至1公斤，超過這個範圍，請帶著飲食紀錄回診問醫師或營養師。
-- [醫美診所手術房、更衣室能裝監視器嗎？](https://sophieyubai.com/letters/128-aesthetic-medicine-clinic-surgery-20261115.html): 公共空間可裝固定式鏡頭但要明顯公告；診間錄影須事前告知並簽書面同意；手術室原則禁止錄影，任何隱藏式鏡頭都可能觸法。
-- [去釜山打音波，探頭過了12個月還能用嗎？](https://sophieyubai.com/letters/127-ultrasound-lift-clinic-20261116.html): 打音波前要當場看探頭製造日期，原廠說出廠超過12個月就不該用；機器和探頭也要用原廠二維條碼核對。
-- [黑眼圈分三型，結構型塗再多眼霜有用嗎？](https://sophieyubai.com/letters/126-eye-bags-allergy-sunscreen-20261115.html): 黑眼圈分色素、血管、結構三型，結構型是眼袋與淚溝的陰影，不是皮膚變黑，保養品擦不掉。我常遇到這樣的客人：包包裡有三支眼霜，每一支都擦了半年，下眼皮的暗沉照樣在，最後問我是不是自己擦得不夠勤。
-- [慢慢瘦救不了你的臉嗎？每週只瘦0.5公斤，體重機也量不出太陽穴有沒有凹陷](https://sophieyubai.com/letters/125-glp1-weight-loss-doctor-20261113.html): 正在減重的人，就算每週只瘦0.5公斤，臉仍可能凹陷。每週在同樣光線下拍一張臉，看到太陽穴凹得更深，就回診告訴醫師。
-- [BMI正常但腰圍女80男90，也算肥胖嗎？](https://sophieyubai.com/letters/124-obesity-doctor-20261112.html): 成人BMI正常不代表過關，女性腰圍滿80公分、男性滿90公分就算肥胖；體重沒變的人更要看腰圍那一欄。
-- [牆上掛滿證書的醫師，就一定有資格幫你打針嗎？手術要專科，針劑光電看訓練證明](https://sophieyubai.com/letters/123-doctor-injection-surgery-20261111.html): 開刀要專科醫師加32小時手術訓練證明；打針、光電要一般醫學訓練加32小時處置訓練證明，不必然是專科醫師。
-- [口服版瘦瘦針為什麼有2到4%的人完全吸收不到？](https://sophieyubai.com/letters/122-glp1-weight-loss-doctor-injection-20261110.html): 口服和針劑是同一成分，口服要過腸胃，仿單寫明2到4%病人完全吸收不到；吃了沒反應的人，先對照空腹、半杯水、等三十分鐘。
-- [瘦瘦針嘔吐是胃輕癱嗎？68週內24.5%會吐](https://sophieyubai.com/letters/121-glp1-weight-loss-medication-doctor-20261109.html): 打瘦瘦針吐，多半是藥的常見反應，不等於胃輕癱，也不代表你的胃壞了；吐到連水都喝不下，或本來就有胃輕癱，要回診。
-- [30歲公費健檢要空腹嗎？吃了早餐才去，這趟就白跑](https://sophieyubai.com/letters/120-sophie-note-6ac147-20261108.html): 要空腹，帶健保IC卡到健保特約院所；30到39歲每5年公費1次，這次用掉，下次隔5年。大家都說公費健檢要等到40歲才輪得到，這句話只對了一半。
-- [痂還黏在臉上第5天，手別伸過去：雷射後痂皮可以自己摳掉嗎？](https://sophieyubai.com/letters/119-laser-recovery-sunscreen-20261108.html): 雷射後痂皮多在3到7天自己掉，痂還在別摳；出現異常分泌物、化膿，或紅腫過了該退的時間沒退，就回診。
-- [皮秒術後第三天脫皮，最想擦的那瓶玻尿酸精華液能擦嗎？術後一週內要避開的是酸類成分,玻尿酸本身不在禁用清單上](https://sophieyubai.com/letters/118-picosecond-recovery-hyaluronic-acid-20261109.html): 玻尿酸本身不禁用，但有痂或傷口先別擦；先看成分表有無酸類、酒精、香料，不確定就回診問。術後第三天最危險的動作，不是擦玻尿酸，而是沒翻過成分表，就把抽屜裡那瓶精華液抹上臉。
-- [流感新冠同打副作用加倍嗎？27.4%比27.6%](https://sophieyubai.com/letters/117-complications-vaccine-cdc-20261106.html): 不會加倍。以色列研究顯示，同打與只打新冠的全身症狀比例幾乎相同，疾管署建議符合資格的人，一手打流感疫苗、另一手打新冠。
-- [停打瘦瘦針怎麼不反彈？停藥後每月胖回來的速度，比靠飲食運動減重後停下來的人快近4倍](https://sophieyubai.com/letters/116-glp1-weight-loss-medication-doctor-20261105.html): 停藥後體重平均每月回升約0.4公斤，比靠飲食運動減重的人回升速度快近4倍。想穩住，停藥時間要跟醫師談，不要自己停。
-- [鳳凰電波探頭掃碼顯示正貨就合法嗎？真正算數的是政府許可證字號](https://sophieyubai.com/letters/115-radiofrequency-recovery-clinic-20261106.html): 掃碼驗的是廠商自己的系統，不是政府資料庫；診所沒給許可證字號，就先不要做電波，拿到後自行到食藥署查。
-- [新聞說健檢能換茶葉蛋，但官方連超商怎麼換都沒寫，目前只確定 12 月 1 日開放兌換](https://sophieyubai.com/letters/114-vaccine-sophie-note-0bf33e-20261104.html): 健康幣 12 月 1 日才開放兌換，要累積滿 1,000 幣才能換；超商步驟官方還沒公布，18 歲以上現在先綁定健康存摺。
-- [32歲做完公費健檢全部正常，下一次要等到37歲：心腎肝代謝整合檢查有哪些？](https://sophieyubai.com/letters/113-blood-sugar-doctor-20261104.html): 30歲起公費健檢就查得到血壓、血糖、血脂和肝腎指標，這是心腎肝代謝的入口，但單子上有一類檢查完全沒列，缺的部分再問醫師。
-- [皮秒打太頻繁皮膚會變薄反白嗎？怕的是白點](https://sophieyubai.com/letters/112-picosecond-laser-20261103.html): 台灣官方衛教沒寫皮秒會讓皮膚變薄，要防的是白點與打完膚色變深（色素沉澱）；白點改善通常要 1 至 2 年以上。
-- [剛下床量到的血壓先別信：天冷早上要坐滿五分鐘，哪一組數字才算數？](https://sophieyubai.com/letters/111-sophie-note-39a799-20261101.html): 天冷早上量血壓，要先靜坐五分鐘再量；剛下床就量到的那組數字，不要拿去判斷自己有沒有高血壓。
-- [打瘦瘦針又吃減肥藥會低血鈉？食藥署21件瘦瘦針不良反應通報裡，沒有一件是低血鈉](https://sophieyubai.com/letters/110-glp1-weight-loss-blood-sugar-doctor-20261031.html): 官方通報的症狀裡沒有低血鈉，風險出在除了瘦瘦針之外，自己另外加吃的減肥藥。正在打針的人，加任何藥之前先問開處方的醫師。
-- [雷射後要補擦防曬嗎？SPF 15比30只差3.4%，擦夠量、準時補擦才是重點](https://sophieyubai.com/letters/109-laser-sunscreen-recovery-20261022.html): 雷射後防曬看「有沒有擦夠、有沒有補擦」，SPF 30到50就夠；數字再高，多擋的只剩1.3個百分點。
-- [雷射後臉還紅著，可以擦防曬精華嗎？有傷口先別碰，沒傷口才輪得到它](https://sophieyubai.com/letters/108-laser-sunscreen-clinic-20261027.html): 皮膚有傷口或發炎先不擦；沒傷口就選 SPF30 以上、標示適用敏感肌或無香味的，出門前 30 分鐘擦，每 2 小時補一次。
-- [瘦瘦筆停藥後食慾變大怎麼控制？一年回升三分之二](https://sophieyubai.com/letters/107-medication-glp1-weight-loss-doctor-20261027.html): 停藥後體重一年內平均回升三分之二的減重量；食慾變大時，先回診告訴醫師，別自己硬撐,也別自己增減或更換藥物。
-- [眼袋手術心得寫「最後悔沒早做」？拆線那天還腫著，消腫要2到3週](https://sophieyubai.com/letters/106-eye-bags-surgery-recovery-20261025.html): 心得別只看「最後悔沒早點做」。臺大醫院說消腫要二至三週，動刀前先問醫師：脂肪是移除，還是轉位補淚溝？
-- [刷完卡收據只剩套組名？這三種療程排法我不買單](https://sophieyubai.com/letters/105-treatment-clinic-surgery-20261103.html): 診所說不出套組裡每個項目的收費與金額，就先不要付款；醫療法第 22 條要求收據載明項目及金額。
-- [肉毒抗藥性停多久會退？查不到數據，抗體不到1%](https://sophieyubai.com/letters/104-botulinum-injection-doctor-20261103.html): 停多久抗體才會退，查不到任何官方或文獻數字；覺得肉毒藥效變短的人，先回頭算一下，這次和上一次注射相隔是不是不到 3 個月。
-- [腰圍正常也中招？三酸甘油酯和血糖超標，能逆轉嗎？](https://sophieyubai.com/letters/103-blood-sugar-sophie-note-b7402c-20261102.html): 成人五項中有三項超標就算代謝症候群，腰圍正常也可能中；官方建議的逆轉方法，是調整飲食、規律運動，並且減輕體重。
-- [音波打完腫幾天？食藥署只寫腫脹是「短暫」的，沒有告訴你到底幾天會消](https://sophieyubai.com/letters/102-ultrasound-lift-advertising-clinic-20261102.html): 食藥署只說音波拉提後的腫是「短暫」，沒寫幾天；有併發症就及時回診，別自己猜天數。一個剛打完音波拉提的人，隔天早上照鏡子，覺得臉頰比平常厚了一圈，連笑一下都覺得臉頰又脹又緊。
-- [電波沒傷口、玻尿酸只是針孔，術後桑拿要等多久？](https://sophieyubai.com/letters/101-radiofrequency-hyaluronic-acid-recovery-20261101.html): 電波、玻尿酸、淨膚雷射術後，桑拿與三溫暖都要等七天；運動和化妝的等待時間依療程不同。一個週三做完電波的人，週六跟朋友約好去溫泉旅館，行李收好了，人已經站在旅館大廳。
-- [健檢全綠，為什麼還會中風？](https://sophieyubai.com/letters/100-doctor-risk-20261029.html): 健檢全綠不等於無中風風險。血壓 128 雖未標紅已超官方理想值；健檢不查頸動脈、心律、血管發炎，有危險因子要告訴醫師。
-- [水光裡加了肉毒，妳該問清楚這兩件事](https://sophieyubai.com/letters/099-skinbooster-microbotox-20261026.html): 水光裡加肉毒，是把微量肉毒打進真皮，想改善出油和毛孔。2024 年整合 10 篇研究、153 人看到改善，但證據還不夠。打之前先問清楚兩件事。
-- [做完醫美被追問「妳動了哪裡」，妳可以不說](https://sophieyubai.com/letters/098-aesthetic-privacy-boundary-20261026.html): 做完醫美被同事、朋友追問動了哪裡，妳可以選擇不說。療程紀錄是醫療隱私，說不說是妳的界線；唯一不能省的，是對醫師說清楚。
-- [肝指數正常，還是可能有脂肪肝嗎？](https://sophieyubai.com/letters/097-ultrasound-lift-medication-risk-20261026.html): 肝指數正常仍可能有脂肪肝；紅字也不代表一定是藥物造成。查脂肪肝看腹部超音波，追紅字帶歷年報告與藥袋就診。
-- [小腿肉毒打了很多次，線條還是不順？效果不如預期前先看懂風險](https://sophieyubai.com/letters/096-botulinum-risk-medication-20261023.html): 「為什麼打那麼多次，小腿還這麼不順？」10月15日，有一位網友在Threads抱怨小腿肉毒的結果。語氣很重，能感覺到期待一次次落空之後的不耐煩。
-- [診間血壓148／90、回家卻正常：兩次測量差在哪，該信誰？](https://sophieyubai.com/letters/095-doctor-clinic-20261022.html): 148／90毫米汞柱。10月8日，有一位網友到診所看感冒，量到這組血壓。醫師提醒要小心高血壓，網友回家再量，卻發現數字正常。
-- [眼袋手術好評百百種，你適合哪一種？恢復期之外很少人談的風險](https://sophieyubai.com/letters/094-eye-bags-recovery-surgery-20261021.html): 「有沒有什麼隱性的風險或後遺症，是很少人提的？」10月13日，有一位網友在PTT問眼袋手術。看過許多做完差很多、後悔沒有早做的分享，網友想聽聽好評以外的經驗。
-- [瘦瘦針打半年，腰細了臉卻先老？研究量到臉頰脂肪少了近七成](https://sophieyubai.com/letters/093-glp1-weight-loss-medication-20261021.html): 瘦瘦針瘦的不只肚子，臉也一起瘦。研究量到臉頰脂肪墊少了 69.9%，太陽穴先往內凹就該停下來檢查。
-- [鼻噴式流感疫苗第三天燒到39.8度？從家長求助看接種後就醫判斷](https://sophieyubai.com/letters/092-vaccine-cdc-doctor-20261020.html): 接種後第3天，39.8度。前陣子，有一位家長在Threads寫下孩子接種鼻噴式流感疫苗後高燒的經過。後續補充，孩子已經去急診，診斷有支氣管炎。
-- [鮪魚加小黃瓜就叫猛健樂？吃完還餓，沒人告訴你的減重食譜真相](https://sophieyubai.com/letters/091-glp1-weight-loss-medication-20261019.html): 「我早上試過了，謝謝，不會再試了。」前陣子，有一位網友跟著社群食譜，把鮪魚、小黃瓜和海苔湊成一餐。吃完留下的感想，比食譜本身還讓人想點進去看。
-- [65 歲以上女性 17.4% 有骨質疏鬆：停經後的荷爾蒙治療時間窗，你問過醫師嗎？](https://sophieyubai.com/letters/090-osteoporosis-post-menopause-hormone-therapy-20261018.html): 10 月初，FB 上一個親子生活粉專貼了一個問題：「更年期初期全身都在痛嗎？像發燒時骨頭肌肉不舒服」
-- [打瘦瘦針為什麼容易被酸，停針胖回來又被檢討？80% 說肥胖是病，只有 21.7% 做過專業評估](https://sophieyubai.com/letters/089-glp1-weight-loss-obesity-medication-20261017.html): 這個禮拜，Threads 上有人寫了一篇停用後的後悔文。發文的人說停用後食量變大，體重胖回約 5 公斤，還開始掉髮。結尾那句是：「現在好後悔，早知道不要亂跟風」。
-- [100 天臉部運動，法令紋會變淺嗎？查完 3 篇系統性回顧，證據很薄](https://sophieyubai.com/letters/088-facial-exercise-nasolabial-folds-systematic-review-20261016.html): 「100 天法令紋運動，沒效果就上醫美。」這是 Threads 上一則貼文的標題。發文的人每天記錄進度，我看到的那一則，寫著第 38 天。
-- [隆乳心得文讚 615、收藏 822：存起來之前，先看懂這 3 個訊號](https://sophieyubai.com/letters/087-breast-augmentation-reviews-recovery-20261015.html): 很多人在決定做隆乳之前，會花一兩個月爬心得文。然後傳訊息來問我一句：「蘇菲，我收藏了好幾篇，每一篇都說很自然、很滿意。我到底該信哪一篇？」
-- [藝人直播自嘲臉饅化了，什麼是饅化？玻尿酸補了又補，怎麼知道打過頭、能不能溶](https://sophieyubai.com/letters/086-puffy-filler-hyaluronic-acid-allergy-20261014.html): 九月底，一位網友在 Threads 上寫：「最近一直看到『饅化』覺得天啊也太可怕，為什麼會饅化？真的只是玻尿酸打太多嗎？」
-- [打完玻尿酸、動完刀，護照上的臉要換發嗎？外交部 9 月 28 日怎麼說](https://sophieyubai.com/letters/085-hyaluronic-acid-passport-mofa-20261013.html): 診間常聽到一種問法。「我下個月要出國，上週剛做完療程，臉有點不一樣了。護照上那張照片還能用嗎？會不會在機場被擋？」
-- [新北診所營養針累計 22 人確診 C 肝：打針前，先問診所這 3 件事](https://sophieyubai.com/letters/084-nutrient-injection-hepatitis-c-clinic-20261012.html): 9 月 2 日下午兩點，疾管署署長在臨時記者會上說了一句話：「此為國內時隔九年再爆出診所 C 肝群聚事件。」
-- [有人說我太掃興：為什麼我還是先講風險](https://sophieyubai.com/letters/083-why-sophie-talks-about-aesthetic-risk-20260830.html): 蘇菲從醫學中心護理與心臟醫材跟刀經驗出發，解釋為什麼醫美文章總把風險、限制與不適合的人放在效果前面。
-- [2026 醫美新制上路，動刀前查 3 件事](https://sophieyubai.com/letters/082-aesthetic-surgery-rules-checklist-20260829.html): 2026 起，美容醫學服務的核准、登記與備查資訊更透明；動刀前查機構項目、醫師資格與急救後送，不要把自願認證誤當唯一門檻。
-- [出事前先留 3 樣：病歷、明細、術前術後照片](https://sophieyubai.com/letters/081-medical-records-consent-evidence-20260828.html): 醫美糾紛發生前，先留病歷與同意書、逐項收費明細、同角度術前術後照片；資料越完整，後續溝通與調解越有依據。
-- [第一次做醫美，藥物與保健品要先說清楚](https://sophieyubai.com/letters/080-pre-aesthetic-medication-disclosure-20260827.html): 術前別只回答有沒有慢性病；處方藥、成藥、保健食品、過敏史與近期治療都要完整告知，是否停用與停多久交給醫師判斷。
-- [醫療廣告出現「唯一、保證、永不復發」，先停](https://sophieyubai.com/letters/079-medical-advertising-red-flags-20260826.html): 唯一、首創、最專業、保證、完全根治與永不復發，都是醫療廣告常見紅旗；平台有藍勾勾，也不代表內容合法或有證據。
-- [診所用「無息分期」招攬病人，可能踩法規紅線](https://sophieyubai.com/letters/078-interest-free-installment-medical-solicitation-20260825.html): 醫療機構若以無息貸款、分期付款或低自備款作為招攬病人的宣傳手段，可能違反醫療法；諮詢時先把總價與療程必要性拉回來。
-- [美容療程預付超過 5 萬，簽約前先問這 3 件事](https://sophieyubai.com/letters/077-beauty-prepaid-contract-protection-20260824.html): 預付美容療程超過 5 萬元，先確認契約適用範圍、履約保障、退費期限與每次消費紀錄；若涉及醫療行為，還要另外查醫療法規。
-- [怎麼辨識誇大的醫療宣稱？](https://sophieyubai.com/letters/076-medical-claims-red-flags-20260809.html): 遇到永久、保證、一次見效與排毒等宣稱，先查核合法資格、核准用途、研究設計、風險與替代方案。
-- [為什麼你需要健康管理顧問？](https://sophieyubai.com/letters/075-health-management-advisor-role-20260808.html): 好的健康管理協助你整理目標、紀錄與追蹤，但不越界診斷、開藥或取代醫師；先看角色邊界再決定是否需要。
-- [為什麼男性活力突然衰退？](https://sophieyubai.com/letters/074-male-vitality-health-assessment-20260807.html): 性功能或活力下降可能牽涉心血管、代謝、荷爾蒙、藥物與心理因素；別把複雜問題交給單一自費療程。
-- [怎麼讓醫美效果維持更久？](https://sophieyubai.com/letters/073-aesthetic-results-recovery-management-20260806.html): 療程效果受技術、劑量、個人體質與術後照護共同影響；真正有效的做法，是照醫囑、防曬、睡眠與按時追蹤。
-- [打點滴真的比吃維他命好？](https://sophieyubai.com/letters/072-iv-vitamin-therapy-evidence-20260805.html): 靜脈注射能快速提高血中濃度，但高濃度不等於一般保健、美白或抗老效果更好；適應症與風險才是重點。
-- [為什麼你的疲勞揮之不去？](https://sophieyubai.com/letters/071-persistent-fatigue-systemic-health-20260804.html): 持續疲勞不是單靠醫美或一種療程就能解決；先排除睡眠、貧血、甲狀腺、藥物與身心因素，再談介入。
-- [數據科學，怎麼改變醫美？](https://sophieyubai.com/letters/070-data-science-aesthetic-medicine-20260803.html): AI 膚質分析讓療程更可追蹤，也帶來資料隱私、模型誤差與資訊安全的新問題。
-- [全球抗老，有什麼新突破？](https://sophieyubai.com/letters/069-global-longevity-research-20260802.html): 抗老研究正走向健康壽命、代謝與再生醫學；但實驗結果不等於成熟療程，商業宣稱仍要看人體證據。
-- [術後保障，為什麼差這麼多？](https://sophieyubai.com/letters/068-post-treatment-protection-20260801.html): 術後追蹤、緊急聯絡與不良反應處理，都是療程品質的一部分，也應在付款前問清楚。
-- [2026新制，怎麼選診所？](https://sophieyubai.com/letters/067-aesthetic-clinic-regulation-2026-20260731.html): 2026 醫美規範調整後，選診所要查醫師資格、合法療程與器材，並確認知情同意及術後處理機制。
-- [輕醫美，真的零風險嗎？](https://sophieyubai.com/letters/066-light-aesthetic-treatment-risk-20260730.html): 輕醫美恢復期較短，不代表零風險；雷射、微針與注射仍需要醫師評估、合格操作與術後照護。
-- [直美醫師，怎麼會是風險？](https://sophieyubai.com/letters/065-direct-aesthetic-doctor-risk-20260729.html): 判斷醫美醫師不能只看執照或科別標籤，還要看法定資格、相關訓練與該項療程的實際經驗。
-- [為什麼低價醫美藏陷阱？](https://sophieyubai.com/letters/064-low-price-aesthetic-traps-20260728.html): 低價醫美不一定省錢；真正要查的是耗材、設備、醫師資格、療程內容與術後處理機制。
-- [從「塑膠臉」到「自然美」：為什麼現在的高級感，是讓人看不出你做了醫美？](https://sophieyubai.com/letters/063-aesthetic-sociology-20260727.html): 審美不是個人選擇那麼簡單，它也被平台、階級、關係與醫美產業共同塑形；真正的自由，是知道自己為什麼想變。
-- [躺上手術台前的五個致命問題：保護你自己的權益清單](https://sophieyubai.com/letters/062-aesthetic-risk-rights-protection-20260726.html): 做醫美前，消費者該保護的不只是一張臉，還有知情同意、耗材來源、醫師資格與術後責任。
-- [保養型醫美的真相：為什麼「定期維護」比「一次性手術」更值得投資](https://sophieyubai.com/letters/061-maintenance-aesthetic-medicine-20260725.html): 保養型醫美不是追求一次大改造，而是把老化速度、膚質與修復能力納入長期管理。
-- [音波 vs 電波 vs 微針：三種療程的真實對比，別再被行銷話術迷惑](https://sophieyubai.com/letters/060-three-treatment-comparison-20260724.html): 不同療程解決的是不同層次問題；先分清骨相、軟組織、膚質與動態，才不會把所有問題都交給同一種療程。
-- [醫美診所的隱形成本：為什麼你的療程比別人貴，但效果卻一樣？](https://sophieyubai.com/letters/059-aesthetic-hidden-costs-20260723.html): 醫美最貴的常常不是報價，而是修復、時間、恢復期與資訊不對稱；便宜方案背後可能藏著更大的成本。
-- [Profhilo 生物重塑劑：為什麼它被稱為「玻尿酸的進化版」](https://sophieyubai.com/letters/058-profhilo-biorejuvenation-20260722.html): Profhilo 不是傳統填充物，而是把醫美從補洞思維推向生物重塑；它追求的是皮膚品質，而不是臉變大。
-- [骨膜層的秘密：為什麼你的玻尿酸打不出效果，真相藏在 2mm 深度](https://sophieyubai.com/letters/057-periosteum-layer-filler-support-20260721.html): 玻尿酸打不出效果，常常不是材料不夠，而是支撐層次錯了；真正該問的是骨膜層與底層結構。
-- [診所廣告說回春，是真的？](https://sophieyubai.com/letters/056-clinic-rejuvenation-claims-20260720.html): 看到「一次年輕十歲」「幹細胞回春」先不要心動；真正該問的是證據、合法性、來源與風險。
-- [男生醫美，比女生更瘋](https://sophieyubai.com/letters/055-men-aesthetic-medicine-20260719.html): 男性醫美不是小眾市場，而是更理性、更數據化，也更容易一次做太多的高成長需求。
-- [口服瘦瘦針來了，臉還是會垮](https://sophieyubai.com/letters/054-oral-glp1-face-aging-20260718.html): 口服瘦瘦針讓減重更方便，但臉部脂肪、肌肉與膠原流失不會因為換成口服就消失。
-- [打了十次皮秒，斑還在那裡](https://sophieyubai.com/letters/053-picosecond-laser-spots-20260717.html): 打了十次皮秒斑還在，問題不一定是機器，而是你一開始就沒有分清楚那塊斑到底是什麼。
-- [停經後漏尿，不是老了正常](https://sophieyubai.com/letters/052-menopause-leakage-gsm-20260716.html): 漏尿、乾癢、性交疼痛不是只能忍；停經後的身體變化需要被說出來，也需要被正確處理。
-- [全球都在溶掉臉上的填充物](https://sophieyubai.com/letters/051-dissolving-facial-fillers-20260715.html): 全球醫美正在從過度填充退回自然感；真正高級的臉，不是看起來被填滿，而是看不出做過。
-- [女人的第二張臉，沒人敢說](https://sophieyubai.com/letters/050-second-face-gsm-20260714.html): 停經後的乾、痛、漏尿不是「老了正常」，而是有名字、有解法的 GSM；沉默不是必要代價。
-- [做醫美前，你有沒有問過這個最重要的問題？](https://sophieyubai.com/letters/049-most-important-aesthetic-question-20260705.html): 做醫美前最重要的不是問哪台機器最新，而是先確認自己真正要改善什麼，以及眼前方案如何對應你的結構與長期規劃。
-- [音波拉提 vs 電波拉提，醫師不會主動告訴你的選擇邏輯](https://sophieyubai.com/letters/048-ultrasound-vs-radiofrequency-lifting-20260705.html): 音波偏向深層支撐與輪廓，電波偏向真皮緊實與膚質；先判斷下垂、鬆弛與脂肪分布，才能避免選錯機器。
-- [單極電波 vs 雙極電波，差在哪？你的臉適合哪一種，沒人告訴你的選擇邏輯](https://sophieyubai.com/letters/047-monopolar-vs-bipolar-rf-20260705.html): 單極與雙極電波的能量路徑、作用深度和適用問題不同；不要只看療程名稱與價格，要看你的問題位在哪一層。
-- [玻尿酸打了 5 年，為什麼臉越來越奇怪？殘酷的「饅化臉」真相](https://sophieyubai.com/letters/046-hyaluronic-acid-filler-buildup-20260705.html): 玻尿酸長期疊加可能讓臉部比例與動態逐漸失真；比繼續補量更重要的，是先停、評估殘留與重新規劃結構。
-- [電波 vs 微針電波，你以為是同一件事？Morpheus8 墨菲斯到底適合誰](https://sophieyubai.com/letters/045-morpheus8-vs-monopolar-rf-20260705.html): 傳統電波與微針電波不是升級關係，而是作用深度、治療目標與恢復期不同；先分清鬆弛、脂肪與膚質問題再選療程。
-- [瘦了 20 公斤，卻老了 20 歲——沒人告訴你的 GLP Face 真相](https://sophieyubai.com/letters/044-glp-face-weight-loss-aging-20260705.html): 快速減重可能同時流失脂肪與瘦組織，讓臉部凹陷、鬆弛更明顯；減重期間應同步管理營養、肌肉與臉部變化。
-- [玻尿酸百百種，你打的到底是哪一種？新型態玻尿酸的選擇邏輯，沒人告訴你的真相](https://sophieyubai.com/letters/043-hyaluronic-acid-particle-selection-20260705.html): 玻尿酸不能只比品牌、價格與維持期；顆粒特性、安全資料、注射層次與醫師判斷，才是選擇材料時真正要問的事。
-- [我在家用了三個月的「醫美級」保養儀，說實話](https://sophieyubai.com/letters/042-home-beauty-device-truth-20260627.html): 居家美容儀可以維護，不能取代診所治療；購買前要看能量參數、研究證據與自己的真實使用目標。
-- [她花了六萬打玻尿酸，三個月後死在診療椅上](https://sophieyubai.com/letters/041-unlicensed-filler-injection-death-20260627.html): 侵入性醫美不是熟人推薦就能放心；查診所、查醫師執照、看耗材批號，是進行注射前最低限度的自保。
-- [一顆還沒上市的減重藥，一個 79 歲的老人，和一個讓我很不舒服的問題](https://sophieyubai.com/letters/040-retatrutide-compassionate-use-20260627.html): Retatrutide 的高減重潛力引發期待，也提醒我們：試驗性療法、資源公平與未知風險不能被搶先體驗掩蓋。
-- [有錢人已經在打一種你沒聽過的針，科學家說它可能讓你多活二十年](https://sophieyubai.com/letters/039-klotho-longevity-treatment-reality-20260627.html): Klotho 讓長壽醫學看見主動修復的可能，但人體證據與長期安全性仍待確認，現在更重要的是管理健康壽命。
-- [去泰國整了鼻子，回台灣沒有一個醫師願意幫她修](https://sophieyubai.com/letters/038-thailand-crossborder-rhinoplasty-risk-20260627.html): 海外整鼻看似便宜，真正昂貴的是缺乏病歷、耗材不明與回台後無人願意承接的修復風險。
-- [診所被罰停業半年，卻還在偷偷接客？我在裡面待了兩小時才知道發生了什麼事](https://sophieyubai.com/letters/037-clinic-hidden-camera-privacy-20260627.html): 從診間偷拍與停業爭議談醫美隱私：進療程室前，消費者必須查人、看空間並保留完整紀錄。
-- [台灣醫師站上世界舞台，但你在診所裡遇到的，真的是那種等級嗎？](https://sophieyubai.com/letters/036-imcas-doctor-training-reality-20260627.html): 台灣有世界級醫師，不代表每家診所都有同樣水準；真正該查的是醫師背景、持續進修與風險說明。
-- [告別單一療法：EECP × ILIB 終極協同，高階經理人必備的雙重防禦健康策略](https://sophieyubai.com/letters/035-eecp-ilib-circulation-longevity-20260620.html): EECP 與 ILIB 的協同概念，代表未來循環抗衰老不再靠單一療法，而是整合式健康資產管理。
-- [2026 年度最佳醫美設備出爐：為什麼你的診所還在用十年前的舊機器？（終結盲打時代）](https://sophieyubai.com/letters/034-lumenis-silarious-device-safety-20260620.html): 從 Lumenis 與 SILARIOUS 談醫美設備代差：消費者不只要問價格，也要問影像導航與安全標準。
-- [63歲關之琳「蘋果肌僵硬像蠟像」：為什麼頂級美女也逃不過玻尿酸過度填充的詛咒？](https://sophieyubai.com/letters/033-guan-zhilin-filler-overload-20260620.html): 關之琳僵臉話題提醒我們：飽滿不等於年輕，過度填充可能讓臉失去動態與高級感。
-- [50歲黃曉明被逼問「弄了多少項目」慌了：名人年齡管理背後的真實性危機](https://sophieyubai.com/letters/032-huang-xiaoming-age-management-authenticity-20260620.html): 從黃曉明被追問醫美談名人年齡管理：比做不做更重要的，是真實性與不過度的長期策略。
-- [把光打進血管裡？從中風復健到抗衰老奇蹟，ILIB 靜脈雷射到底是不是智商稅？](https://sophieyubai.com/letters/031-ilib-laser-photobiomodulation-20260620.html): ILIB 靜脈雷射用光生物調節討論細胞能量、循環與慢性發炎，重點是理解它不是一次返老還童的神話。
-- [為什麼你的抗衰老總是無效？（揭開高階經理人都在做的 EECP 隱形保養真相）](https://sophieyubai.com/letters/030-eecp-cardiovascular-anti-aging-20260620.html): EECP 體外反搏不是按摩，而是從心血管循環切入的抗衰老管理，適合先理解機制與適用邊界。
-- [45歲孫淑媚「醫生終於現身」：拔掉7顆牙換來的少女感，揭開女星隱性醫美的殘酷真相](https://sophieyubai.com/letters/029-sun-shu-mei-dental-anti-aging-20260620.html): 從孫淑媚拔牙矯正談隱性醫美：真正耐老的關鍵，不只是打針修補，而是長期結構性投資。
-- [活到 100 歲還能看起來像 40 歲？這不是科幻，是正在發生的現實](https://sophieyubai.com/letters/028-longevity-medicine-cell-aging-reversal.html): 長壽醫學把抗老從表面修補推向細胞管理，未來醫美會更靠近預防醫學與健康壽命。
-- [說實話，是什麼讓妳對醫美望而卻步？](https://sophieyubai.com/letters/027-aesthetic-safety-fears-open-discussion.html): 怕失敗、怕痛、怕被偷拍、怕被推銷，先把恐懼說出來，才有機會做出清醒選擇。
-- [妳的累，全寫在臉上：職場壓力如何悄悄摧毀妳的膠原蛋白？](https://sophieyubai.com/letters/026-work-stress-aging-cortisol.html): 長期高壓會透過皮質醇影響膠原蛋白、屏障與循環，讓疲憊直接寫在臉上。
-- [創辦人遭聲押、全台 18 家分店淪陷！愛爾麗偷拍風暴後續，妳還敢隨便躺上手術台嗎？](https://sophieyubai.com/letters/025-clinic-privacy-hidden-camera-safety.html): 醫美診所隱私危機提醒我們，療程前要檢查空間、看清同意書，並保護自己的私密界線。
-- [花 50 萬來台找「鼻王」，結果鼻骨歪斜求助無門？揭開名醫光環下的殘酷真相](https://sophieyubai.com/letters/024-nose-surgery-failure-doctor-myth.html): 迷信名醫光環前，先看醫師如何溝通風險、處理併發症，以及術後是否願意負責。
-- [怕打針的女孩終於有救了！諾和諾德口服 Wegovy 上市熱銷，減重 17% 的真相是什麼？](https://sophieyubai.com/letters/023-oral-glp1-weight-loss-truth.html): 口服 Wegovy 與新一代減重藥讓減重更方便，但肌肉流失、臉凹與反彈風險仍然不能忽略。
-- [45 歲孫淑媚開球被讚「台版 Jennie」！她說「沒有醫生」，妳信嗎？](https://sophieyubai.com/letters/022-sun-shu-mei-aging-daily-care.html): 孫淑媚開球被讚凍齡，真正值得學的不是神秘醫生，而是防曬、睡眠、運動與日常自律。
-- [變美不是一次消費，是一份長期管理計畫](https://sophieyubai.com/letters/021-aesthetic-plan-as-long-term-asset.html): 醫美規劃應該像資產管理一樣，有紀錄、節奏、預算、風險與停損點，而不是每次被活動推著買。
-- [醫美諮詢不要先問多少錢，先問這五件事](https://sophieyubai.com/letters/020-consultation-questions-before-price.html): 價格很重要，但醫美諮詢若只問價格，容易忽略適應症、風險、材料、恢復期與修正方案。
-- [自然感不是風格，是比例、動態與邊界都合理](https://sophieyubai.com/letters/019-natural-look-not-natural-style.html): 自然感醫美不是少做而已，而是比例、表情、皮膚質地與臉部邊界都能一起成立。
-- [該打針還是該手術？先看問題在哪一層](https://sophieyubai.com/letters/018-surgery-vs-injection-decision.html): 打針、能量療程與手術各自處理不同層次。先看皮膚、脂肪、筋膜、骨架與期待值，再談方案。
-- [再生療程越紅，越要查來源、核准與紀錄](https://sophieyubai.com/letters/017-legal-regenerative-product-check.html): 再生醫美與外泌體等話題越熱門，消費者越需要確認產品來源、合法性、施作紀錄與風險說明。
-- [PN 不是萬靈丹，它比較像肌底整理](https://sophieyubai.com/letters/016-pn-skinbase-before-regeneration.html): PN、多核苷酸與肌底修復常被包裝成神奇療程，真正要看的是皮膚狀態、目的與搭配順序。
-- [越打越腫不是錯覺，可能是臉部超載](https://sophieyubai.com/letters/015-face-overload-after-filler.html): 臉部超載常見於長期填充、反覆補量與忽略結構支撐。先停下來盤點，不一定要繼續加。
-- [打針前先拍照，不是為了行銷，是為了判斷](https://sophieyubai.com/letters/014-digital-imaging-before-injection.html): 數位影像紀錄能幫助醫美諮詢從感覺回到證據，避免只靠話術與鏡子焦慮做決定。
-- [法令紋打不平？問題可能不在那條線](https://sophieyubai.com/letters/013-nasolabial-fold-structure-trap.html): 法令紋不一定是缺肉，常常是中臉支撐、韌帶與脂肪墊位移造成的結構問題。
-- [2026 再生醫美不是填更多，而是把結構找回來](https://sophieyubai.com/letters/012-regenerative-medicine-structure-reset.html): 從今天整理的醫美趨勢矩陣出發，拆解再生醫美、細胞修復與結構歸位的判斷順序。
-- [整形外科 vs 醫美診所：你以為差在招牌，其實差在出事時誰救你](https://sophieyubai.com/letters/011-plastic-surgery-vs-aesthetic-clinic-20260503.html): 整形外科和醫美診所不是同一個分類。本文用手術風險、醫師資格、麻醉與修復能力，整理消費者進診所前該問的五句話。
-- [醫美新規怎麼看？消費者自保四步驟](https://sophieyubai.com/letters/010-aesthetic-regulation-checklist.html): 台灣美容醫學處置與手術規範持續更新。消費者做注射、光電、手術或麻醉前，先查醫師資格、診所登記、產品來源與急救流程。
-- [玻尿酸也有代差：你不一定要追新品，但要問得出是哪一支](https://sophieyubai.com/letters/009-filler-generation-update.html): 新一代玻尿酸材料持續推出，但台灣消費者更該問品牌型號、材料特性、台灣核准狀態與醫師選材邏輯。
-- [RADIESSE 打胸口皺紋前，先問影像檢查問題](https://sophieyubai.com/letters/008-radiesse-decollete-imaging.html): RADIESSE 取得美國 FDA 胸口皺紋適應症後，消費者更該問 CaHA、影像檢查、注射紀錄與台灣核准狀態。
-- [膠原蛋白吃了沒感覺？先看你是不是少了搭配邏輯](https://sophieyubai.com/letters/007-collagen-supplement-pairing.html): 口服膠原蛋白不是只看品牌。先看維生素 C、蛋白質、屏障需求、術後修復與持續時間，避免把保養品吃成焦慮。
-- [肉毒打久突然沒效？先看抗體、頻率與靜態紋](https://sophieyubai.com/letters/006-botox-antibody.html): 肉毒效果變差不一定是假貨。可能和肌肉變化、靜態紋、施打間隔、劑量、品牌切換與中和性抗體有關。
-- [醫美「舒眠麻醉」前，先確認三件事](https://sophieyubai.com/letters/005-aesthetic-anesthesia-risk.html): 舒眠麻醉不是睡一下而已。做任何需要靜脈鎮靜或麻醉的醫美療程前，先確認誰執行、用什麼藥、現場有沒有監測與急救設備。
-- [線雕拉提前，先問三個問題：你買的是拉提，還是修復風險？](https://sophieyubai.com/letters/004-thread-lift-complications.html): 線雕不是貴就有效。本文整理線材、深度、固定點、併發症處理與進診所前必問三句話。
-- [50 歲後做醫美的三條紅線：送媽媽療程前先看這篇](https://sophieyubai.com/letters/003-50-plus-aesthetic-red-lines.html): 50 歲後的醫美不能套用 35 歲的打法。從填充劑量、能量療程、停經狀態與諮詢問句，整理送媽媽做醫美前的三條紅線。
-- [黑眼圈分三型，七成的人把錢花在錯的型上](https://sophieyubai.com/letters/002-dark-circles-three-types.html): 跟刀十年的醫美營運觀察：黑眼圈不是一種，是色素、血管、結構三型。打錯型三萬塊全白花。本文教妳 90 秒在家自檢、進診所第一句話該問什麼，以及 PRF EzGel、血管雷射、化學換膚怎麼對症。
-- [真正高級的變美，不是做很多，而是判斷更準](https://sophieyubai.com/letters/001.html): 《蘇菲餘白》第一篇文章：真正高級的變美，不是做很多，而是判斷更準。
 
-## 欄目
-
-- [自費醫美怎麼選、術後怎麼顧](https://sophieyubai.com/columns/aesthetic.html): 蘇菲餘白欄目「自費醫美怎麼選、術後怎麼顧」：玻尿酸、肉毒、電波音波、雷射、再生療程與手術，從諮詢前該問什麼、報價和契約怎麼看，到術後出狀況怎麼處理。每篇只拆一個判斷題。
-- [瘦瘦針與身形臉部變化](https://sophieyubai.com/columns/glp1.html): 蘇菲餘白欄目「瘦瘦針與身形臉部變化」：瘦瘦針、口服減重藥、停藥後的體重變化，還有瘦下來之後臉的改變。先弄清楚用藥是為了什麼、副作用怎麼看，再談臉要不要處理。
-- [預防醫學與日常健康數字](https://sophieyubai.com/columns/health.html): 蘇菲餘白欄目「預防醫學與日常健康數字」：血壓、肝指數、骨質、更年期、疫苗與抗老研究。看懂檢查數字代表什麼、什麼時候該回診，不靠單一數字下結論。
-
-## 療程主題
+## 核心療程主題（Pillar Pages）
 
 - [療程主題](https://sophieyubai.com/treatments.html): 整理鳳凰電波、音波拉提、玻尿酸、肉毒、水光等醫美療程的判斷重點、常見誤解與諮詢前問題。
 - [肉毒不是除皺針：它是在讓過度用力的肌肉安靜](https://sophieyubai.com/topics/botox.html): 肉毒不只是除皺，它能放鬆過度用力的肌肉。本文用皺眉、咬肌、下巴梅干紋，拆解肉毒前該看的動態表情。
@@ -192,11 +36,19 @@
 - [鳳凰電波不是拉皮：妳真正買到的是緊實感](https://sophieyubai.com/topics/thermage.html): 鳳凰電波不是拉皮，它主要改善的是皮膚緊實感與質地疲態。本文用皮鬆、組織位移、期待值三個角度，幫你判斷是否適合。
 - [音波不是小臉神器：打錯人為什麼會更凹更老](https://sophieyubai.com/topics/ultherapy.html): 音波不等於小臉神器。臉部脂肪少、支撐不足或已經凹陷的人，如果只追求變小，可能更顯老。本文整理音波前判斷重點。
 
-## 影片
+## 三大主題欄目（Topic Hubs）
+
+- [自費醫美怎麼選、術後怎麼顧](https://sophieyubai.com/columns/aesthetic.html): 蘇菲餘白欄目「自費醫美怎麼選、術後怎麼顧」：玻尿酸、肉毒、電波音波、雷射、再生療程與手術，從諮詢前該問什麼、報價和契約怎麼看，到術後出狀況怎麼處理。每篇只拆一個判斷題。
+- [瘦瘦針與身形臉部變化](https://sophieyubai.com/columns/glp1.html): 蘇菲餘白欄目「瘦瘦針與身形臉部變化」：瘦瘦針、口服減重藥、停藥後的體重變化，還有瘦下來之後臉的改變。先弄清楚用藥是為了什麼、副作用怎麼看，再談臉要不要處理。
+- [預防醫學與日常健康數字](https://sophieyubai.com/columns/health.html): 蘇菲餘白欄目「預防醫學與日常健康數字」：血壓、肝指數、骨質、更年期、疫苗與抗老研究。看懂檢查數字代表什麼、什麼時候該回診，不靠單一數字下結論。
+
+## 短影片與官方社群
 
 - [短影片](https://sophieyubai.com/videos.html): 蘇菲餘白的 YouTube 短影片總覽：一支影片只講一個醫美或健康判斷題，有寫成文章的，影片下面直接附上完整文章。
 - [YouTube 頻道](https://www.youtube.com/channel/UCq-gFBlAjGaeJ6UAzMXzuyw): 蘇菲餘白短影片，每支只講一個判斷題
 - [Instagram @sophie.beautylab](https://www.instagram.com/sophie.beautylab/): 蘇菲餘白的 Instagram，拆解醫美儀器與療程
+- [Facebook 粉絲專頁](https://www.facebook.com/profile.php?id=100080504551842): 蘇菲餘白 Facebook 專頁
+- [官方 LINE @371arhqu](https://line.me/R/ti/p/@371arhqu): 諮詢前問題整理與清單領取
 
 ## 好物清單
 
@@ -208,12 +60,13 @@
 - [敏感肌防曬怎麼選？先看這三件事](https://sophieyubai.com/picks/sensitive-skin-sunscreen.html): 敏感肌挑防曬的三個判斷：先局部試、選擇不悶的質地、出門搭配物理遮蔽。
 - [上了妝怎麼補防曬？不用卸妝的補法](https://sophieyubai.com/picks/sunscreen-touch-up-over-makeup.html): 上妝後補防曬的實際做法：防曬棒隔妝補擦、補擦時間點，以及常見的補不到位原因。
 
-## 關於
+## 關於與編輯查證原則
 
 - [關於蘇菲](https://sophieyubai.com/about.html): 關於蘇菲餘白：用醫療、醫材銷售與醫美營運經驗，整理療程判斷、診所諮詢與醫美消費問題。
 - [FAQ](https://sophieyubai.com/faq.html): 蘇菲餘白常見問題：是否提供醫療診斷、如何使用網站內容、諮詢前該準備什麼、療程資訊如何判斷。
 - [諮詢整理](https://sophieyubai.com/consult.html): 蘇菲餘白協助整理醫美諮詢前的問題、療程期待、風險與預算判斷，讓你帶著清楚問題進診間。
 - [出事之後，先做這幾件事](https://sophieyubai.com/help.html): 做醫美出了問題，或在醫美診所上班遇到勞資爭議：兩種情況分開，各自先留什麼證據、從哪裡開始。整理服務由餘白小舖提供，不是律師或醫師的個案意見。
-- [《蘇菲餘白》文章｜醫美判斷力筆記](https://sophieyubai.com/letters/index.html): 蘇菲餘白文章庫：每篇只拆一個醫美判斷題，從療程、預算、風險到診所話術，幫你把問題問對。
+- [《蘇菲餘白》文章｜醫美判斷力筆記](https://sophieyubai.com/letters/): 蘇菲餘白文章庫：每篇只拆一個醫美判斷題，從療程、預算、風險到診所話術，幫你把問題問對。
+- [完整文章全集索引 (llms-full.txt)](https://sophieyubai.com/llms-full.txt): 收錄全站全部文章標題、摘要與永久連結
 - [RSS 訂閱](https://sophieyubai.com/feed.xml): 文章更新的 RSS feed
 - [Sitemap](https://sophieyubai.com/sitemap.xml): 全站網址清單

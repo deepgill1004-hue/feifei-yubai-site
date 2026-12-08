@@ -1,0 +1,24 @@
+{
+  "name": "蘇菲餘白｜醫美判斷力與療程諮詢筆記",
+  "short_name": "蘇菲餘白",
+  "description": "專注大健康與自費醫美判斷力：把療程原理、預算、風險與診所諮詢邏輯拆成一般人看得懂的判斷。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1ea",
+  "theme_color": "#7b2f3b",
+  "icons": [
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

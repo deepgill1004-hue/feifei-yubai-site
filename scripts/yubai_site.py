@@ -38,7 +38,7 @@ BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
 POSITIONING = ("蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，"
                "把複雜的健康與療程資訊翻成一般人看得懂的判斷。")
-ASSET_VER = "20261202a"
+ASSET_VER = "20261208a"
 FOOTER_NOTE = "內容僅供衛教與消費判斷參考，不取代醫師診療或個別法律意見。"
 # 文章列表的主題篩選鈕：（顯示文字, 關鍵字以 | 分隔，比對標題＋摘要）
 CHIPS = [
@@ -85,18 +85,21 @@ def head_block(p: str, home: bool = False) -> str:
            f'<link rel="stylesheet" href="{p}assets/yubai-home.css?v={HOME_VER}" />' if home else
            f'<link rel="stylesheet" href="{p}assets/styles-v2.css?v=20260503-2" />'
            f'<link rel="stylesheet" href="{p}assets/yubai.css?v={ASSET_VER}" />')
-    icons = (f'<link rel="icon" href="{p}favicon.ico" sizes="any" />'
+    icons = (f'<meta name="theme-color" content="#7b2f3b" />'
+             f'<link rel="icon" href="{p}favicon.ico" sizes="any" />'
              f'<link rel="icon" type="image/png" href="{p}assets/icon-512.png" />'
-             f'<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png" />')
+             f'<link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png" />'
+             f'<link rel="manifest" href="{p}site.webmanifest" />')
     return f"<!--yubai:head-->\n    {icons}\n    {FONTS}\n    {css}\n    {FAV_SCRIPT}\n    <!--/yubai:head-->"
 
 
 def header_block(p: str) -> str:
-    # 手機版（≤900px、有 JS）：連結收進「選單」，LINE 鈕留在頁首；沒有 JS 時維持原本只露療程主題／文章的樣子
+    # 手機版（≤900px、有 JS）：連結收進「選單」，LINE 鈕留在頁首；統一指向 canonical 根目錄（./ 或 ../）與 letters/，不連 index.html
+    home_href = p if p else "./"
     return (f'<header class="site-header" aria-label="主要導覽">\n'
-            f'      <a class="brand" href="{p}index.html" aria-label="回到首頁">{BRAND}</a>\n'
+            f'      <a class="brand" href="{home_href}" aria-label="回到首頁">{BRAND}</a>\n'
             f'      <div class="y-head-r"><nav id="y-nav"><a class="m-hide" href="{p}about.html">關於</a><a href="{p}treatments.html">療程主題</a>'
-            f'<a href="{p}letters/index.html">文章</a><a class="m-hide" href="{p}videos.html">影片</a>'
+            f'<a href="{p}letters/">文章</a><a class="m-hide" href="{p}videos.html">影片</a>'
             f'<a class="m-hide" href="{p}faq.html">FAQ</a>'
             f'<a class="m-hide" href="{p}consult.html">諮詢</a></nav>'
             f'<button class="y-menu-btn" type="button" aria-expanded="false" aria-controls="y-nav">選單</button>'
@@ -108,44 +111,86 @@ def footer_block(p: str) -> str:
     return (f'<footer class="site-footer y-footer">\n'
             f'      <p class="footer-brand">{BRAND}</p>\n'
             f'      <nav class="footer-nav" aria-label="網站導覽"><a href="{p}about.html">關於</a><a href="{p}treatments.html">療程主題</a>'
-            f'<a href="{p}letters/index.html">文章</a><a href="{p}videos.html">影片</a><a href="{p}faq.html">FAQ</a>'
-            f'<a href="{p}consult.html">諮詢</a></nav>\n'
+            f'<a href="{p}letters/">文章</a><a href="{p}videos.html">影片</a><a href="{p}faq.html">FAQ</a>'
+            f'<a href="{p}consult.html">諮詢</a><a href="{p}picks.html">私藏清單</a></nav>\n'
             f'      <p class="footer-links"><a href="{LINE_URL}" rel="noopener">官方 LINE</a>'
             f'<a href="{YT_CHANNEL}" rel="noopener">YouTube</a><a href="{FB_PAGE}" rel="noopener">Facebook</a>'
             f'<a href="{IG_URL}" rel="noopener">Instagram</a>'
-            f'<a href="{p}feed.xml">RSS</a></p>\n'
+            f'<a href="{p}feed.xml">RSS</a>'
+            f'<a href="{p}about.html#editorial-policy">編輯原則</a>'
+            f'<a href="{p}privacy.html">隱私政策</a></p>\n'
             f'      <p class="fine">{BRAND}｜{FOOTER_NOTE}</p>\n'
             f'      {LINE_FAB}\n'
             f'    </footer>')
 
 
-# 2026-11-24 訪客統計：Cloudflare Web Analytics（不用 cookie）。token 放 data/analytics.json 的 cf_beacon_token，
-# 留空就不裝；填了之後 apply-theme 會把代碼放進每一頁（這串 token 本來就會公開在網頁上，不是密碼）
+# 2026-12-08 統一訪客統計與泛流量再行銷：由 data/analytics.json 集中控管（支援 Cloudflare Web Analytics、GA4、Clarity、Meta Pixel、Google Ads）
 CF_BEACON_SRC = "https://static.cloudflareinsights.com/beacon.min.js"
 ANALYTICS_RE = re.compile(r"\s*<!--yubai:analytics-->.*?<!--/yubai:analytics-->", re.S)
 CF_TOKEN_RE = re.compile(r"[0-9A-Za-z]{20,64}")
+GA4_RE = re.compile(r"G-[A-Z0-9]{6,20}")
+GADS_RE = re.compile(r"AW-[0-9]{6,20}")
+CLARITY_RE = re.compile(r"[0-9A-Za-z]{6,20}")
+META_PIXEL_RE = re.compile(r"[0-9]{8,20}")
 _ANALYTICS_REPO = Path(__file__).resolve().parent.parent   # 指令列給了 --repo 時在 __main__ 換掉
+
+
+def _load_analytics_cfg(repo: Path) -> dict:
+    f = repo / "data" / "analytics.json"
+    if not f.exists():
+        return {}
+    data = json.loads(f.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
 
 
 def _raw_cf_token(repo: Path) -> str:
     """data/analytics.json 原樣的 cf_beacon_token；檔案不在回空字串，壞掉的 JSON 丟 ValueError。"""
-    f = repo / "data" / "analytics.json"
-    if not f.exists():
-        return ""
-    data = json.loads(f.read_text(encoding="utf-8"))
-    return str((data.get("cf_beacon_token") if isinstance(data, dict) else "") or "").strip()
+    data = _load_analytics_cfg(repo)
+    return str(data.get("cf_beacon_token") or "").strip()
 
 
 def analytics_block(repo: Path | None = None) -> str:
-    """全站統計代碼；沒有 token、格式不對或 JSON 壞掉都回空字串（由 check 報錯，不讓上架整個停住）。"""
+    """全站統計與再行銷代碼；依 data/analytics.json 填寫的 ID 自動組裝，皆空回空字串。"""
     try:
-        tok = _raw_cf_token(repo or _ANALYTICS_REPO)
+        cfg = _load_analytics_cfg(repo or _ANALYTICS_REPO)
     except ValueError:
         return ""
-    if not CF_TOKEN_RE.fullmatch(tok):
+    parts = []
+    cf = str(cfg.get("cf_beacon_token") or "").strip()
+    if CF_TOKEN_RE.fullmatch(cf):
+        parts.append(f'<script defer src="{CF_BEACON_SRC}" data-cf-beacon=\'{{"token": "{cf}"}}\'></script>')
+    ga4 = str(cfg.get("ga4_id") or "").strip()
+    gads = str(cfg.get("gads_id") or "").strip()
+    gtag_ids = [x for x in (ga4 if GA4_RE.fullmatch(ga4) else "", gads if GADS_RE.fullmatch(gads) else "") if x]
+    if gtag_ids:
+        primary = gtag_ids[0]
+        cfgs = "".join(f"gtag('config','{x}');" for x in gtag_ids)
+        parts.append(
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={primary}"></script>'
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+            f"gtag('js',new Date());{cfgs}</script>"
+        )
+    clarity = str(cfg.get("clarity_id") or "").strip()
+    if CLARITY_RE.fullmatch(clarity):
+        parts.append(
+            f"<script>(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};"
+            f"t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;"
+            f"y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})"
+            f"(window,document,'clarity','script','{clarity}');</script>"
+        )
+    pixel = str(cfg.get("meta_pixel_id") or "").strip()
+    if META_PIXEL_RE.fullmatch(pixel):
+        parts.append(
+            f"<script>!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?"
+            f"n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;"
+            f"n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;"
+            f"s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}"
+            f"(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');"
+            f"fbq('init','{pixel}');fbq('track','PageView');</script>"
+        )
+    if not parts:
         return ""
-    return (f'<!--yubai:analytics--><script defer src="{CF_BEACON_SRC}" '
-            f"data-cf-beacon='{{\"token\": \"{tok}\"}}'></script><!--/yubai:analytics-->")
+    return "<!--yubai:analytics-->" + "\n    ".join(parts) + "<!--/yubai:analytics-->"
 
 
 def ensure_analytics(text: str, block: str) -> str:
@@ -202,7 +247,12 @@ def ld_block(objs: list[dict]) -> str:
 def home_ld() -> str:
     return ld_block([
         {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/", "inLanguage": "zh-Hant",
-         "description": SITE_DESC, "publisher": _org()},
+         "description": SITE_DESC, "publisher": _org(),
+         "potentialAction": {
+             "@type": "SearchAction",
+             "target": {"@type": "EntryPoint", "urlTemplate": f"{SITE_URL}/letters/?q={{search_term_string}}"},
+             "query-input": "required name=search_term_string",
+         }},
         {**_org(), "description": POSITIONING, "sameAs": SOCIAL},
     ])
 
@@ -300,17 +350,157 @@ def about_ld(text: str) -> list[dict]:
     if desc:
         page["description"] = desc
     person = {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR_NAME, "alternateName": BRAND, "url": ABOUT_URL,
-              "description": ABOUT_PERSON_DESC, "sameAs": SOCIAL}
-    return [page, person]
+              "image": f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg",
+              "description": ABOUT_PERSON_DESC,
+              "knowsAbout": ["自費醫美判斷", "光電電波音波療程", "微整形注射與風險評估", "GLP-1 體重管理衛教", "醫療器材法規與診所營運"],
+              "sameAs": SOCIAL}
+    return [page, person, {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+        {"@type": "ListItem", "position": 2, "name": "關於蘇菲", "item": ABOUT_URL},
+    ]}]
+
+
+TOPIC_FAQ_SEC_RE = re.compile(r"<h2\b[^>]*>\s*FAQ\s*</h2>(.*?)(?=<h2\b|<section\b|</article\b|</main\b|$)", re.S | re.I)
+TOPIC_FAQ_QA_RE = re.compile(r"<p[^>]*>\s*<strong>(.*?)</strong>\s*</p>\s*<p[^>]*>(.*?)</p>", re.S)
+FAQ_PAGE_QA_RE = re.compile(r"<article\b[^>]*>\s*<h2[^>]*>(.*?)</h2>\s*<p[^>]*>(.*?)</p>\s*</article>", re.S)
+
+
+def topic_ld(text: str, page_path: Path, root: Path) -> list[dict]:
+    rel = f"topics/{page_path.name}"
+    url = f"{SITE_URL}/{rel}"
+    h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+    headline = _plain(h1_m.group(1)) if h1_m else page_path.stem
+    desc = _meta_content(text, "name", "description")
+    img = _meta_content(text, "property", "og:image")
+    label = next((l for l, f, _ in TOPIC_PAGES if f == rel), headline)
+    page_obj: dict = {
+        "@type": "MedicalWebPage",
+        "name": headline,
+        "headline": headline,
+        "url": url,
+        "inLanguage": "zh-Hant",
+        "about": {"@type": "MedicalTherapy", "name": label},
+        "author": _person_ref(),
+        "publisher": _org(),
+        "isPartOf": {"@type": "CollectionPage", "name": f"療程主題｜{BRAND}", "url": f"{SITE_URL}/treatments.html"},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+    }
+    if desc:
+        page_obj["description"] = desc
+    if img:
+        page_obj["image"] = img
+    lm = _sitemap_lastmod(root, url)
+    if lm:
+        page_obj["dateModified"] = ld_datetime(lm)
+    objs: list[dict] = [
+        page_obj,
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "療程主題", "item": f"{SITE_URL}/treatments.html"},
+            {"@type": "ListItem", "position": 3, "name": label, "item": url},
+        ]},
+    ]
+    fm = TOPIC_FAQ_SEC_RE.search(text)
+    if fm:
+        qa = []
+        for q, a in TOPIC_FAQ_QA_RE.findall(fm.group(1)):
+            q, a = _plain(q), _plain(a)
+            if q and a:
+                qa.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
+        if qa:
+            objs.append({"@type": "FAQPage", "@id": url + "#faq", "url": url, "inLanguage": "zh-Hant", "mainEntity": qa})
+    return objs
+
+
+def faq_page_ld(text: str) -> list[dict]:
+    url = f"{SITE_URL}/faq.html"
+    qa = []
+    for q, a in FAQ_PAGE_QA_RE.findall(text):
+        q, a = _plain(q), _plain(a)
+        if q and a:
+            qa.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
+    objs: list[dict] = []
+    if qa:
+        objs.append({"@type": "FAQPage", "@id": url + "#faq", "url": url, "name": f"常見問題｜{BRAND}", "inLanguage": "zh-Hant", "mainEntity": qa})
+    objs.append({"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+        {"@type": "ListItem", "position": 2, "name": "常見問題", "item": url},
+    ]})
+    return objs
+
+
+def treatments_ld(text: str) -> list[dict]:
+    url = f"{SITE_URL}/treatments.html"
+    desc = _meta_content(text, "name", "description") or PAGE_DESC["treatments.html"]
+    items = [
+        {"@type": "ListItem", "position": k + 1, "name": label, "url": f"{SITE_URL}/{rel}"}
+        for k, (label, rel, _) in enumerate(TOPIC_PAGES)
+    ]
+    return [
+        {"@type": "CollectionPage", "name": f"療程主題｜{BRAND}", "url": url, "inLanguage": "zh-Hant",
+         "description": desc, "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "療程主題", "item": url},
+        ]},
+    ]
+
+
+def consult_ld(text: str) -> list[dict]:
+    url = f"{SITE_URL}/consult.html"
+    desc = _meta_content(text, "name", "description") or PAGE_DESC["consult.html"]
+    return [
+        {"@type": "WebPage", "name": f"諮詢整理｜{BRAND}", "url": url, "inLanguage": "zh-Hant",
+         "description": desc, "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
+         "mainEntity": {
+             "@type": "Service",
+             "name": "醫美諮詢前問題整理",
+             "serviceType": "非醫療診斷之衛教與諮詢問題整理",
+             "provider": _org(),
+             "areaServed": "TW",
+             "url": url,
+             "description": desc,
+         }},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "諮詢整理", "item": url},
+        ]},
+    ]
+
+
+def help_ld(text: str) -> list[dict]:
+    url = f"{SITE_URL}/help.html"
+    desc = _meta_content(text, "name", "description") or PAGE_DESC["help.html"]
+    return [
+        {"@type": "WebPage", "name": f"醫美爭議與勞資協助｜{BRAND}", "url": url, "inLanguage": "zh-Hant",
+         "description": desc, "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
+         "author": _person_ref(), "publisher": _org()},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "出事後先做這幾件事", "item": url},
+        ]},
+    ]
 
 
 def ld_for_page(text: str, page_path: Path) -> str:
-    """回傳該頁該有的 <!--yubai:ld--> 區塊；不需要的頁（列表、主題、轉址…）回空字串。"""
+    """回傳該頁該有的 <!--yubai:ld--> 區塊（全站所有核心頁、主題頁、文章頁皆覆蓋）。"""
     parent = page_path.parent
     in_sub = parent.name in ("letters", "topics")
     root = parent.parent if in_sub else parent
-    if not in_sub and page_path.name == "about.html":
-        return ld_block(about_ld(text))
+    if not in_sub:
+        if page_path.name == "about.html":
+            return ld_block(about_ld(text))
+        if page_path.name == "faq.html":
+            return ld_block(faq_page_ld(text))
+        if page_path.name == "treatments.html":
+            return ld_block(treatments_ld(text))
+        if page_path.name == "consult.html":
+            return ld_block(consult_ld(text))
+        if page_path.name == "help.html":
+            return ld_block(help_ld(text))
+    if parent.name == "topics" and page_path.suffix == ".html":
+        return ld_block(topic_ld(text, page_path, root))
     if parent.name == "letters" and re.match(r"\d{3}", page_path.name):
         objs = article_ld(text, page_path, root)
         if objs:
@@ -348,6 +538,57 @@ def ensure_webp(src: Path) -> Path | None:
 
 
 IMG_RE = re.compile(r'(<img\b[^>]*?\bsrc=")([^"]+)(")')
+
+
+_IMG_DIM_CACHE: dict[str, tuple[int, int] | None] = {}
+
+
+def _img_size(path: Path) -> tuple[int, int] | None:
+    key = str(path)
+    if key in _IMG_DIM_CACHE:
+        return _IMG_DIM_CACHE[key]
+    if not path.exists():
+        _IMG_DIM_CACHE[key] = None
+        return None
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            sz = (int(im.size[0]), int(im.size[1]))
+    except Exception:
+        sz = None
+    _IMG_DIM_CACHE[key] = sz
+    return sz
+
+
+def ensure_img_attrs(text: str, page_dir: Path, fallback_alt: str = "") -> str:
+    """為站內圖片補齊真實 width/height（消除 CLS），並為缺少 alt 的非裝飾圖補上語意 alt（不破壞 <img src=" 前綴）。"""
+    def repl(m: re.Match) -> str:
+        tag = m.group(0)
+        src_m = re.search(r'\b(?:data-)?src="([^"]+)"', tag)
+        if not src_m:
+            return tag
+        src = src_m.group(1)
+        out = tag
+        # 1) 若為空 alt 且非明確標記為裝飾圖（aria-hidden="true"）且提供 fallback_alt，補上語意 alt
+        if fallback_alt and 'aria-hidden="true"' not in out:
+            if re.search(r'\balt=""', out):
+                out = re.sub(r'\balt=""', f'alt="{esc(fallback_alt)}"', out, count=1)
+            elif not re.search(r'\balt=', out):
+                out = re.sub(r'\s*/?>$', lambda e: f' alt="{esc(fallback_alt)}"{e.group(0)}', out, count=1)
+        # 2) 站內本機圖片若缺 width 或 height，寫入真實像素尺寸於尾端（不影響 <img src=" 的順序）
+        if not src.startswith(("http:", "https:", "data:")) and (not re.search(r'\bwidth=', out) or not re.search(r'\bheight=', out)):
+            target = (page_dir / urllib.parse.unquote(src.split("?")[0])).resolve()
+            sz = _img_size(target)
+            if sz:
+                w, h = sz
+                add = ""
+                if not re.search(r'\bwidth=', out):
+                    add += f' width="{w}"'
+                if not re.search(r'\bheight=', out):
+                    add += f' height="{h}"'
+                out = re.sub(r'\s*/?>$', lambda e: f'{add}{e.group(0)}', out, count=1)
+        return out
+    return re.sub(r"<img\b[^>]*>", repl, text)
 
 
 def swap_webp(text: str, page_dir: Path, make: bool) -> str:
@@ -400,9 +641,15 @@ def theme_page(text: str, p: str, page_path: Path | None = None, make_webp: bool
             text = (text[:i] + '<!--yubai:fav--><section class="section"><div class="section-inner">'
                     + FAV_ROW + "</div></section><!--/yubai:fav-->\n    " + text[i:])
     if page_path is not None:
+        # 統一站內舊連結指向 canonical 根路徑（./、../、letters/），消除 index.html 權重分散
+        text = re.sub(r'href="(\./|\.\./)index\.html"', r'href="\1"', text)
+        text = re.sub(r'href="(\.\./)?letters/index\.html"', r'href="\1letters/"', text)
         text = swap_webp(text, page_path.parent, make_webp)
         text = absolute_og(text, page_path)
         text = enhance_page(text, page_path, metas)
+        h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        fb_alt = _plain(h1_m.group(1)) if h1_m else BRAND
+        text = ensure_img_attrs(text, page_path.parent, fallback_alt=fb_alt)
         # 機器可讀層：先拿掉上次的區塊再放新的（og:image 已是絕對網址之後才產，才抓得到正確圖址）
         text = LD_RE.sub("", text)
         block = ld_for_page(text, page_path)
@@ -643,7 +890,7 @@ def focus_attr(a: dict) -> str:
 def render_letters_index(metas: list[dict]) -> str:
     cards = []
     for a in metas:
-        img = (f'<figure><img src="../{a["img"]}"{focus_attr(a)} alt="" loading="lazy" decoding="async" /></figure>'
+        img = (f'<figure><img src="../{a["img"]}"{focus_attr(a)} alt="{esc(a["title"])}" loading="lazy" decoding="async" /></figure>'
                if a["img"] else "")
         date = a["date"].replace("-", ".")
         cards.append(
@@ -656,19 +903,44 @@ def render_letters_index(metas: list[dict]) -> str:
     n = len(metas)
     chips = '<button type="button" data-k="" aria-pressed="true">全部</button>' + "".join(
         f'<button type="button" data-k="{esc(k)}" aria-pressed="false">{label}</button>' for label, k in CHIPS)
+    page_url = f"{SITE_URL}/letters/"
+    desc = "蘇菲餘白文章庫：每篇只拆一個醫美判斷題，從療程、預算、風險到診所話術，幫你把問題問對。"
+    og_img = f"{SITE_URL}/assets/sophie-lib/consult-listen-cup.jpg"
+    ld = ld_block([
+        {"@type": "CollectionPage", "name": f"《{BRAND}》文章｜醫美判斷力筆記", "url": page_url,
+         "inLanguage": "zh-Hant", "description": desc,
+         "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
+         "author": _person_ref(),
+         "mainEntity": {"@type": "ItemList", "numberOfItems": n, "itemListElement": [
+             {"@type": "ListItem", "position": k + 1, "url": f"{SITE_URL}/letters/{a['file']}", "name": a["title"]}
+             for k, a in enumerate(metas[:30])]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "文章", "item": page_url},
+        ]},
+    ])
     return f"""<!doctype html>
 <html lang="zh-Hant">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>《蘇菲餘白》文章｜醫美判斷力筆記</title>
-    <meta name="description" content="蘇菲餘白文章庫：每篇只拆一個醫美判斷題，從療程、預算、風險到診所話術，幫你把問題問對。" />
+    <meta name="description" content="{esc(desc)}" />
+    <meta property="og:site_name" content="{BRAND}" />
+    <meta property="og:locale" content="zh_TW" />
     <meta property="og:title" content="《蘇菲餘白》文章｜醫美判斷力筆記" />
+    <meta property="og:description" content="{esc(desc)}" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="{SITE_URL}/assets/sophie-lib/consult-listen-cup.jpg" />
-    <link rel="canonical" href="{SITE_URL}/letters/" />
+    <meta property="og:url" content="{page_url}" />
+    <meta property="og:image" content="{og_img}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="《蘇菲餘白》文章｜醫美判斷力筆記" />
+    <meta name="twitter:description" content="{esc(desc)}" />
+    <meta name="twitter:image" content="{og_img}" />
+    <link rel="canonical" href="{page_url}" />
     <link rel="alternate" type="application/rss+xml" title="{BRAND}" href="../feed.xml" />
     {head_block("../")}
+    {ld}
   </head>
   <body class="y-dark-top">
     {header_block("../")}
@@ -718,7 +990,7 @@ def render_letters_index(metas: list[dict]) -> str:
 # 首屏正下方是「療程地圖」：上排五個最常被問的療程，下排三個欄目的全部分類與篇數（點了跳到欄目頁那一段）。
 # 樣式 assets/yubai-home.css、動態 assets/yubai-home.js＋assets/vendor/gsap（只有首頁載入，版本號 HOME_VER，不必重套全站）。
 
-HOME_VER = "20261124a"
+HOME_VER = "20261208a"
 
 TOPICS = [  # 編號、標題、一句話、圖、連結、對應 7 問第 2 題的標籤、圖說
     ("01", "鳳凰電波", "會緊，跟會拉不是同一件事。", "t-rf", "topics/thermage.html", "質地", "蘇菲手拿電波手把"),
@@ -742,9 +1014,9 @@ QUESTIONS = [
 FLOATS = [(8, 0, -10), (9, -3, -12), (8.5, -5, -9), (9.5, -2, -12), (8, -6, -10)]   # 每張卡各自的漂浮節奏（秒、起點、幅度 px）
 # 首屏 A 版的 4 張照片：檔名、取景點（臉的位置）、替代文字、照片下字卡的那段經歷（{n}＝文章篇數）
 HERO_A = [("ha-1", "50% 18%", "蘇菲站在窗邊微笑", "前醫學中心護理師 5 年"),
-          ("ha-2", "45% 20%", "", "心臟醫材 10 年"),
-          ("ha-3", "55% 24%", "", "醫美診所營運總監"),
-          ("ha-4", "52% 22%", "", "{n} 篇醫美判斷長文")]
+          ("ha-2", "45% 20%", "蘇菲與心臟醫材專業背景形象照", "心臟醫材 10 年"),
+          ("ha-3", "55% 24%", "蘇菲於諮詢室檢視醫美療程資料", "醫美診所營運總監"),
+          ("ha-4", "52% 22%", "蘇菲餘白醫美判斷力作者形象照", "{n} 篇醫美判斷長文")]
 
 
 def home_atlas(metas: list[dict]) -> str:
@@ -777,7 +1049,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
     feat, rest = (metas[0], metas[1:1 + HOME_CARDS]) if metas else (None, [])
 
     def jimg(a):
-        return f'<figure><img src="{a["img"]}"{focus_attr(a)} alt="" loading="lazy" decoding="async" /></figure>' if a["img"] else "<figure></figure>"
+        return f'<figure><img src="{a["img"]}"{focus_attr(a)} alt="{esc(a["title"])}" loading="lazy" decoding="async" /></figure>' if a["img"] else "<figure></figure>"
 
     def fl(i):
         dur, dl, amp = FLOATS[i % len(FLOATS)]
@@ -830,10 +1102,17 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>蘇菲餘白｜醫美判斷力與療程諮詢筆記</title>
 <meta name="description" content="蘇菲餘白整理醫美療程、抗老選擇、診所諮詢與消費判斷。用 15 年醫療與醫美營運經驗，把複雜療程變成問得出口的問題。" />
+<meta property="og:site_name" content="{BRAND}" />
+<meta property="og:locale" content="zh_TW" />
 <meta property="og:title" content="蘇菲餘白｜醫美判斷力與療程諮詢筆記" />
 <meta property="og:description" content="做醫美前，先把療程、預算、風險與診所話術看懂。" />
 <meta property="og:type" content="website" />
+<meta property="og:url" content="{SITE_URL}/" />
 <meta property="og:image" content="{SITE_URL}/assets/sophie-lib/formal-seated.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="蘇菲餘白｜醫美判斷力與療程諮詢筆記" />
+<meta name="twitter:description" content="做醫美前，先把療程、預算、風險與診所話術看懂。" />
+<meta name="twitter:image" content="{SITE_URL}/assets/sophie-lib/formal-seated.jpg" />
 <link rel="canonical" href="{SITE_URL}/" />
 <link rel="alternate" type="application/rss+xml" title="{BRAND}" href="feed.xml" />
 <link rel="sitemap" type="application/xml" href="sitemap.xml" />
@@ -850,7 +1129,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
     <div class="hwrap ha-grid">
       <div class="ha-text">
         <p class="eyebrow ha-in">Aesthetic Judgment Notes</p>
-        <h1 id="hero-t" class="ha-title" aria-label="{BRAND}">{title}</h1>
+        <h1 id="hero-t" class="ha-title" aria-label="{BRAND}"><span class="sr-only">{BRAND}</span>{title}</h1>
         <p class="hero-line ha-in"><span>不是叫你跟風變美，</span><span>而是先看懂療程、預算、風險與診所現場邏輯。</span></p>
         <div class="cta-row ha-in">
           <a class="btn btn-p" href="consult.html">整理我的諮詢問題 <span class="arr" aria-hidden="true">→</span></a>
@@ -892,7 +1171,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
   </section>
 
   <section class="why" aria-labelledby="why-t">
-    <div class="why-bg par" data-depth="0.08"><img src="{h("why-plum")}" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></div>
+    <div class="why-bg par" data-depth="0.08" aria-hidden="true"><img src="{h("why-plum")}" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async" /></div>
     <span class="v-big" aria-hidden="true">餘白</span>
     <div class="hwrap">
       <div class="door par" data-depth="-0.06">
@@ -957,7 +1236,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
       <div class="card-grid journal-rail">
         {cards}
       </div>
-      <div class="center reveal"><a class="btn btn-s" href="letters/index.html">看全部 {n} 篇文章</a></div>
+      <div class="center reveal"><a class="btn btn-s" href="letters/">看全部 {n} 篇文章</a></div>
     </div>
   </section>
 
@@ -976,7 +1255,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
   </section>
 
   <section class="band" aria-labelledby="band-t">
-    <div class="band-bg par" data-depth="0.10"><img src="{h("hero-plum")}" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></div>
+    <div class="band-bg par" data-depth="0.10" aria-hidden="true"><img src="{h("hero-plum")}" alt="" aria-hidden="true" width="1536" height="1024" loading="lazy" decoding="async" /></div>
     <div class="hwrap">
       <p class="eyebrow reveal">Next Step</p>
       <h2 id="band-t" class="lines reveal" style="--d:80ms"><span>把想做的療程，</span><span>先整理成問得出口的問題。</span></h2>
@@ -1074,16 +1353,17 @@ def render_column_page(cid: str, metas: list[dict]) -> str:
     others = "".join(f'<a href="../{COLUMN_PAGES[c][0]}">{html.escape(col_name(c), quote=False)}</a>'
                      for c in COLUMN_PAGES if c != cid)
     desc = f"{BRAND}欄目「{name}」：{intro}"
+    og_img = f"{SITE_URL}/assets/{img}.jpg"
     ld = ld_block([
         {"@type": "CollectionPage", "name": f"{name}｜{BRAND}", "url": page_url, "inLanguage": "zh-Hant",
          "description": desc, "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
-         "author": {"@type": "Person", "name": "蘇菲"},
+         "author": _person_ref(),
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(mine), "itemListElement": [
              {"@type": "ListItem", "position": k + 1, "url": f"{SITE_URL}/letters/{a['file']}", "name": a["title"]}
              for k, a in enumerate(mine)]}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
-            {"@type": "ListItem", "position": 2, "name": "文章", "item": f"{SITE_URL}/letters/index.html"},
+            {"@type": "ListItem", "position": 2, "name": "文章", "item": f"{SITE_URL}/letters/"},
             {"@type": "ListItem", "position": 3, "name": name, "item": page_url}]},
     ])
     return f"""<!doctype html>
@@ -1093,10 +1373,17 @@ def render_column_page(cid: str, metas: list[dict]) -> str:
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{html.escape(name, quote=False)}｜{BRAND}</title>
     <meta name="description" content="{esc(desc)}" />
+    <meta property="og:site_name" content="{BRAND}" />
+    <meta property="og:locale" content="zh_TW" />
     <meta property="og:title" content="{esc(name)}｜{BRAND}" />
     <meta property="og:description" content="{esc(desc)}" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="{SITE_URL}/assets/{img}.jpg" />
+    <meta property="og:url" content="{page_url}" />
+    <meta property="og:image" content="{og_img}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{esc(name)}｜{BRAND}" />
+    <meta name="twitter:description" content="{esc(desc)}" />
+    <meta name="twitter:image" content="{og_img}" />
     <link rel="canonical" href="{page_url}" />
     {head_block("../")}
     {ld}
@@ -1118,7 +1405,7 @@ def render_column_page(cid: str, metas: list[dict]) -> str:
         <div class="section-inner y-hub">
 {chr(10).join(secs)}
           <p class="y-h">其他欄目</p>
-          <p class="y-hub-other">{others}<a href="../letters/index.html">看全部文章</a></p>
+          <p class="y-hub-other">{others}<a href="../letters/">看全部文章</a></p>
         </div>
       </section>
     </main>
@@ -1132,11 +1419,14 @@ def render_column_page(cid: str, metas: list[dict]) -> str:
 def build_indexes(repo: Path, extra: dict[str, str] | None = None) -> dict[str, str]:
     """回傳 {"letters/index.html": ..., "index.html": ...}；extra＝尚未寫檔的新文章 {檔名: html}。"""
     metas = collect(repo, extra)
-    return {"letters/index.html": render_letters_index(metas), "index.html": render_home(metas, load_videos(repo)),
-            "letters/articles.json": render_articles_json(metas),
-            "videos.html": render_videos_page(load_videos(repo), metas),
-            "checklist.html": render_checklist_page(),
-            **{COLUMN_PAGES[cid][0]: render_column_page(cid, metas) for cid in COLUMN_PAGES}}
+    return {
+        "letters/index.html": ensure_img_attrs(render_letters_index(metas), repo / "letters"),
+        "index.html": ensure_img_attrs(render_home(metas, load_videos(repo)), repo),
+        "letters/articles.json": render_articles_json(metas),
+        "videos.html": render_videos_page(load_videos(repo), metas),
+        "checklist.html": render_checklist_page(),
+        **{COLUMN_PAGES[cid][0]: render_column_page(cid, metas) for cid in COLUMN_PAGES},
+    }
 
 
 def render_articles_json(metas: list[dict]) -> str:
@@ -1179,36 +1469,73 @@ def _llms_line(rel: str, title: str, desc: str) -> str:
     return f"- [{_md_text(title)}]({SITE_URL}/{rel})" + (f": {d}" if d else "")
 
 
-def render_llms_txt(repo: Path, extra: dict[str, str] | None = None) -> str:
-    """依 llmstxt.org 格式產 llms.txt。文章清單與 letters/articles.json 同一來源（collect）；extra＝尚未寫檔的新文章。"""
-    out = [f"# {BRAND}", "", f"> {LLMS_SUMMARY}", "", LLMS_NOTE, "", "## 文章", ""]
-    for a in collect(repo, extra):
-        out.append(_llms_line(f"letters/{a['file']}", a["title"], a["desc"]))
-
+def _llms_sections(repo: Path, out: list[str]) -> None:
     def section(head: str, files: list[Path]) -> None:
-        rows = [(f.relative_to(repo).as_posix(), *_page_info(f)) for f in files if f.exists()]
+        rows = []
+        for f in files:
+            if not f.exists():
+                continue
+            rel = f.relative_to(repo).as_posix()
+            if rel == "letters/index.html":
+                rel = "letters/"
+            rows.append((rel, *_page_info(f)))
         if rows:
             out.extend(["", f"## {head}", ""] + [_llms_line(*r) for r in rows])
 
-    section("欄目", [repo / v[0] for v in COLUMN_PAGES.values()])
-    section("療程主題", [repo / "treatments.html"] + sorted((repo / "topics").glob("*.html")))
-    section("影片", [repo / "videos.html"])
+    section("核心療程主題（Pillar Pages）", [repo / "treatments.html"] + sorted((repo / "topics").glob("*.html")))
+    section("三大主題欄目（Topic Hubs）", [repo / v[0] for v in COLUMN_PAGES.values()])
+    section("短影片與官方社群", [repo / "videos.html"])
     out.append(f"- [YouTube 頻道]({YT_CHANNEL}): {BRAND}短影片，每支只講一個判斷題")
     out.append(f"- [Instagram @sophie.beautylab]({IG_URL}): {BRAND}的 Instagram，拆解醫美儀器與療程")
+    out.append(f"- [Facebook 粉絲專頁]({FB_PAGE}): {BRAND} Facebook 專頁")
+    out.append(f"- [官方 LINE @371arhqu]({LINE_URL}): 諮詢前問題整理與清單領取")
     section("好物清單", [repo / "picks.html"] + sorted((repo / "picks").glob("*.html")))
-    section("關於", [repo / "about.html", repo / "faq.html", repo / "consult.html", repo / "help.html", repo / "letters" / "index.html"])
-    out += [f"- [RSS 訂閱]({SITE_URL}/feed.xml): 文章更新的 RSS feed",
-            f"- [Sitemap]({SITE_URL}/sitemap.xml): 全站網址清單", ""]
+    section("關於與編輯查證原則", [repo / "about.html", repo / "faq.html", repo / "consult.html", repo / "help.html", repo / "letters" / "index.html"])
+    out += [
+        f"- [完整文章全集索引 (llms-full.txt)]({SITE_URL}/llms-full.txt): 收錄全站全部文章標題、摘要與永久連結",
+        f"- [RSS 訂閱]({SITE_URL}/feed.xml): 文章更新的 RSS feed",
+        f"- [Sitemap]({SITE_URL}/sitemap.xml): 全站網址清單",
+        "",
+    ]
+
+
+def render_llms_txt(repo: Path, extra: dict[str, str] | None = None) -> str:
+    """依 llmstxt.org 規範產出精簡高訊號 llms.txt（核心支柱＋欄目＋最新 20 篇指標文）；全部文章收錄於 llms-full.txt。"""
+    metas = collect(repo, extra)
+    out = [
+        f"# {BRAND}",
+        "",
+        f"> {LLMS_SUMMARY}",
+        "",
+        LLMS_NOTE + f" 完整 {len(metas)} 篇文章索引見 {SITE_URL}/llms-full.txt。",
+        "",
+        f"## 最新指標文章（前 20 篇／共 {len(metas)} 篇）",
+        "",
+    ]
+    for a in metas[:20]:
+        out.append(_llms_line(f"letters/{a['file']}", a["title"], a["desc"]))
+    _llms_sections(repo, out)
+    return "\n".join(out)
+
+
+def render_llms_full_txt(repo: Path, extra: dict[str, str] | None = None) -> str:
+    """完整版 llms-full.txt：收錄全站所有文章＋支柱頁＋欄目＋選品頁，供深度 AI 檢索使用。"""
+    metas = collect(repo, extra)
+    out = [f"# {BRAND}（完整內容索引）", "", f"> {LLMS_SUMMARY}", "", LLMS_NOTE, "", f"## 全部文章（共 {len(metas)} 篇）", ""]
+    for a in metas:
+        out.append(_llms_line(f"letters/{a['file']}", a["title"], a["desc"]))
+    _llms_sections(repo, out)
     return "\n".join(out)
 
 
 def write_llms(repo: Path, extra: dict[str, str] | None = None) -> bool:
-    f = repo / "llms.txt"
-    text = render_llms_txt(repo, extra)
-    if f.exists() and f.read_text(encoding="utf-8") == text:
-        return False
-    f.write_text(text, encoding="utf-8", newline="\n")
-    return True
+    changed = False
+    for fname, content in (("llms.txt", render_llms_txt(repo, extra)), ("llms-full.txt", render_llms_full_txt(repo, extra))):
+        f = repo / fname
+        if not f.exists() or f.read_text(encoding="utf-8") != content:
+            f.write_text(content, encoding="utf-8", newline="\n")
+            changed = True
+    return changed
 
 
 # ---------------------------------------------------------------- 2026-10-20：AEO／內部連結／欄目／補洞
@@ -1232,14 +1559,25 @@ PAGE_DESC = {
     "consult.html": "諮詢前先整理四件事：真正困擾、療程期待、風險與限制、診間問句，另附傳訊息前可以先準備的照片與資料清單。",
 }
 
-# 五個療程主題頁（網址不動）：（顯示名, 檔案, 關鍵字）
+# 五個療程主題頁（網址不動）：（顯示名, 檔案, 關鍵字）——強化 Pillar-Cluster 站內權重回連
 TOPIC_PAGES = [
-    ("鳳凰電波", "topics/thermage.html", "電波|Thermage|鳳凰"),
-    ("音波拉提", "topics/ultherapy.html", "音波|Ultherapy|Ulthera"),
-    ("玻尿酸", "topics/hyaluronic-acid.html", "玻尿酸|填充|Filler"),
-    ("肉毒", "topics/botox.html", "肉毒|Botox"),
-    ("水光", "topics/skinbooster.html", "水光|PN|PDRN|Skinbooster|skin booster"),
+    ("鳳凰電波", "topics/thermage.html", "電波|Thermage|鳳凰|微針電波|Morpheus|緊實|皮鬆|熱能"),
+    ("音波拉提", "topics/ultherapy.html", "音波|Ultherapy|Ulthera|海芙|拉提|下垂|嘴邊肉|輪廓線|筋膜"),
+    ("玻尿酸", "topics/hyaluronic-acid.html", "玻尿酸|填充|Filler|饅化|法令紋|淚溝|蘋果肌|臉凹|凹陷|晶亮瓷|膠原|再生"),
+    ("肉毒", "topics/botox.html", "肉毒|Botox|咀嚼肌|皺眉|抬頭紋|魚尾紋|表情僵"),
+    ("水光", "topics/skinbooster.html", "水光|PN|PDRN|Skinbooster|skin booster|外泌體|皮秒|雷射|膚質|毛孔|痘疤"),
 ]
+
+PAGE_OG_IMG = {
+    "about.html": f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg",
+    "treatments.html": f"{SITE_URL}/assets/sophie-lib/consult-reading.jpg",
+    "faq.html": f"{SITE_URL}/assets/sophie-lib/consult-listen-beige.jpg",
+    "consult.html": f"{SITE_URL}/assets/sophie-lib/consent-signing.jpg",
+    "help.html": f"{SITE_URL}/assets/sophie-lib/consult-listen-cup.jpg",
+    "privacy.html": f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg",
+    "picks.html": f"{SITE_URL}/assets/sophie-portrait-laugh.jpg",
+}
+SOCIAL_RE = re.compile(r"\s*<!--yubai:social-->.*?<!--/yubai:social-->", re.S)
 
 # 三個欄目（2026-10-20 蘇菲拍板；來源 sophie-agent\topics\columns.json）。
 # 歸屬規則：優先讀 sophie-agent\topics\column_keywords.json（另一位 agent 維護；尚未建立時用下面這組標題／內文關鍵字）。
@@ -1381,8 +1719,50 @@ def _body_paras(text: str) -> list[str]:
     return out
 
 
+def ensure_social_meta(text: str, page_path: Path, root: Path) -> str:
+    """確保每一頁皆具備完整 Open Graph 與 Twitter Card（缺才補入 <!--yubai:social--> 區塊，可重複執行結果不變）。"""
+    text = SOCIAL_RE.sub("", text)
+    rel = page_path.resolve().relative_to(root.resolve()).as_posix()
+    cm = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', text)
+    canon = cm.group(1) if cm else (f"{SITE_URL}/" if rel == "index.html" else (f"{SITE_URL}/letters/" if rel == "letters/index.html" else f"{SITE_URL}/{rel}"))
+    tm = re.search(r"<title>(.*?)</title>", text, re.S)
+    title = _plain(tm.group(1)) if tm else BRAND
+    desc = _meta_content(text, "name", "description") or _meta_content(text, "property", "og:description") or PAGE_DESC.get(rel) or SITE_DESC
+    og_title = _meta_content(text, "property", "og:title") or title
+    og_desc = _meta_content(text, "property", "og:description") or desc
+    og_img = _meta_content(text, "property", "og:image") or PAGE_OG_IMG.get(rel) or f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg"
+    og_type = "article" if (page_path.parent.name in ("letters", "topics", "picks")) else "website"
+    tags = []
+    if 'property="og:site_name"' not in text:
+        tags.append(f'<meta property="og:site_name" content="{BRAND}" />')
+    if 'property="og:locale"' not in text:
+        tags.append('<meta property="og:locale" content="zh_TW" />')
+    if 'property="og:title"' not in text:
+        tags.append(f'<meta property="og:title" content="{esc(og_title)}" />')
+    if 'property="og:description"' not in text:
+        tags.append(f'<meta property="og:description" content="{esc(og_desc)}" />')
+    if 'property="og:type"' not in text:
+        tags.append(f'<meta property="og:type" content="{og_type}" />')
+    if 'property="og:url"' not in text:
+        tags.append(f'<meta property="og:url" content="{esc(canon)}" />')
+    if 'property="og:image"' not in text:
+        tags.append(f'<meta property="og:image" content="{esc(og_img)}" />')
+    if 'name="twitter:card"' not in text:
+        tags.append('<meta name="twitter:card" content="summary_large_image" />')
+    if 'name="twitter:title"' not in text:
+        tags.append(f'<meta name="twitter:title" content="{esc(og_title)}" />')
+    if 'name="twitter:description"' not in text:
+        tags.append(f'<meta name="twitter:description" content="{esc(og_desc)}" />')
+    if 'name="twitter:image"' not in text:
+        tags.append(f'<meta name="twitter:image" content="{esc(og_img)}" />')
+    if not tags:
+        return text
+    blk = "<!--yubai:social-->\n    " + "\n    ".join(tags) + "\n    <!--/yubai:social-->"
+    return text.replace("</head>", f"    {blk}\n  </head>", 1)
+
+
 def ensure_seo_head(text: str, page_path: Path, root: Path) -> str:
-    """補 canonical 與 meta description（缺才補；已有的不動）。"""
+    """補 canonical、meta description、Open Graph 與 Twitter Card（缺才補；已有的不動）。"""
     rel = page_path.resolve().relative_to(root.resolve()).as_posix()
     add = []
     if not CANON_RE.search(text):
@@ -1393,9 +1773,9 @@ def ensure_seo_head(text: str, page_path: Path, root: Path) -> str:
             desc = make_desc(_body_paras(text))
         if desc:
             add.append(f'<meta name="description" content="{esc(desc)}" />')
-    if not add:
-        return text
-    return re.sub(r"(</title>)", lambda m: m.group(1) + "".join("\n    " + a for a in add), text, count=1)
+    if add:
+        text = re.sub(r"(</title>)", lambda m: m.group(1) + "".join("\n    " + a for a in add), text, count=1)
+    return ensure_social_meta(text, page_path, root)
 
 
 def fix_md_leftovers(text: str) -> str:
@@ -1473,7 +1853,7 @@ def article_aeo_block(me: dict, metas: list[dict], with_cta: bool) -> str:
     prev_a = order[idx - 1] if idx > 0 else None
     next_a = order[idx + 1] if 0 <= idx < len(order) - 1 else None
     skip = {a["file"] for a in (prev_a, next_a) if a}
-    rel = related_for(me, [a for a in metas if a["file"] not in skip], 3)   # 上下篇另外有位置，延伸閱讀不重複
+    rel = related_for(me, [a for a in metas if a["file"] not in skip], 5)   # 靜態 HTML 產出 5 篇相關延伸（對爬蟲與 AI Bot 完全可見）
     topics = [(l, f) for l, f, _ in TOPIC_PAGES if l in me["cats"]]
     topics.sort(key=lambda x: -me["cats"][x[0]])
     topic_line = "".join(f'<a href="../{f}">{l}</a>' for l, f in topics[:2])
@@ -1514,12 +1894,12 @@ def topic_aeo_block(label: str, metas: list[dict]) -> str:
         rel = ('<p class="y-h">這個主題的延伸文章</p><ul class="y-list">'
                + "".join(_li(f"../letters/{a['file']}", a["title"], f"<small>No.{a['issue']}</small>") for a in mine) + "</ul>")
     return ('<!--yubai:aeo-->\n      <section class="section y-topic-more"><div class="section-inner">' + rel
-            + _cols_html(metas, "../") + '<p class="y-all"><a href="../letters/index.html">看全部文章 →</a></p></div></section>\n      <!--/yubai:aeo-->')
+            + _cols_html(metas, "../") + '<p class="y-all"><a href="../letters/">看全部文章 →</a></p></div></section>\n      <!--/yubai:aeo-->')
 
 
 def columns_nav_block(metas: list[dict]) -> str:
     return ('<!--yubai:aeo-->\n      <section class="section y-topic-more"><div class="section-inner">' + _cols_html(metas, "")
-            + '<p class="y-all"><a href="letters/index.html">看全部文章 →</a></p></div></section>\n      <!--/yubai:aeo-->')
+            + '<p class="y-all"><a href="letters/">看全部文章 →</a></p></div></section>\n      <!--/yubai:aeo-->')
 
 
 def enhance_page(text: str, page_path: Path, metas: list[dict] | None) -> str:
@@ -1704,7 +2084,7 @@ def yt_player(v: dict) -> str:
                 "if(n.length){this.src=n.shift();this.dataset.next=n.join(' ')}else{this.onerror=this.onload=null}")
     check = f"if(this.naturalWidth&&this.naturalWidth<=120){{{fallback}}}"
     return (f'<a class="y-yt" href="{yt_watch(vid)}" data-yt="{vid}" rel="noopener" aria-label="播放影片：{esc(v["title"])}">'
-            f'<img loading="lazy" decoding="async" src="{urls[0]}" data-next="{" ".join(urls[1:])}" onerror="{fallback}" onload="{check}" alt="" width="1080" height="1920" />'
+            f'<img loading="lazy" decoding="async" src="{urls[0]}" data-next="{" ".join(urls[1:])}" onerror="{fallback}" onload="{check}" alt="{esc(v["title"])} 短影片縮圖" width="1080" height="1920" />'
             f'<span class="y-yt-play" aria-hidden="true"></span></a>')
 
 
@@ -1759,12 +2139,19 @@ def render_videos_page(videos: list[dict], metas: list[dict]) -> str:
                      f'              <p>{html.escape(v["description"], quote=False)}</p>\n'
                      f'              <p class="y-yt-links">{"".join(links)}</p>\n            </article>')
     desc = "蘇菲餘白的 YouTube 短影片總覽：一支影片只講一個醫美或健康判斷題，有寫成文章的，影片下面直接附上完整文章。"
-    ld = ld_block([{
-        "@type": "CollectionPage", "name": f"{BRAND}短影片", "url": page_url, "inLanguage": "zh-Hant", "description": desc,
-        "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
-        "mainEntity": {"@type": "ItemList", "itemListElement": [
-            {"@type": "ListItem", "position": k + 1, "item": video_ld(v)} for k, v in enumerate(_videos_sorted(videos))]},
-    }]) if videos else ""
+    og_img = f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg"
+    ld = ld_block([
+        {
+            "@type": "CollectionPage", "name": f"{BRAND}短影片", "url": page_url, "inLanguage": "zh-Hant", "description": desc,
+            "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
+            "mainEntity": {"@type": "ItemList", "itemListElement": [
+                {"@type": "ListItem", "position": k + 1, "item": video_ld(v)} for k, v in enumerate(_videos_sorted(videos))]},
+        },
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "短影片", "item": page_url},
+        ]},
+    ]) if videos else ""
     return f"""<!doctype html>
 <html lang="zh-Hant">
   <head>
@@ -1772,10 +2159,17 @@ def render_videos_page(videos: list[dict], metas: list[dict]) -> str:
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>短影片｜{BRAND}</title>
     <meta name="description" content="{esc(desc)}" />
+    <meta property="og:site_name" content="{BRAND}" />
+    <meta property="og:locale" content="zh_TW" />
     <meta property="og:title" content="短影片｜{BRAND}" />
     <meta property="og:description" content="{esc(desc)}" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="{SITE_URL}/assets/sophie-lib/formal-seated.jpg" />
+    <meta property="og:url" content="{page_url}" />
+    <meta property="og:image" content="{og_img}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="短影片｜{BRAND}" />
+    <meta name="twitter:description" content="{esc(desc)}" />
+    <meta name="twitter:image" content="{og_img}" />
     <link rel="canonical" href="{page_url}" />
     {head_block("")}
     {ld}
@@ -1790,7 +2184,7 @@ def render_videos_page(videos: list[dict], metas: list[dict]) -> str:
           <p class="letter-dek">一支短片只講一個問題。想看來龍去脈，影片下面有完整文章可以接著讀；新影片會先上 YouTube 頻道。</p>
           <div class="hero-actions">
             <a class="button primary" href="{YT_CHANNEL}" rel="noopener">到 YouTube 頻道</a>
-            <a class="button secondary" href="letters/index.html">看全部文章</a>
+            <a class="button secondary" href="letters/">看全部文章</a>
           </div>
         </div>
       </section>
@@ -1843,10 +2237,17 @@ def render_checklist_page() -> str:
     <title>醫美消費前必問的 7 個問題｜{BRAND}</title>
     <meta name="robots" content="noindex" />
     <meta name="description" content="進診間前，把這 7 題問清楚：想改善什麼、療程處理哪一層、不如預期怎麼辦、恢復期能不能配合、預算怎麼抓、哪些話要先停、出事誰負責。" />
+    <meta property="og:site_name" content="{BRAND}" />
+    <meta property="og:locale" content="zh_TW" />
     <meta property="og:title" content="醫美消費前必問的 7 個問題｜{BRAND}" />
     <meta property="og:description" content="進診間前先問清楚，截圖存著，諮詢時一題一題對。" />
     <meta property="og:type" content="article" />
+    <meta property="og:url" content="{SITE_URL}/checklist.html" />
     <meta property="og:image" content="{SITE_URL}/assets/line/checklist-card.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="醫美消費前必問的 7 個問題｜{BRAND}" />
+    <meta name="twitter:description" content="進診間前先問清楚，截圖存著，諮詢時一題一題對。" />
+    <meta name="twitter:image" content="{SITE_URL}/assets/line/checklist-card.jpg" />
     <link rel="canonical" href="{SITE_URL}/checklist.html" />
     {head_block("")}
   </head>
@@ -1867,7 +2268,7 @@ def render_checklist_page() -> str:
 {more}
           </ol>
           <p class="y-ck-note">這份清單只幫你把問題問對，不取代醫師面診。想把自己的狀況整理成問題，可以直接在 LINE 問蘇菲。</p>
-          <div class="hero-actions"><a class="button primary" href="consult.html">看諮詢整理方式</a><a class="button secondary" href="letters/index.html">看全部文章</a></div>
+          <div class="hero-actions"><a class="button primary" href="consult.html">看諮詢整理方式</a><a class="button secondary" href="letters/">看全部文章</a></div>
         </div>
       </section>
     </main>
@@ -1993,10 +2394,10 @@ def check_site(repo: Path) -> tuple[list[str], list[str]]:
         # 2026-11-03 蘇菲「我通通都要做」：有「常見問題」小節的文章頁必須帶 FAQPage（取代 10/20「規定不加」）
         if f.parent.name == "letters" and re.match(r"\d{3}", f.name) and FAQ_SEC_RE.search(_t) and '"FAQPage"' not in _t:
             errors.append(f"{_rel}：有「常見問題」小節但缺 FAQPage 結構化資料（重跑 apply-theme）")
-        elif '"FAQPage"' in _t and not FAQ_SEC_RE.search(_t):
-            warns.append(f"{_rel}：有 FAQPage 但找不到「常見問題」小節，確認一下")
+        elif '"FAQPage"' in _t and not (FAQ_SEC_RE.search(_t) or TOPIC_FAQ_SEC_RE.search(_t) or f.name == "faq.html" or f.parent.name == "picks"):
+            warns.append(f"{_rel}：有 FAQPage 但找不到問答區塊，確認一下")
         # 訪客統計：有 token 就每頁剛好一段且是最新的；沒有 token 就不能留舊代碼
-        if '<header class="site-header"' in _t:
+        if '<header class="site-header"' in _t and f.name != "404.html":
             n = len(ANALYTICS_RE.findall(_t))
             if blk and (n != 1 or blk not in _t):
                 errors.append(f"{_rel}：訪客統計代碼缺少、重複或不是最新的 token（重跑 apply-theme）")
@@ -2007,9 +2408,23 @@ def check_site(repo: Path) -> tuple[list[str], list[str]]:
 
 # ---------------------------------------------------------------- 全站重套
 
+def _picks_index_ld() -> str:
+    url = f"{SITE_URL}/picks.html"
+    return ld_block([
+        {"@type": "CollectionPage", "name": f"蘇菲私藏清單｜{BRAND}", "url": url, "inLanguage": "zh-Hant",
+         "description": "蘇菲自己會用、也常被問的保養與防曬好物清單。每樣都寫清楚為什麼選它、什麼時候先別用。",
+         "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE_URL + "/"},
+         "author": _person_ref()},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首頁", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "蘇菲私藏清單", "item": url},
+        ]},
+    ])
+
+
 def apply_theme(repo: Path) -> list[str]:
     touched = []
-    # picks.html 由 affiliate_sync.py 自己產（已用同一組 head/header/footer 函式），不在這裡重套，免得兩邊互相改空白造成每次都有 diff
+    # picks.html 由 affiliate_sync.py 自己產（已用同一組 head/header/footer 函式），這裡只補齊 header/footer/social/ld/analytics
     # videos.html 由 build_indexes 整頁產生，也不重套
     targets = [(f, "") for f in repo.glob("*.html") if f.name not in ("index.html", "404.html", "picks.html", "videos.html", "checklist.html")]
     targets += [(f, "../") for f in (repo / "letters").glob("*.html") if f.name != "index.html"]
@@ -2028,10 +2443,27 @@ def apply_theme(repo: Path) -> list[str]:
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(text, encoding="utf-8", newline="\n")
             touched.append(rel)
+    # picks.html 與 picks/*.html：同步 header/footer/head/social/ld（不改動商品卡正文）
+    for f, p in [(repo / "picks.html", "")] + [(x, "../") for x in sorted((repo / "picks").glob("*.html"))]:
+        if not f.exists():
+            continue
+        old = f.read_text(encoding="utf-8")
+        new = re.sub(r"\s*<!--yubai:head-->.*?<!--/yubai:head-->", "", old, flags=re.S)
+        new = new.replace("</head>", f"    {head_block(p)}\n  </head>", 1)
+        new = re.sub(r'<header class="site-header".*?</header>', lambda _: header_block(p), new, count=1, flags=re.S)
+        new = re.sub(r'<footer class="site-footer.*?</footer>', lambda _: footer_block(p), new, count=1, flags=re.S)
+        new = re.sub(r'<script src="[^"]*assets/yubai\.js[^"]*" defer></script>', f'<script src="{p}assets/yubai.js?v={ASSET_VER}" defer></script>', new, count=1)
+        new = ensure_social_meta(new, f, repo)
+        if f.name == "picks.html":
+            new = LD_RE.sub("", new)
+            new = new.replace("</head>", f"    {_picks_index_ld()}\n  </head>", 1)
+        if new != old:
+            f.write_text(new, encoding="utf-8", newline="\n")
+            touched.append(f.relative_to(repo).as_posix())
     # 訪客統計：上面兩步產的頁已經帶好；這裡補其餘有網站頁首的頁（好物清單由別的產線產）
     blk = analytics_block(repo)
     for f in sorted(repo.rglob("*.html")):
-        if ".git" in f.parts:
+        if ".git" in f.parts or f.name == "404.html":
             continue
         old = f.read_text(encoding="utf-8")
         new = ensure_analytics(old, blk)
@@ -2044,7 +2476,7 @@ def apply_theme(repo: Path) -> list[str]:
     if sm:
         touched.append("sitemap.xml")
     if write_llms(repo):
-        touched.append("llms.txt")
+        touched.extend(["llms.txt", "llms-full.txt"])
     missing = [v["id"] for v in load_videos(repo) if not v.get("publishedDate")]
     if missing:
         print(f"[videos] {len(missing)} 支影片還沒填 publishedDate（VideoObject 會缺 uploadDate）：{', '.join(missing)}",
