@@ -2425,6 +2425,21 @@ def _picks_index_ld() -> str:
     ])
 
 
+def theme_picks_page(text: str, page_path: Path, repo: Path, p: str) -> str:
+    """picks.html（p=""）與 picks/*.html（p="../"）：同步 head/header/footer/social/ld，不改動商品卡正文；重跑結果不變。
+    apply-theme 和 affiliate_sync.py 共用這一個（2026-12-09：affiliate_sync 自己產頁沒過這一段，每次同步都把 og／twitter 標記拿掉）。"""
+    new = re.sub(r"\s*<!--yubai:head-->.*?<!--/yubai:head-->", "", text, flags=re.S)
+    new = new.replace("</head>", f"    {head_block(p)}\n  </head>", 1)
+    new = re.sub(r'<header class="site-header".*?</header>', lambda _: header_block(p), new, count=1, flags=re.S)
+    new = re.sub(r'<footer class="site-footer.*?</footer>', lambda _: footer_block(p), new, count=1, flags=re.S)
+    new = re.sub(r'<script src="[^"]*assets/yubai\.js[^"]*" defer></script>', f'<script src="{p}assets/yubai.js?v={ASSET_VER}" defer></script>', new, count=1)
+    new = ensure_social_meta(new, page_path, repo)
+    if page_path.name == "picks.html":
+        new = LD_RE.sub("", new)
+        new = new.replace("</head>", f"    {_picks_index_ld()}\n  </head>", 1)
+    return new
+
+
 def apply_theme(repo: Path) -> list[str]:
     touched = []
     # picks.html 由 affiliate_sync.py 自己產（已用同一組 head/header/footer 函式），這裡只補齊 header/footer/social/ld/analytics
@@ -2451,15 +2466,7 @@ def apply_theme(repo: Path) -> list[str]:
         if not f.exists():
             continue
         old = f.read_text(encoding="utf-8")
-        new = re.sub(r"\s*<!--yubai:head-->.*?<!--/yubai:head-->", "", old, flags=re.S)
-        new = new.replace("</head>", f"    {head_block(p)}\n  </head>", 1)
-        new = re.sub(r'<header class="site-header".*?</header>', lambda _: header_block(p), new, count=1, flags=re.S)
-        new = re.sub(r'<footer class="site-footer.*?</footer>', lambda _: footer_block(p), new, count=1, flags=re.S)
-        new = re.sub(r'<script src="[^"]*assets/yubai\.js[^"]*" defer></script>', f'<script src="{p}assets/yubai.js?v={ASSET_VER}" defer></script>', new, count=1)
-        new = ensure_social_meta(new, f, repo)
-        if f.name == "picks.html":
-            new = LD_RE.sub("", new)
-            new = new.replace("</head>", f"    {_picks_index_ld()}\n  </head>", 1)
+        new = theme_picks_page(old, f, repo, p)
         if new != old:
             f.write_text(new, encoding="utf-8", newline="\n")
             touched.append(f.relative_to(repo).as_posix())
