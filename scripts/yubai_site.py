@@ -31,7 +31,7 @@ from pathlib import Path
 SITE_URL = "https://sophieyubai.com"
 LINE_URL = "https://line.me/R/ti/p/@371arhqu"
 YT_CHANNEL = "https://www.youtube.com/channel/UCq-gFBlAjGaeJ6UAzMXzuyw"
-FB_PAGE = "https://www.facebook.com/profile.php?id=100080504551842"
+FB_PAGE = "https://www.facebook.com/sophieyubai"
 IG_URL = "https://www.instagram.com/sophie.beautylab/"   # 2026-11-03 蘇菲同意加入（Google AI 摘要主要引用這個帳號）
 SOCIAL = [LINE_URL, YT_CHANNEL, FB_PAGE, IG_URL]         # Organization／Person 的 sameAs 共用
 BRAND = "蘇菲餘白"
