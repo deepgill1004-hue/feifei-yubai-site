@@ -1,0 +1,77 @@
+/* 專題頁：臉的老化，是一層一層發生的（捲動視差）｜只作用在 body.fl-page */
+.fl-page { --fl-ink: #2b241f; --fl-soft: #5a4d42; --fl-cream: #f7f0e6; --fl-milk: #efe3d3; --fl-caramel: #a8794f; --fl-accent: #8a4a3a; background: var(--fl-cream); color: var(--fl-ink); }
+.fl-page .site-header:not(.scrolled) { color: var(--fl-ink); }
+.fl-page .site-header:not(.scrolled) nav { color: var(--fl-soft); }
+.fl-page .site-header:not(.scrolled) nav a:hover { color: var(--fl-accent); }
+.fl-page .site-header:not(.scrolled) .nav-cta { background: transparent; border-color: var(--fl-accent); color: var(--fl-accent) !important; }
+
+/* 一屏＝釘住的舞台＋從下面捲上來的文字 */
+.fl-scene { position: relative; }
+.fl-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--fl-milk); }
+.fl-frame { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.fl-l { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; user-select: none; pointer-events: none; transform-origin: 50% 50%; }
+.fl-bg { z-index: 1; }
+.fl-mid { z-index: 3; }
+.fl-near { z-index: 4; }
+.fl-scene.is-live .fl-l, .fl-scene.is-live .fl-title { will-change: transform; }
+
+/* 封面大標：夾在背景和人物中間 */
+.fl-title { position: absolute; z-index: 2; left: 7%; top: 30%; margin: 0; font-family: var(--y-serif, "Noto Serif TC", serif); font-weight: 900; color: var(--fl-ink); line-height: 1.16; letter-spacing: 0.04em; font-size: clamp(2.6rem, min(6.4vw, 11.5vh), 7.6rem); text-wrap: balance; }
+.fl-title span { display: block; }
+
+/* 文字層 */
+.fl-copywrap { position: relative; z-index: 5; margin-top: -100vh; margin-top: -100svh; padding: 62vh 0 58vh; padding: 62svh 0 58svh; pointer-events: none; }
+.fl-cover .fl-copywrap { padding-top: 96svh; padding-bottom: 36svh; }
+.fl-copy { pointer-events: auto; position: relative; width: min(34rem, 42vw); margin-left: 7vw; padding: 1.6rem 0; }
+.fl-copy::before { content: ""; position: absolute; inset: -18% -22%; z-index: -1; background: radial-gradient(closest-side, rgba(247, 240, 230, 0.9), rgba(247, 240, 230, 0.6) 55%, rgba(247, 240, 230, 0)); }
+.fl-copy h2 { font-family: var(--y-serif, serif); font-weight: 900; font-size: clamp(1.7rem, min(2.8vw, 5vh), 2.7rem); line-height: 1.3; margin: 0 0 1rem; color: var(--fl-ink); letter-spacing: 0.02em; }
+.fl-copy h2 small { display: block; font-size: 0.5em; letter-spacing: 0.18em; color: var(--fl-caramel); font-weight: 700; margin-bottom: 0.5rem; }
+.fl-copy p { font-size: clamp(1.02rem, 1.15vw, 1.14rem); line-height: 1.95; margin: 0 0 1rem; color: var(--fl-ink); }
+.fl-copy a { color: var(--fl-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.fl-copy .fl-src { font-size: 0.82em; text-decoration: none; color: var(--fl-caramel); white-space: nowrap; }
+.fl-copy .fl-src:hover { text-decoration: underline; }
+.fl-go { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
+.fl-go a { display: inline-block; padding: 0.55rem 1.05rem; border: 1px solid var(--fl-caramel); border-radius: 99px; color: var(--fl-ink); text-decoration: none; font-size: 0.95rem; background: rgba(247, 240, 230, 0.75); }
+.fl-go a:hover { background: var(--fl-ink); color: var(--fl-cream); border-color: var(--fl-ink); }
+.fl-dek { font-size: clamp(1.1rem, 1.35vw, 1.28rem) !important; }
+
+/* 深度刻度（桌機）：現在看到第幾層 */
+.fl-depth { position: fixed; z-index: 40; right: 2.2vw; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 0.9rem; opacity: 0; transition: opacity 0.4s; pointer-events: none; }
+.fl-depth.on { opacity: 1; pointer-events: auto; }
+.fl-depth a { display: flex; align-items: center; justify-content: flex-end; gap: 0.55rem; font-size: 0.82rem; color: var(--fl-soft); text-decoration: none; letter-spacing: 0.08em; }
+.fl-depth a::after { content: ""; width: 1.6rem; height: 2px; background: currentColor; opacity: 0.45; transition: width 0.3s, opacity 0.3s; }
+.fl-depth a.on { color: var(--fl-accent); font-weight: 700; }
+.fl-depth a.on::after { width: 2.6rem; opacity: 1; }
+
+/* 結尾文章區 */
+.fl-article { position: relative; z-index: 6; padding: 4.5rem 0 3rem; background-color: var(--fl-cream); background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27220%27 height=%27220%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%270.85%27 numOctaves=%273%27 stitchTiles=%27stitch%27/%3E%3CfeColorMatrix values=%270 0 0 0 0.42 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 0.07 0%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23n)%27/%3E%3C/svg%3E"), radial-gradient(120% 70% at 85% 0%, rgba(214, 186, 150, 0.35), rgba(214, 186, 150, 0) 60%), linear-gradient(180deg, #efe3d3 0, var(--fl-cream) 14rem); }
+.fl-article .fl-inner { width: min(46rem, 90vw); margin: 0 auto; }
+.fl-article h2 { font-family: var(--y-serif, serif); font-weight: 900; font-size: clamp(1.5rem, 2.4vw, 2rem); margin: 2.8rem 0 1rem; line-height: 1.35; }
+.fl-article p, .fl-article li { font-size: 1.06rem; line-height: 1.95; }
+.fl-article a { color: var(--fl-accent); }
+.fl-table { overflow-x: auto; margin: 1.4rem 0; border-radius: 14px; border: 1px solid #e2d4c1; background: #fffaf3; }
+.fl-table table { width: 100%; border-collapse: collapse; min-width: 36rem; font-size: 0.98rem; }
+.fl-table th, .fl-table td { text-align: left; vertical-align: top; padding: 0.85rem 1rem; border-bottom: 1px solid #ecdfcf; line-height: 1.7; }
+.fl-table thead th { background: var(--fl-milk); font-weight: 700; color: var(--fl-ink); }
+.fl-table tbody tr:last-child td { border-bottom: 0; }
+.fl-table td:first-child { font-weight: 700; white-space: nowrap; }
+.fl-sources { font-size: 0.95rem; padding-left: 1.2rem; }
+.fl-sources li { margin-bottom: 0.35rem; line-height: 1.7; }
+.fl-end { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.4rem; }
+.fl-end a { display: inline-block; padding: 0.75rem 1.3rem; border-radius: 99px; text-decoration: none; font-weight: 700; }
+.fl-end .fl-line { background: #06c755; color: #fff; }
+.fl-end .fl-site { border: 1px solid var(--fl-ink); color: var(--fl-ink); }
+
+/* 手機：文字改成米白卡片，圖往主體那一側移 */
+@media (max-width: 760px) {
+  .fl-title { z-index: 5; left: 0; top: auto; bottom: 16%; width: 100vw; padding: 0 6vw; font-size: clamp(2.3rem, 11.5vw, 3.4rem); text-shadow: 0 0 18px rgba(247, 240, 230, 0.85), 0 0 2px rgba(247, 240, 230, 0.9); }
+  .fl-copy { width: auto; margin: 0 4.5vw; padding: 1.3rem 1.25rem; background: rgba(247, 240, 230, 0.93); border-radius: 18px; box-shadow: 0 18px 40px -24px rgba(70, 45, 25, 0.45); }
+  .fl-copy::before { display: none; }
+  .fl-copywrap { padding-top: 70svh; padding-bottom: 50svh; }
+  .fl-cover .fl-copywrap { padding-top: 100svh; }
+  .fl-depth { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fl-title { transform: none !important; opacity: 1 !important; }
+  .fl-depth { transition: none; }
+}

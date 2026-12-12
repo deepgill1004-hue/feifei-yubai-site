@@ -4,8 +4,9 @@
 
 網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。
 
-## 全部文章（共 170 篇）
+## 全部文章（共 171 篇）
 
+- [台南吳姓醫師假學歷考上國考，病人怎麼查醫師？](https://sophieyubai.com/letters/171-fake-diploma-doctor-license-check-20261212.html): 考試院已撤銷吳姓醫師的國考及格資格。看診前上衛福部醫事查詢系統查醫師姓名和執業地點，查不到或對不上就先別看診。
 - [吳紹琥改名吳芮醫師續看診，醫美前怎麼查醫師本名？](https://sophieyubai.com/letters/170-doctor-aesthetic-medicine-20261208.html): 打算做醫美的人，預約前先問醫師本名，到衛福部醫事查詢系統核對。經紀人汪曉虎指稱吳紹琥改用「吳芮醫師」宣傳。
 - [台中和平區衛生所猛健樂案是怎麼回事？](https://sophieyubai.com/letters/169-taichung-health-center-mounjaro-case-20261208.html): 和平區衛生所藥師、護理師涉嫌用衛生所名義訂猛健樂，轉賣給無處方者，案子還在偵查；有人私下賣針，先問哪位醫師開的處方。
 - [換了醫師就不想去，選醫美看醫師還是看機器？](https://sophieyubai.com/letters/168-doctor-aesthetic-medicine-20261208.html): 做光電療程，機器先查有沒有許可證，這是底線；醫師看他有沒有先評估你再選儀器，換醫師就要求重新評估。
@@ -181,6 +182,7 @@
 
 - [療程主題](https://sophieyubai.com/treatments.html): 整理鳳凰電波、音波拉提、玻尿酸、肉毒、水光等醫美療程的判斷重點、常見誤解與諮詢前問題。
 - [肉毒不是除皺針：它是在讓過度用力的肌肉安靜](https://sophieyubai.com/topics/botox.html): 肉毒不只是除皺，它能放鬆過度用力的肌肉。本文用皺眉、咬肌、下巴梅干紋，拆解肉毒前該看的動態表情。
+- [臉的老化，是一層一層發生的：表皮、真皮、筋膜、脂肪和骨頭各找哪種療程](https://sophieyubai.com/topics/face-aging-layers.html): 臉會老，不只是皮膚變差。表皮、真皮、筋膜（SMAS）、脂肪墊和骨頭各自在變，對應的療程也不同：保養與雷射、電波、音波與肉毒、玻尿酸填充。往下捲，一層一層看懂再選。
 - [玻尿酸不是補土：哪裡凹補哪裡為什麼會變腫](https://sophieyubai.com/topics/hyaluronic-acid.html): 玻尿酸填充不是哪裡凹就補哪裡。凹陷可能來自支撐、陰影、組織位移或容量不足。本文整理填充前必問問題。
 - [水光不是補水：真正差別在於妳打進去的是什麼](https://sophieyubai.com/topics/skinbooster.html): 水光不是單純補水，不同成分與來源會影響效果和風險。本文整理水光常見成分、適合族群與諮詢前必問清單。
 - [鳳凰電波不是拉皮：妳真正買到的是緊實感](https://sophieyubai.com/topics/thermage.html): 鳳凰電波不是拉皮，它主要改善的是皮膚緊實感與質地疲態。本文用皮鬆、組織位移、期待值三個角度，幫你判斷是否適合。
