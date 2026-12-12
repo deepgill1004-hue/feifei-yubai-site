@@ -64,7 +64,7 @@
 
 /* 手機：文字改成米白卡片，圖往主體那一側移 */
 @media (max-width: 760px) {
-  .fl-title { z-index: 5; left: 0; top: auto; bottom: 16%; width: 100vw; padding: 0 6vw; font-size: clamp(2.3rem, 11.5vw, 3.4rem); text-shadow: 0 0 18px rgba(247, 240, 230, 0.85), 0 0 2px rgba(247, 240, 230, 0.9); }
+  .fl-title { z-index: 5; left: 0; top: auto; bottom: 6%; width: 100vw; padding: 0 6vw; font-size: clamp(2.3rem, 11.5vw, 3.4rem); text-shadow: 0 0 18px rgba(247, 240, 230, 0.85), 0 0 2px rgba(247, 240, 230, 0.9); }
   .fl-copy { width: auto; margin: 0 4.5vw; padding: 1.3rem 1.25rem; background: rgba(247, 240, 230, 0.93); border-radius: 18px; box-shadow: 0 18px 40px -24px rgba(70, 45, 25, 0.45); }
   .fl-copy::before { display: none; }
   .fl-copywrap { padding-top: 70svh; padding-bottom: 50svh; }
