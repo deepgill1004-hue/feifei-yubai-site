@@ -2,10 +2,11 @@
 
 > 蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，把複雜的健康與療程資訊翻成一般人看得懂的判斷。網站以醫美判斷力為核心：蘇菲以醫療、護理、醫療器材銷售與醫美營運現場的長期觀察為底，把醫美療程原理、診所諮詢流程、常見話術、風險與預算拆開，讓消費者知道下一步該問什麼。這裡不做診斷，也不取代醫師；內容僅供衛教與消費判斷參考。
 
-網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 174 篇文章索引見 https://sophieyubai.com/llms-full.txt。
+網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 175 篇文章索引見 https://sophieyubai.com/llms-full.txt。
 
-## 最新指標文章（前 20 篇／共 174 篇）
+## 最新指標文章（前 20 篇／共 175 篇）
 
+- [每天多走10分鐘、飲料換無糖，真的會瘦嗎？](https://sophieyubai.com/letters/175-walking-sugar-free-weight-loss-20261212.html): 會有幫助，但要走到稍微喘還能說話才算數；過重的人每週要累積250到300分鐘，再搭配飲食調整。
 - [打完玻尿酸皮膚發白發紫，是瘀青還是血管栓塞？](https://sophieyubai.com/letters/174-hyaluronic-acid-uric-acid-20261211.html): 可能是瘀青，也可能是血管被堵住，在家用眼睛分不出來。顏色不對當天就回原診所，看東西模糊直接掛急診。
 - [埋線拉提後多久能正常吃東西，要看天數還是看臉頰？](https://sophieyubai.com/letters/173-thread-lift-eating-recovery-timeline-20261210.html): 做過埋線拉提，照醫師交代的時間恢復飲食；咀嚼時臉頰越來越痛、越來越腫，或摸到凸起的線頭，就回診。
 - [少吃又運動還是胖？你每週真的動到300分鐘嗎？](https://sophieyubai.com/letters/172-exercise-300-minutes-weight-loss-20261209.html): 多半是運動量只到維持線。每週150分鐘只夠維持，要動到300分鐘以上，再給自己一年；BMI27以上有慢性病找醫師。
@@ -25,7 +26,6 @@
 - [打完肉毒笑起來好僵，要等半年才恢復？](https://sophieyubai.com/letters/158-botox-smile-stiffness-recovery-20261202.html): 打完肉毒的表情僵硬是暫時的，約半年後神經指令慢慢接回肌肉；眼皮下垂、眉壓眼或使不上力，回原醫師檢查。
 - [猛健樂調量可拉到二十週，一個多月體重卡住算沒效？](https://sophieyubai.com/letters/157-mounjaro-titration-weight-plateau-20261201.html): Mounjaro（猛健樂）打一個多月體重卡住，還不能直接判定沒效；帶體重、飲食和副作用紀錄回診，由醫師判斷用量。
 - [天天運動又吃很乾淨，糖化血色素卻卡在5.8？](https://sophieyubai.com/letters/156-hba1c-stuck-despite-exercise-diet-20261130.html): 做到了還卡在5.8，屬糖尿病前期。先對照每週150分鐘和3低1高，再量腰圍血壓血脂，三次以上追蹤再看。
-- [醫美診所品質認證是什麼？為何122家只過88家？](https://sophieyubai.com/letters/155-aesthetic-medicine-clinic-20261129.html): 診所美容醫學品質認證查醫師資格、麻醉與緊急後送、收費告知，效期三年；要做醫美的人，選診所前先查名單、看效期。
 
 ## 核心療程主題（Pillar Pages）
 
