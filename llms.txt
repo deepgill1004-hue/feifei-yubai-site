@@ -2,10 +2,11 @@
 
 > 蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，把複雜的健康與療程資訊翻成一般人看得懂的判斷。網站以醫美判斷力為核心：蘇菲以醫療、護理、醫療器材銷售與醫美營運現場的長期觀察為底，把醫美療程原理、診所諮詢流程、常見話術、風險與預算拆開，讓消費者知道下一步該問什麼。這裡不做診斷，也不取代醫師；內容僅供衛教與消費判斷參考。
 
-網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 181 篇文章索引見 https://sophieyubai.com/llms-full.txt。
+網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 182 篇文章索引見 https://sophieyubai.com/llms-full.txt。
 
-## 最新指標文章（前 20 篇／共 181 篇）
+## 最新指標文章（前 20 篇／共 182 篇）
 
+- [海芙音波第一次就打900發，太多了嗎？](https://sophieyubai.com/letters/182-ultrasound-lift-900-shots-20261212.html): 900發多不多，光看數字判斷不了。先確認機器有食藥署許可證、醫師問過你的病史、你不屬於孕婦或裝心律調節器的人，再談發數。
 - [法令紋分三型，臉頰鬆了還打玻尿酸填得平嗎？](https://sophieyubai.com/letters/181-nasolabial-folds-hyaluronic-acid-20261213.html): 先看臉頰皮膚彈性。彈性還好、只是凹痕深，適合玻尿酸這類填充；臉頰皮膚鬆弛造成的老化型，適合臉部拉皮。
 - [高雄鉑氏美醫美鎖門停業，儲值的療程還拿得回來嗎？](https://sophieyubai.com/letters/180-aesthetic-medicine-treatment-20261214.html): 還沒有定論。營運團隊說退款近期公告，診所聲明稱會員權益不受影響；有儲值的人先存憑證、確認剩幾堂，有爭議打1950申訴。
 - [健康存摺出現「不明原因的死亡」，是被盜刷嗎？](https://sophieyubai.com/letters/179-health-passbook-unknown-death-record-20261211.html): 健康存摺對不上，不一定是盜刷，也可能是醫院打錯碼。看到沒去過的就醫紀錄或不符的診斷，打0800-030598問健保署。
@@ -25,7 +26,6 @@
 - [40幾歲皮膚還很緊，是靠電波音波還是飲食作息？](https://sophieyubai.com/letters/165-radiofrequency-ultrasound-lift-20261207.html): 光看臉分不出她靠哪一樣。你要做電波音波，先確認合格院所、有執業登記的醫師、食藥署核准的機器，這三樣比打聽祕方重要。
 - [保養品寫外泌體、生長因子，法規上算化妝品還是藥？](https://sophieyubai.com/letters/164-cosmetic-exosome-growth-factor-regulation-20261206.html): 當保養品擦在臉上賣，就照化妝品規矩走，只能潤澤、修飾容貌；廣告寫「再生修護」「活化DNA」，就超出化妝品能宣稱的範圍。
 - [BMI不到24只有游泳圈，可以要求打猛健樂嗎？](https://sophieyubai.com/letters/163-mounjaro-low-bmi-belly-fat-20261205.html): BMI小於24、只想消腰間那一圈，不在這類藥的建議使用對象裡。先量BMI，27以上又合併健康風險，再跟醫師談用藥。
-- [凹洞痘疤擦藥膏擦很久還是不平，一定要做醫美嗎？](https://sophieyubai.com/letters/162-acne-scar-cream-aesthetic-medicine-20261204.html): 藥膏淡化的是平的暗沉痘疤；已經凹下去的，皮膚科列的是飛梭雷射或汽化式磨皮雷射。先分清疤是暗的、紅的還是凹的。
 
 ## 核心療程主題（Pillar Pages）
 
