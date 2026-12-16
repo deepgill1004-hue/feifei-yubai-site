@@ -355,3 +355,10 @@
     render(false);
   }
 })();
+
+/* 「下載這張圖」計數（2026-12-16）：只送 GA4，只帶圖檔名和頁面；不送 Facebook */
+document.addEventListener("click", (e) => {
+  const a = e.target.closest && e.target.closest("a.y-dl");
+  if (!a || typeof window.gtag !== "function") return;
+  window.gtag("event", "image_download", { image_file: a.getAttribute("download"), image_page: location.pathname });
+});

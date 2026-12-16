@@ -1,17 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sophieyubai.com/</loc>
     <lastmod>2026-12-15</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/ha-1.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/ha-2.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/ha-3.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/ha-4.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/t-rf.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/t-hifu.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/t-ha.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/t-botox.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/t-skin.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/why-plum.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/door.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/checklist.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E7%98%A6%E7%98%A6%E9%87%9D%E8%83%B0%E5%A6%A5%E8%AE%9A%E7%B4%8D%E5%81%A5%E4%BF%9D6%E5%B9%B4%E6%98%8E.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E8%8A%B1%E8%93%AE%E4%B8%80%E5%80%8B%E8%A9%90%E4%BF%9D%E9%9B%86%E5%9C%982023.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261214-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-13_30ac982b.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-07_041a6e77.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261213-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-14-%E6%99%82%E4%BA%8B-%E9%AB%98%E9%9B%84%E4%B8%89%E6%B0%91%E5%8D%80%E9%89%91%E6%B0%8F%E7%BE%8E%E9%86%AB%E7%BE%8E%E8%A8%BA%E6%89%80.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-plum.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/about.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/formal-seated.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/treatments.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/og-v2.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/faq.html</loc>
     <lastmod>2026-05-03</lastmod>
@@ -19,449 +41,964 @@
   <url>
     <loc>https://sophieyubai.com/consult.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consent-signing.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/help.html</loc>
     <lastmod>2026-12-02</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consent-signing.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/topics/thermage.html</loc>
     <lastmod>2026-05-03</lastmod>
     <priority>0.8</priority>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-beige.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/topics/ultherapy.html</loc>
     <lastmod>2026-05-03</lastmod>
     <priority>0.8</priority>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/formal-seated.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/topics/hyaluronic-acid.html</loc>
     <lastmod>2026-05-03</lastmod>
     <priority>0.8</priority>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/filler-vials.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/topics/botox.html</loc>
     <lastmod>2026-05-03</lastmod>
     <priority>0.8</priority>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consent-signing.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/topics/skinbooster.html</loc>
     <lastmod>2026-05-03</lastmod>
     <priority>0.8</priority>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-reading.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/</loc>
     <lastmod>2026-12-15</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-cup.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E7%98%A6%E7%98%A6%E9%87%9D%E8%83%B0%E5%A6%A5%E8%AE%9A%E7%B4%8D%E5%81%A5%E4%BF%9D6%E5%B9%B4%E6%98%8E.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E8%8A%B1%E8%93%AE%E4%B8%80%E5%80%8B%E8%A9%90%E4%BF%9D%E9%9B%86%E5%9C%982023.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261214-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-13_30ac982b.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-07_041a6e77.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261213-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-14-%E6%99%82%E4%BA%8B-%E9%AB%98%E9%9B%84%E4%B8%89%E6%B0%91%E5%8D%80%E9%89%91%E6%B0%8F%E7%BE%8E%E9%86%AB%E7%BE%8E%E8%A8%BA%E6%89%80.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261211-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-09_cae22624.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261210-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261209-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261212-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-06_308b7508.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-04_111a6655.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-03_1f8fdca0.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/2026-12-12-%E6%99%82%E4%BA%8B-%E5%8F%B0%E5%8D%97%E6%B0%B8%E5%BA%B7%E4%B8%80%E9%96%93%E8%A8%BA%E6%89%80%E7%9A%84%E5%90%B3%E5%A7%93%E9%86%AB.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/2026-12-08-%E6%99%82%E4%BA%8B-%E7%89%9B%E5%A5%B6%E9%87%9D%E6%A1%88%E9%86%AB%E5%B8%AB%E6%94%B9%E5%90%8D%E7%BA%8C%E7%9C%8B%E8%A8%BA.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/2026-12-08-%E6%99%82%E4%BA%8B-%E8%A1%9B%E7%94%9F%E6%89%80%E7%8C%9B%E5%81%A5%E6%A8%82.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261208-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_2026-12-01_209187fe.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_2026-12-02_1f5dd7e0.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261207-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261206-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261205-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261204-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261203-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_2026-11-30_da678c24.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261201-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261202-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_2026-11-25_f2006996.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_2026-11-23_53fa11b7.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-24_2a477b4e.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261129-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261130-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261127-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261128-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-23_f49223fb.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-23_a5724674.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261125-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261126-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-22_3f16e71d.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261124-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_2026-11-19_295575b6.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261123-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-17_7d01c942.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-14_3918aca4.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-09_176ea4de.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_20261121-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_20261122-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-18_07fb5660.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_20261120-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-18_da2cd26a.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D4_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_2026-11-17_c9e3597a.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_2026-11-16_0fcea392.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_2026-11-15_ad08eaa2.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D3_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D2_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/hero_2026-11-12_de59c93b.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D1_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D7_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D5_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D3_%E6%89%93%E4%BA%86%E8%82%89%E6%AF%92%E7%82%BA%E4%BB%80%E9%BA%BC%E8%87%89.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D3_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D2_%E5%8F%A3%E6%9C%8D%E7%89%88%E8%B7%9F%E9%87%9D%E5%8A%91%E7%89%88%E5%B7%AE.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/hero_2026-11-08_d9463251.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-07_1a277758.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D7_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D1_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-04_79611a90.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D4_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D5_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D3_cover.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-02_8f8cf191.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-01_958e348a.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-10-31_5da93e8d.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-10-30_6faed47f.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/hero_2026-11-03_1014088b.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-11-03_03f1b973.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-10-26_5918b34d.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/hero_2026-10-25_2b3c9804.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/105-sophie-hero.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/104-sophie-hero.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/103-sophie-hero.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/102-sophie-hero.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/101-sophie-hero.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-clinic.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/099-sophie-injection-consult.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/098-sophie-profile.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/097-sophie-reading-report.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/05_2026-w43-vocus-05-calf-injection-expectations-and-risks.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/04_2026-w43-vocus-04-clinic-versus-home-blood-pressure.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/03_2026-w43-vocus-03-eye-bag-surgery-risk-consideration.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/02_2026-w43-vocus-02-post-vaccination-fever-assessment.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/01_2026-w43-vocus-01-weight-loss-recipe-and-hunger.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/07_2026-w42-vocus-07-menopause-bone-health-discussion.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/06_2026-w42-vocus-06-weight-management-without-stigma.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/05_2026-w42-vocus-05-facial-exercise-evidence.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/04_2026-w42-vocus-04-breast-surgery-review-literacy.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/03_2026-w42-vocus-03-filler-overuse-consultation.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/02_2026-w42-vocus-02-passport-photo-after-procedure.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/01_2026-w42-vocus-01-injection-safety-questions.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_07_risk.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_06_surgery.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_05_records.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_04_medications.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_03_advertising.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_02_installment.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_01_contract.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_07_safety_transparency.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_06_health_membership.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_05_mens_health.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_04_integrated_planning.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_02_functional_iv_consult.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_01_circulation_consult.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_05_data.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_06_longevity.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_03_trust.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_01_compliance.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_07_safety.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_04_training.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_02_pricing.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_ip_05.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_linkedin_03_compliance.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_ip_07.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_linkedin_01_bone_structure.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_ip_06.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_fangge_02_biorejuvenation.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_fangge_01_periosteum.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day7.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day6.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day5.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day4.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day3.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day2.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day1.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D7_most_important_question.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D6_ultrasound_vs_rf.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D5_monopolar_bipolar.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D4_hyaluronic_buildup.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D3_morpheus8.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D2_glp_face.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D1_star_needle.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D7_home-beauty-device.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D6_unlicensed-injection-warning.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D5_retatrutide-weight-loss.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D4_klotho-longevity-lab.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D3_crossborder-nose-surgery.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D2_clinic_privacy_warning.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D1_imcas_doctor_training.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D7_eecp_ilib_synergy.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D6_lumenis_device_demo.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D5_guan_zhilin_mirror.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D4_huang_xiaoming_tv.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D3_ilib_laser.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D2_eecp_treatment.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D1_sun_shumei_dental.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-06-01-longevity-medicine.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-31-aesthetic-fear-comments.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-30-work-stress-aging.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-29-clinic-privacy.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-28-nose-failure.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-27-oral-glp1.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-26-sun-shu-mei-baseball.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-longterm-office.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-consultation-table.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-natural-look.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-surgery-injection-decision.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-legal-documents.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/p-help.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-filler-overload-check.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-city.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-nasolabial-cheek.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-regenerative-clinic.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-reading.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/formal-seated.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/filler-vials.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-night.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/door.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consent-signing.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-beige.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/p-first.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/checklist.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-window.webp</image:loc></image:image>
+</url>
 
   <url>
     <loc>https://sophieyubai.com/letters/022-sun-shu-mei-aging-daily-care.html</loc>
     <lastmod>2026-05-26</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-26-sun-shu-mei-baseball.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/023-oral-glp1-weight-loss-truth.html</loc>
     <lastmod>2026-05-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-27-oral-glp1.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/024-nose-surgery-failure-doctor-myth.html</loc>
     <lastmod>2026-05-28</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-28-nose-failure.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/025-clinic-privacy-hidden-camera-safety.html</loc>
     <lastmod>2026-05-29</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-29-clinic-privacy.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/026-work-stress-aging-cortisol.html</loc>
     <lastmod>2026-05-30</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-30-work-stress-aging.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/027-aesthetic-safety-fears-open-discussion.html</loc>
     <lastmod>2026-05-31</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-05-31-aesthetic-fear-comments.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/028-longevity-medicine-cell-aging-reversal.html</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-fb-2026-06-01-longevity-medicine.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/012-regenerative-medicine-structure-reset.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-regenerative-clinic.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/013-nasolabial-fold-structure-trap.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-nasolabial-cheek.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/014-digital-imaging-before-injection.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-city.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/015-face-overload-after-filler.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-filler-overload-check.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/016-pn-skinbase-before-regeneration.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/p-help.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/017-legal-regenerative-product-check.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-legal-documents.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/018-surgery-vs-injection-decision.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-surgery-injection-decision.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/019-natural-look-not-natural-style.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-natural-look.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/020-consultation-questions-before-price.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-consultation-table.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/021-aesthetic-plan-as-long-term-asset.html</loc>
     <lastmod>2026-05-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-ip-longterm-office.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/001.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-window.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consent-signing.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/002-dark-circles-three-types.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/checklist.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/003-50-plus-aesthetic-red-lines.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/p-first.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/004-thread-lift-complications.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-beige.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/005-aesthetic-anesthesia-risk.html</loc>
-    <lastmod>2026-05-03</lastmod>
-  </url>
+    <lastmod>2026-12-16</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consent-signing.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/figures/iv-sedation-breathing-monitoring-checklist.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/006-botox-antibody.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/door.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/007-collagen-supplement-pairing.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/home/hero-night.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/008-radiesse-decollete-imaging.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-cup.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/009-filler-generation-update.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/filler-vials.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/010-aesthetic-regulation-checklist.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/formal-seated.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/011-plastic-surgery-vs-aesthetic-clinic-20260503.html</loc>
     <lastmod>2026-05-03</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-reading.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/029-sun-shu-mei-dental-anti-aging-20260620.html</loc>
     <lastmod>2026-06-20</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D1_sun_shumei_dental.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/030-eecp-cardiovascular-anti-aging-20260620.html</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D2_eecp_treatment.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/031-ilib-laser-photobiomodulation-20260620.html</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D3_ilib_laser.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/032-huang-xiaoming-age-management-authenticity-20260620.html</loc>
     <lastmod>2026-06-20</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D4_huang_xiaoming_tv.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/033-guan-zhilin-filler-overload-20260620.html</loc>
     <lastmod>2026-06-20</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D5_guan_zhilin_mirror.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/034-lumenis-silarious-device-safety-20260620.html</loc>
     <lastmod>2026-06-20</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D6_lumenis_device_demo.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/035-eecp-ilib-circulation-longevity-20260620.html</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-16-to-06-22/D7_eecp_ilib_synergy.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/036-imcas-doctor-training-reality-20260627.html</loc>
     <lastmod>2026-06-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D1_imcas_doctor_training.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/037-clinic-hidden-camera-privacy-20260627.html</loc>
     <lastmod>2026-06-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D2_clinic_privacy_warning.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/038-thailand-crossborder-rhinoplasty-risk-20260627.html</loc>
     <lastmod>2026-06-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D3_crossborder-nose-surgery.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/039-klotho-longevity-treatment-reality-20260627.html</loc>
     <lastmod>2026-12-09</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D4_klotho-longevity-lab.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/040-retatrutide-compassionate-use-20260627.html</loc>
     <lastmod>2026-06-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D5_retatrutide-weight-loss.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/041-unlicensed-filler-injection-death-20260627.html</loc>
     <lastmod>2026-06-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D6_unlicensed-injection-warning.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/042-home-beauty-device-truth-20260627.html</loc>
     <lastmod>2026-06-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-06-30-to-07-06/D7_home-beauty-device.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/043-hyaluronic-acid-particle-selection-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D1_star_needle.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/044-glp-face-weight-loss-aging-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D2_glp_face.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/045-morpheus8-vs-monopolar-rf-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D3_morpheus8.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/046-hyaluronic-acid-filler-buildup-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D4_hyaluronic_buildup.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/047-monopolar-vs-bipolar-rf-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D5_monopolar_bipolar.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/048-ultrasound-vs-radiofrequency-lifting-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D6_ultrasound_vs_rf.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/049-most-important-aesthetic-question-20260705.html</loc>
     <lastmod>2026-07-05</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-07-to-07-13/D7_most_important_question.webp</image:loc></image:image>
+</url>
 
   <url>
     <loc>https://sophieyubai.com/letters/050-second-face-gsm-20260714.html</loc>
     <lastmod>2026-07-14</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day1.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/051-dissolving-facial-fillers-20260715.html</loc>
     <lastmod>2026-07-15</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day2.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/052-menopause-leakage-gsm-20260716.html</loc>
     <lastmod>2026-07-16</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day3.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/053-picosecond-laser-spots-20260717.html</loc>
     <lastmod>2026-07-17</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day4.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/054-oral-glp1-face-aging-20260718.html</loc>
     <lastmod>2026-07-18</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day5.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/055-men-aesthetic-medicine-20260719.html</loc>
     <lastmod>2026-07-19</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day6.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/056-clinic-rejuvenation-claims-20260720.html</loc>
     <lastmod>2026-07-20</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-14-to-07-20/week12_day7.webp</image:loc></image:image>
+</url>
 
   <url>
     <loc>https://sophieyubai.com/letters/057-periosteum-layer-filler-support-20260721.html</loc>
     <lastmod>2026-07-21</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_fangge_01_periosteum.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/058-profhilo-biorejuvenation-20260722.html</loc>
     <lastmod>2026-07-22</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_fangge_02_biorejuvenation.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/059-aesthetic-hidden-costs-20260723.html</loc>
     <lastmod>2026-07-23</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_ip_06.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/060-three-treatment-comparison-20260724.html</loc>
     <lastmod>2026-07-24</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_linkedin_01_bone_structure.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/061-maintenance-aesthetic-medicine-20260725.html</loc>
     <lastmod>2026-07-25</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_ip_07.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/062-aesthetic-risk-rights-protection-20260726.html</loc>
     <lastmod>2026-07-26</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_v2_linkedin_03_compliance.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/063-aesthetic-sociology-20260727.html</loc>
     <lastmod>2026-07-27</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-21-to-07-27/sophie_ip_05.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/064-low-price-aesthetic-traps-20260728.html</loc>
     <lastmod>2026-07-28</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_02_pricing.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/065-direct-aesthetic-doctor-risk-20260729.html</loc>
     <lastmod>2026-07-29</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_04_training.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/066-light-aesthetic-treatment-risk-20260730.html</loc>
-    <lastmod>2026-07-30</lastmod>
-  </url>
+    <lastmod>2026-12-16</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_07_safety.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/figures/light-aesthetic-treatment-skin-recovery-days.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/067-aesthetic-clinic-regulation-2026-20260731.html</loc>
     <lastmod>2026-07-31</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_01_compliance.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/068-post-treatment-protection-20260801.html</loc>
     <lastmod>2026-08-01</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_03_trust.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/069-global-longevity-research-20260802.html</loc>
     <lastmod>2026-08-02</lastmod>
-  </url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_06_longevity.webp</image:loc></image:image>
+</url>
   <url>
     <loc>https://sophieyubai.com/letters/070-data-science-aesthetic-medicine-20260803.html</loc>
     <lastmod>2026-08-03</lastmod>
-  </url>
-  <url><loc>https://sophieyubai.com/letters/071-persistent-fatigue-systemic-health-20260804.html</loc><lastmod>2026-08-04</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/072-iv-vitamin-therapy-evidence-20260805.html</loc><lastmod>2026-08-05</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/073-aesthetic-results-recovery-management-20260806.html</loc><lastmod>2026-08-06</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/074-male-vitality-health-assessment-20260807.html</loc><lastmod>2026-08-07</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/075-health-management-advisor-role-20260808.html</loc><lastmod>2026-08-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/076-medical-claims-red-flags-20260809.html</loc><lastmod>2026-08-09</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/077-beauty-prepaid-contract-protection-20260824.html</loc><lastmod>2026-08-24</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/078-interest-free-installment-medical-solicitation-20260825.html</loc><lastmod>2026-08-25</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/079-medical-advertising-red-flags-20260826.html</loc><lastmod>2026-08-26</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/080-pre-aesthetic-medication-disclosure-20260827.html</loc><lastmod>2026-08-27</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/081-medical-records-consent-evidence-20260828.html</loc><lastmod>2026-08-28</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/082-aesthetic-surgery-rules-checklist-20260829.html</loc><lastmod>2026-08-29</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/083-why-sophie-talks-about-aesthetic-risk-20260830.html</loc><lastmod>2026-08-30</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/084-nutrient-injection-hepatitis-c-clinic-20261012.html</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/085-hyaluronic-acid-passport-mofa-20261013.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/086-puffy-filler-hyaluronic-acid-allergy-20261014.html</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/087-breast-augmentation-reviews-recovery-20261015.html</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/088-facial-exercise-nasolabial-folds-systematic-review-20261016.html</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/089-glp1-weight-loss-obesity-medication-20261017.html</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/090-osteoporosis-post-menopause-hormone-therapy-20261018.html</loc><lastmod>2026-10-18</lastmod></url>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-07-28-to-08-03/sophie_week31_05_data.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/071-persistent-fatigue-systemic-health-20260804.html</loc><lastmod>2026-08-04</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_01_circulation_consult.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/072-iv-vitamin-therapy-evidence-20260805.html</loc><lastmod>2026-08-05</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_02_functional_iv_consult.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/073-aesthetic-results-recovery-management-20260806.html</loc><lastmod>2026-12-16</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_04_integrated_planning.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/figures/cny-2027-treatment-countdown.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/074-male-vitality-health-assessment-20260807.html</loc><lastmod>2026-08-07</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_05_mens_health.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/075-health-management-advisor-role-20260808.html</loc><lastmod>2026-08-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_06_health_membership.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/076-medical-claims-red-flags-20260809.html</loc><lastmod>2026-08-09</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-04-to-08-09/sophie_week32_07_safety_transparency.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/077-beauty-prepaid-contract-protection-20260824.html</loc><lastmod>2026-08-24</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_01_contract.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/078-interest-free-installment-medical-solicitation-20260825.html</loc><lastmod>2026-08-25</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_02_installment.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/079-medical-advertising-red-flags-20260826.html</loc><lastmod>2026-08-26</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_03_advertising.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/080-pre-aesthetic-medication-disclosure-20260827.html</loc><lastmod>2026-08-27</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_04_medications.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/081-medical-records-consent-evidence-20260828.html</loc><lastmod>2026-08-28</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_05_records.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/082-aesthetic-surgery-rules-checklist-20260829.html</loc><lastmod>2026-08-29</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_06_surgery.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/083-why-sophie-talks-about-aesthetic-risk-20260830.html</loc><lastmod>2026-08-30</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-08-24-to-08-30/sophie_week35_07_risk.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/084-nutrient-injection-hepatitis-c-clinic-20261012.html</loc><lastmod>2026-10-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/01_2026-w42-vocus-01-injection-safety-questions.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/085-hyaluronic-acid-passport-mofa-20261013.html</loc><lastmod>2026-10-13</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/02_2026-w42-vocus-02-passport-photo-after-procedure.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/086-puffy-filler-hyaluronic-acid-allergy-20261014.html</loc><lastmod>2026-10-14</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/03_2026-w42-vocus-03-filler-overuse-consultation.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/087-breast-augmentation-reviews-recovery-20261015.html</loc><lastmod>2026-10-15</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/04_2026-w42-vocus-04-breast-surgery-review-literacy.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/088-facial-exercise-nasolabial-folds-systematic-review-20261016.html</loc><lastmod>2026-10-16</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/05_2026-w42-vocus-05-facial-exercise-evidence.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/089-glp1-weight-loss-obesity-medication-20261017.html</loc><lastmod>2026-10-17</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/06_2026-w42-vocus-06-weight-management-without-stigma.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/090-osteoporosis-post-menopause-hormone-therapy-20261018.html</loc><lastmod>2026-10-18</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W42/07_2026-w42-vocus-07-menopause-bone-health-discussion.webp</image:loc></image:image>
+</url>
   <url><loc>https://sophieyubai.com/picks.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://sophieyubai.com/picks/laser-sunscreen.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://sophieyubai.com/picks/sunscreen-touch-up-over-makeup.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://sophieyubai.com/picks/cleansing-device-after-peel.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://sophieyubai.com/picks/sensitive-skin-sunscreen.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://sophieyubai.com/letters/091-glp1-weight-loss-medication-20261019.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/092-vaccine-cdc-doctor-20261020.html</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://sophieyubai.com/letters/091-glp1-weight-loss-medication-20261019.html</loc><lastmod>2026-10-19</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/01_2026-w43-vocus-01-weight-loss-recipe-and-hunger.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/092-vaccine-cdc-doctor-20261020.html</loc><lastmod>2026-10-20</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/02_2026-w43-vocus-02-post-vaccination-fever-assessment.webp</image:loc></image:image>
+</url>
   <url><loc>https://sophieyubai.com/letters/093-glp1-weight-loss-medication-20261021.html</loc><lastmod>2026-10-21</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/094-eye-bags-recovery-surgery-20261021.html</loc><lastmod>2026-10-21</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/095-doctor-clinic-20261022.html</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/096-botulinum-risk-medication-20261023.html</loc><lastmod>2026-10-23</lastmod></url>
+  <url><loc>https://sophieyubai.com/letters/094-eye-bags-recovery-surgery-20261021.html</loc><lastmod>2026-10-21</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/03_2026-w43-vocus-03-eye-bag-surgery-risk-consideration.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/095-doctor-clinic-20261022.html</loc><lastmod>2026-10-22</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/04_2026-w43-vocus-04-clinic-versus-home-blood-pressure.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/096-botulinum-risk-medication-20261023.html</loc><lastmod>2026-10-23</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/05_2026-w43-vocus-05-calf-injection-expectations-and-risks.webp</image:loc></image:image>
+</url>
   <url><loc>https://sophieyubai.com/videos.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/097-ultrasound-lift-medication-risk-20261026.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/098-aesthetic-privacy-boundary-20261026.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/099-skinbooster-microbotox-20261026.html</loc><lastmod>2026-10-26</lastmod></url>
+  <url><loc>https://sophieyubai.com/letters/097-ultrasound-lift-medication-risk-20261026.html</loc><lastmod>2026-10-26</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/097-sophie-reading-report.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/098-aesthetic-privacy-boundary-20261026.html</loc><lastmod>2026-10-26</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/098-sophie-profile.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/099-skinbooster-microbotox-20261026.html</loc><lastmod>2026-10-26</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/099-sophie-injection-consult.webp</image:loc></image:image>
+</url>
   <url><loc>https://sophieyubai.com/columns/aesthetic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://sophieyubai.com/columns/glp1.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://sophieyubai.com/columns/health.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/100-doctor-risk-20261029.html</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/101-radiofrequency-hyaluronic-acid-recovery-20261101.html</loc><lastmod>2026-11-01</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/102-ultrasound-lift-advertising-clinic-20261102.html</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/103-blood-sugar-sophie-note-b7402c-20261102.html</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/104-botulinum-injection-doctor-20261103.html</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/105-treatment-clinic-surgery-20261103.html</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/106-eye-bags-surgery-recovery-20261025.html</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/107-medication-glp1-weight-loss-doctor-20261027.html</loc><lastmod>2026-10-27</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/108-laser-sunscreen-clinic-20261027.html</loc><lastmod>2026-10-27</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/109-laser-sunscreen-recovery-20261022.html</loc><lastmod>2026-10-22</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/110-glp1-weight-loss-blood-sugar-doctor-20261031.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/111-sophie-note-39a799-20261101.html</loc><lastmod>2026-11-01</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/112-picosecond-laser-20261103.html</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/113-blood-sugar-doctor-20261104.html</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/114-vaccine-sophie-note-0bf33e-20261104.html</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/115-radiofrequency-recovery-clinic-20261106.html</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/116-glp1-weight-loss-medication-doctor-20261105.html</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/117-complications-vaccine-cdc-20261106.html</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/118-picosecond-recovery-hyaluronic-acid-20261109.html</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/119-laser-recovery-sunscreen-20261108.html</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/120-sophie-note-6ac147-20261108.html</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/121-glp1-weight-loss-medication-doctor-20261109.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://sophieyubai.com/letters/100-doctor-risk-20261029.html</loc><lastmod>2026-10-29</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letter-diagrams/2026-W44/%E9%95%B7%E6%96%87_%E8%8D%89%E7%A8%BF.diagram.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/101-radiofrequency-hyaluronic-acid-recovery-20261101.html</loc><lastmod>2026-11-01</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/101-sophie-hero.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/102-ultrasound-lift-advertising-clinic-20261102.html</loc><lastmod>2026-11-02</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/102-sophie-hero.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/103-blood-sugar-sophie-note-b7402c-20261102.html</loc><lastmod>2026-11-02</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/103-sophie-hero.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/104-botulinum-injection-doctor-20261103.html</loc><lastmod>2026-11-03</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/104-sophie-hero.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/105-treatment-clinic-surgery-20261103.html</loc><lastmod>2026-11-03</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/letters/105-sophie-hero.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/106-eye-bags-surgery-recovery-20261025.html</loc><lastmod>2026-10-25</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/hero_2026-10-25_2b3c9804.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/107-medication-glp1-weight-loss-doctor-20261027.html</loc><lastmod>2026-10-27</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-10-26_5918b34d.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/108-laser-sunscreen-clinic-20261027.html</loc><lastmod>2026-10-27</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-11-03_03f1b973.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/109-laser-sunscreen-recovery-20261022.html</loc><lastmod>2026-10-22</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W43/hero_2026-11-03_1014088b.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/110-glp1-weight-loss-blood-sugar-doctor-20261031.html</loc><lastmod>2026-10-31</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-10-30_6faed47f.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/111-sophie-note-39a799-20261101.html</loc><lastmod>2026-11-01</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W44/hero_2026-10-31_5da93e8d.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/112-picosecond-laser-20261103.html</loc><lastmod>2026-11-03</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-01_958e348a.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/113-blood-sugar-doctor-20261104.html</loc><lastmod>2026-11-04</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-02_8f8cf191.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/114-vaccine-sophie-note-0bf33e-20261104.html</loc><lastmod>2026-11-04</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D3_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/115-radiofrequency-recovery-clinic-20261106.html</loc><lastmod>2026-11-06</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D5_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/116-glp1-weight-loss-medication-doctor-20261105.html</loc><lastmod>2026-11-05</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D4_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/117-complications-vaccine-cdc-20261106.html</loc><lastmod>2026-11-06</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-04_79611a90.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/118-picosecond-recovery-hyaluronic-acid-20261109.html</loc><lastmod>2026-11-09</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D1_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/119-laser-recovery-sunscreen-20261108.html</loc><lastmod>2026-11-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/D7_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/120-sophie-note-6ac147-20261108.html</loc><lastmod>2026-11-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W45/hero_2026-11-07_1a277758.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/121-glp1-weight-loss-medication-doctor-20261109.html</loc><lastmod>2026-11-09</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/hero_2026-11-08_d9463251.webp</image:loc></image:image>
+</url>
   <url><loc>https://sophieyubai.com/picks/double-11.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://sophieyubai.com/letters/122-glp1-weight-loss-doctor-injection-20261110.html</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/123-doctor-injection-surgery-20261111.html</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/124-obesity-doctor-20261112.html</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/125-glp1-weight-loss-doctor-20261113.html</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/126-eye-bags-allergy-sunscreen-20261115.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/127-ultrasound-lift-clinic-20261116.html</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/128-aesthetic-medicine-clinic-surgery-20261115.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/129-glp1-weight-loss-doctor-20261117.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/130-risk-glp1-weight-loss-doctor-20261118.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/131-glp1-weight-loss-doctor-medication-20261117.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/132-recovery-doctor-surgery-20261118.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/133-blood-sugar-glp1-weight-loss-allergy-20261119.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/134-doctor-sophie-note-5986eb-20261119.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/135-glp1-weight-loss-medication-blood-sugar-20261120.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/136-blood-sugar-glp1-weight-loss-medication-20261120.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/137-hyaluronic-acid-risk-clinic-20261121.html</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/138-weight-loss-doctor-medication-20261122.html</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/139-hyaluronic-acid-recovery-surgery-20261121.html</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/140-laser-recovery-doctor-20261122.html</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/141-doctor-surgery-20261120.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/142-radiofrequency-ultrasound-lift-collagen-20261123.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/143-botulinum-aesthetic-medicine-picosecond-20261123.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/144-sophie-note-e133cb-20261124.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/145-weight-loss-sophie-note-61e7e5-20261124.html</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/147-weight-loss-injection-20261126.html</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/148-weight-loss-complications-20261125.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/149-picosecond-aftercare-skincare-scabs-20261126.html</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/146-meal-order-blood-sugar-20261125.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/150-diet-waist-over-80cm-20261128.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/151-semaglutide-tirzepatide-weight-loss-goal-20261128.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/152-acne-before-acne-scar-laser-20261127.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://sophieyubai.com/letters/122-glp1-weight-loss-doctor-injection-20261110.html</loc><lastmod>2026-11-10</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D2_%E5%8F%A3%E6%9C%8D%E7%89%88%E8%B7%9F%E9%87%9D%E5%8A%91%E7%89%88%E5%B7%AE.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/123-doctor-injection-surgery-20261111.html</loc><lastmod>2026-11-11</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D3_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/124-obesity-doctor-20261112.html</loc><lastmod>2026-11-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D3_%E6%89%93%E4%BA%86%E8%82%89%E6%AF%92%E7%82%BA%E4%BB%80%E9%BA%BC%E8%87%89.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/125-glp1-weight-loss-doctor-20261113.html</loc><lastmod>2026-11-13</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D5_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/126-eye-bags-allergy-sunscreen-20261115.html</loc><lastmod>2026-11-15</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/D7_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/127-ultrasound-lift-clinic-20261116.html</loc><lastmod>2026-11-16</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D1_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/128-aesthetic-medicine-clinic-surgery-20261115.html</loc><lastmod>2026-11-15</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W46/hero_2026-11-12_de59c93b.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/129-glp1-weight-loss-doctor-20261117.html</loc><lastmod>2026-11-17</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D2_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/130-risk-glp1-weight-loss-doctor-20261118.html</loc><lastmod>2026-11-18</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D3_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/131-glp1-weight-loss-doctor-medication-20261117.html</loc><lastmod>2026-11-17</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_2026-11-15_ad08eaa2.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/132-recovery-doctor-surgery-20261118.html</loc><lastmod>2026-11-18</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_2026-11-16_0fcea392.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/133-blood-sugar-glp1-weight-loss-allergy-20261119.html</loc><lastmod>2026-11-19</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_2026-11-17_c9e3597a.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/134-doctor-sophie-note-5986eb-20261119.html</loc><lastmod>2026-11-19</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/D4_cover.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/135-glp1-weight-loss-medication-blood-sugar-20261120.html</loc><lastmod>2026-11-20</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-18_da2cd26a.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/136-blood-sugar-glp1-weight-loss-medication-20261120.html</loc><lastmod>2026-11-20</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_20261120-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/137-hyaluronic-acid-risk-clinic-20261121.html</loc><lastmod>2026-11-21</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-18_07fb5660.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/138-weight-loss-doctor-medication-20261122.html</loc><lastmod>2026-11-22</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_20261122-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/139-hyaluronic-acid-recovery-surgery-20261121.html</loc><lastmod>2026-11-21</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_20261121-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/140-laser-recovery-doctor-20261122.html</loc><lastmod>2026-11-22</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-09_176ea4de.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/141-doctor-surgery-20261120.html</loc><lastmod>2026-11-20</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W47/hero_gen_2026-11-14_3918aca4.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/142-radiofrequency-ultrasound-lift-collagen-20261123.html</loc><lastmod>2026-11-23</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-17_7d01c942.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/143-botulinum-aesthetic-medicine-picosecond-20261123.html</loc><lastmod>2026-11-23</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261123-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/144-sophie-note-e133cb-20261124.html</loc><lastmod>2026-11-24</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_2026-11-19_295575b6.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/145-weight-loss-sophie-note-61e7e5-20261124.html</loc><lastmod>2026-11-24</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261124-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/147-weight-loss-injection-20261126.html</loc><lastmod>2026-11-26</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261126-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/148-weight-loss-complications-20261125.html</loc><lastmod>2026-11-25</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261125-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/149-picosecond-aftercare-skincare-scabs-20261126.html</loc><lastmod>2026-11-26</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-23_a5724674.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/146-meal-order-blood-sugar-20261125.html</loc><lastmod>2026-11-25</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-22_3f16e71d.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/150-diet-waist-over-80cm-20261128.html</loc><lastmod>2026-11-28</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-23_f49223fb.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/151-semaglutide-tirzepatide-weight-loss-goal-20261128.html</loc><lastmod>2026-11-28</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261128-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/152-acne-before-acne-scar-laser-20261127.html</loc><lastmod>2026-11-27</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261127-daily.webp</image:loc></image:image>
+</url>
   <url><loc>https://sophieyubai.com/picks/double-12.html</loc><changefreq>weekly</changefreq></url>
-  <url><loc>https://sophieyubai.com/letters/153-glp1-small-meals-muscle-loss-20261130.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/154-nanjing-plastic-surgery-lawsuit-deadline-20261129.html</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/155-aesthetic-medicine-clinic-20261129.html</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/156-hba1c-stuck-despite-exercise-diet-20261130.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/157-mounjaro-titration-weight-plateau-20261201.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/158-botox-smile-stiffness-recovery-20261202.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/159-elderly-no-meat-protein-powder-20261201.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/160-sagging-jowls-skin-laxity-20261202.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/161-zombie-exercise-visceral-fat-20261203.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/162-acne-scar-cream-aesthetic-medicine-20261204.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/163-mounjaro-low-bmi-belly-fat-20261205.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/164-cosmetic-exosome-growth-factor-regulation-20261206.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/165-radiofrequency-ultrasound-lift-20261207.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/166-night-shift-late-night-eating-20261207.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/167-protein-intake-after-40-20261208.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/168-doctor-aesthetic-medicine-20261208.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/169-taichung-health-center-mounjaro-case-20261208.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/170-doctor-aesthetic-medicine-20261208.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/171-fake-diploma-doctor-license-check-20261212.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/topics/face-aging-layers.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/172-exercise-300-minutes-weight-loss-20261209.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/173-thread-lift-eating-recovery-timeline-20261210.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/174-hyaluronic-acid-uric-acid-20261211.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/175-walking-sugar-free-weight-loss-20261212.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/176-aesthetic-medicine-risk-20261209.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/177-blood-sugar-weight-loss-20261210.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/178-doctor-injection-20261212.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/179-health-passbook-unknown-death-record-20261211.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/180-aesthetic-medicine-treatment-20261214.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/181-nasolabial-folds-hyaluronic-acid-20261213.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/182-ultrasound-lift-900-shots-20261212.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/183-laser-pigment-vs-skin-laxity-20261213.html</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/184-weight-loss-injection-fat-muscle-20261214.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/185-doctor-insurance-fraud-medical-records-20261215.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sophieyubai.com/letters/186-ozempic-nhi-coverage-weight-loss-20261215.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://sophieyubai.com/letters/153-glp1-small-meals-muscle-loss-20261130.html</loc><lastmod>2026-11-30</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261130-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/154-nanjing-plastic-surgery-lawsuit-deadline-20261129.html</loc><lastmod>2026-11-29</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_20261129-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/155-aesthetic-medicine-clinic-20261129.html</loc><lastmod>2026-11-29</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W48/hero_gen_2026-11-24_2a477b4e.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/156-hba1c-stuck-despite-exercise-diet-20261130.html</loc><lastmod>2026-11-30</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_2026-11-23_53fa11b7.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/157-mounjaro-titration-weight-plateau-20261201.html</loc><lastmod>2026-12-01</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_2026-11-25_f2006996.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/158-botox-smile-stiffness-recovery-20261202.html</loc><lastmod>2026-12-02</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261202-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/159-elderly-no-meat-protein-powder-20261201.html</loc><lastmod>2026-12-01</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261201-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/160-sagging-jowls-skin-laxity-20261202.html</loc><lastmod>2026-12-02</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_2026-11-30_da678c24.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/161-zombie-exercise-visceral-fat-20261203.html</loc><lastmod>2026-12-03</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261203-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/162-acne-scar-cream-aesthetic-medicine-20261204.html</loc><lastmod>2026-12-04</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261204-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/163-mounjaro-low-bmi-belly-fat-20261205.html</loc><lastmod>2026-12-05</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261205-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/164-cosmetic-exosome-growth-factor-regulation-20261206.html</loc><lastmod>2026-12-06</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W49/hero_gen_20261206-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/165-radiofrequency-ultrasound-lift-20261207.html</loc><lastmod>2026-12-07</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261207-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/166-night-shift-late-night-eating-20261207.html</loc><lastmod>2026-12-07</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_2026-12-02_1f5dd7e0.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/167-protein-intake-after-40-20261208.html</loc><lastmod>2026-12-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_2026-12-01_209187fe.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/168-doctor-aesthetic-medicine-20261208.html</loc><lastmod>2026-12-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261208-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/169-taichung-health-center-mounjaro-case-20261208.html</loc><lastmod>2026-12-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/2026-12-08-%E6%99%82%E4%BA%8B-%E8%A1%9B%E7%94%9F%E6%89%80%E7%8C%9B%E5%81%A5%E6%A8%82.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/170-doctor-aesthetic-medicine-20261208.html</loc><lastmod>2026-12-08</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/2026-12-08-%E6%99%82%E4%BA%8B-%E7%89%9B%E5%A5%B6%E9%87%9D%E6%A1%88%E9%86%AB%E5%B8%AB%E6%94%B9%E5%90%8D%E7%BA%8C%E7%9C%8B%E8%A8%BA.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/171-fake-diploma-doctor-license-check-20261212.html</loc><lastmod>2026-12-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/2026-12-12-%E6%99%82%E4%BA%8B-%E5%8F%B0%E5%8D%97%E6%B0%B8%E5%BA%B7%E4%B8%80%E9%96%93%E8%A8%BA%E6%89%80%E7%9A%84%E5%90%B3%E5%A7%93%E9%86%AB.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/topics/face-aging-layers.html</loc><lastmod>2026-12-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s0-scene.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s0-mid-v2.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s0-near.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s1-scene.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s1-mid.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s1-near.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s2-scene.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s2-mid.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s2-near.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s3-scene.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s3-mid.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s3-near.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s4-scene.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s4-mid.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s4-near.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s5-scene.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s5-mid.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/face-layers/s5-near.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/172-exercise-300-minutes-weight-loss-20261209.html</loc><lastmod>2026-12-09</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-03_1f8fdca0.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/173-thread-lift-eating-recovery-timeline-20261210.html</loc><lastmod>2026-12-10</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-04_111a6655.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/174-hyaluronic-acid-uric-acid-20261211.html</loc><lastmod>2026-12-11</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-06_308b7508.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/175-walking-sugar-free-weight-loss-20261212.html</loc><lastmod>2026-12-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261212-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/176-aesthetic-medicine-risk-20261209.html</loc><lastmod>2026-12-09</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261209-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/177-blood-sugar-weight-loss-20261210.html</loc><lastmod>2026-12-10</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261210-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/178-doctor-injection-20261212.html</loc><lastmod>2026-12-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-09_cae22624.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/179-health-passbook-unknown-death-record-20261211.html</loc><lastmod>2026-12-11</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261211-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/180-aesthetic-medicine-treatment-20261214.html</loc><lastmod>2026-12-14</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-14-%E6%99%82%E4%BA%8B-%E9%AB%98%E9%9B%84%E4%B8%89%E6%B0%91%E5%8D%80%E9%89%91%E6%B0%8F%E7%BE%8E%E9%86%AB%E7%BE%8E%E8%A8%BA%E6%89%80.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/181-nasolabial-folds-hyaluronic-acid-20261213.html</loc><lastmod>2026-12-13</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_20261213-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/182-ultrasound-lift-900-shots-20261212.html</loc><lastmod>2026-12-12</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-07_041a6e77.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/183-laser-pigment-vs-skin-laxity-20261213.html</loc><lastmod>2026-12-13</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-13_30ac982b.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/184-weight-loss-injection-fat-muscle-20261214.html</loc><lastmod>2026-12-14</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261214-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/185-doctor-insurance-fraud-medical-records-20261215.html</loc><lastmod>2026-12-15</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E8%8A%B1%E8%93%AE%E4%B8%80%E5%80%8B%E8%A9%90%E4%BF%9D%E9%9B%86%E5%9C%982023.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/186-ozempic-nhi-coverage-weight-loss-20261215.html</loc><lastmod>2026-12-15</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E7%98%A6%E7%98%A6%E9%87%9D%E8%83%B0%E5%A6%A5%E8%AE%9A%E7%B4%8D%E5%81%A5%E4%BF%9D6%E5%B9%B4%E6%98%8E.webp</image:loc></image:image>
+</url>
 </urlset>

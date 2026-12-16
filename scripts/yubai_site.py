@@ -38,7 +38,7 @@ BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
 POSITIONING = ("蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，"
                "把複雜的健康與療程資訊翻成一般人看得懂的判斷。")
-ASSET_VER = "20261208a"
+ASSET_VER = "20261216a"
 FOOTER_NOTE = "內容僅供衛教與消費判斷參考，不取代醫師診療或個別法律意見。"
 # 文章列表的主題篩選鈕：（顯示文字, 關鍵字以 | 分隔，比對標題＋摘要）
 CHIPS = [
@@ -207,6 +207,56 @@ def ensure_analytics(text: str, block: str) -> str:
     if m:
         return text[:m.end()] + "\n    " + block + text[m.end():]
     return text.replace("</body>", f"    {block}\n  </body>", 1)
+
+
+# ---------------------------------------------------------------- 網站地圖帶圖片標記（2026-12-16 凱菲看過試作點頭）
+
+IMG_NS = "http://www.google.com/schemas/sitemap-image/1.1"
+_SM_IMG_RE = re.compile(r"[ \t]*<image:image>.*?</image:image>[ \t]*(?:\r?\n)?", re.S)
+
+
+def page_images(text: str, loc: str) -> list[str]:
+    """這一頁正文裡自己網站的圖（絕對網址）。延伸閱讀的小圖、圖示、LINE 圖不算。"""
+    m = re.search(r"<main\b.*?</main>", text, re.S)
+    t = m.group(0) if m else text
+    t = re.sub(r'<(section|aside|div|nav)\b[^>]*class="[^"]*(?:y-related|letter-cta|y-author)[^"]*".*?</\1>', "", t, flags=re.S)
+    out = []
+    for tag in re.findall(r"<img\b[^>]*>", t):
+        s = re.search(r'\bsrc="([^"]+)"', tag)
+        if not s or s.group(1).startswith("data:"):
+            continue
+        u = urllib.parse.urljoin(loc, html.unescape(s.group(1))).split("?")[0].split("#")[0]
+        if u.startswith(SITE_URL + "/") and not re.search(r"favicon|apple-touch|icon-512|/line/", u) and u not in out:
+            out.append(u)
+    return out
+
+
+def image_sitemap(text: str, repo: Path, extra: dict[str, str] | None = None) -> str:
+    """把每一頁的圖寫進網站地圖（可重複執行，結果不變）。extra＝{相對路徑: 還沒寫進硬碟的頁面內容}。頁面不在就不動那一筆。"""
+    nl = "\r\n" if "\r\n" in text else "\n"
+    text = _SM_IMG_RE.sub("", text)
+    if "xmlns:image=" not in text:
+        text = re.sub(r"<urlset\b([^>]*)>", lambda m: f'<urlset{m.group(1)} xmlns:image="{IMG_NS}">', text, count=1)
+
+    def add(m: re.Match) -> str:
+        loc = html.unescape(m.group(1).strip())
+        if not loc.startswith(SITE_URL + "/"):
+            return m.group(0)
+        rel = loc[len(SITE_URL) + 1:]
+        rel = rel + "index.html" if rel == "" or rel.endswith("/") else rel
+        page = (extra or {}).get(rel)
+        if page is None:
+            f = repo / rel
+            if not f.is_file():
+                return m.group(0)
+            page = f.read_text(encoding="utf-8")
+        tags = "".join(f"<image:image><image:loc>{html.escape(urllib.parse.quote(u, safe=':/%'))}</image:loc></image:image>{nl}"
+                       for u in page_images(page, loc))
+        body = m.group(0)[:-len("</url>")].rstrip(" \t")
+        if not tags:
+            return body + "</url>" if body != m.group(0)[:-len("</url>")] and not body.endswith("\n") else m.group(0)
+        return body + ("" if body.endswith("\n") else nl) + tags + "</url>"
+    return re.sub(r"<url>\s*<loc>([^<]+)</loc>(?:(?!</url>).)*?</url>", add, text, flags=re.S)
 
 
 def script_block(p: str) -> str:
