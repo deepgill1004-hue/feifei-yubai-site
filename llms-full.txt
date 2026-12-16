@@ -4,8 +4,23 @@
 
 網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。
 
-## 全部文章（共 171 篇）
+## 全部文章（共 186 篇）
 
+- [胰妥讚明年降價放寬給付，想變瘦能用健保打嗎？](https://sophieyubai.com/letters/186-ozempic-nhi-coverage-weight-loss-20261215.html): 不能。健保明年元旦放寬的只有糖化血色素高於8.0%等符合條件的第二型糖友；不是糖友、想減重自費的人不在範圍內。
+- [花蓮慈濟骨科醫師涉假車禍詐保，病歷寫的跟做的對不上怎麼辦？](https://sophieyubai.com/letters/185-doctor-insurance-fraud-medical-records-20261215.html): 案子還在偵查。凡是看過診、要申請保險理賠的人，都該拿病歷和收據逐項核對：上面寫的處置，你今天有沒有真的做。
+- [打減肥針瘦很快，掉的是脂肪還是肌肉？](https://sophieyubai.com/letters/184-weight-loss-injection-fat-muscle-20261214.html): 兩種都會掉。用藥讓體重下降時，脂肪和一部分肌肉會一起流失；正在用藥的人，每週練二到三次肌力，才守得住肌肉。
+- [打雷射前，你問過這台機器打的是斑還是鬆嗎？](https://sophieyubai.com/letters/183-laser-pigment-vs-skin-laxity-20261213.html): 想淡斑、除毛，雷射和脈衝光對得上；想處理皺紋、拉提，要看電波或聚焦超音波。開打前先跟醫師對問題，再查機器許可證。
+- [海芙音波第一次就打900發，太多了嗎？](https://sophieyubai.com/letters/182-ultrasound-lift-900-shots-20261212.html): 900發多不多，光看數字判斷不了。先確認機器有食藥署許可證、醫師問過你的病史、你不屬於孕婦或裝心律調節器的人，再談發數。
+- [法令紋分三型，臉頰鬆了還打玻尿酸填得平嗎？](https://sophieyubai.com/letters/181-nasolabial-folds-hyaluronic-acid-20261213.html): 先看臉頰皮膚彈性。彈性還好、只是凹痕深，適合玻尿酸這類填充；臉頰皮膚鬆弛造成的老化型，適合臉部拉皮。
+- [高雄鉑氏美醫美鎖門停業，儲值的療程還拿得回來嗎？](https://sophieyubai.com/letters/180-aesthetic-medicine-treatment-20261214.html): 還沒有定論。營運團隊說退款近期公告，診所聲明稱會員權益不受影響；有儲值的人先存憑證、確認剩幾堂，有爭議打1950申訴。
+- [健康存摺出現「不明原因的死亡」，是被盜刷嗎？](https://sophieyubai.com/letters/179-health-passbook-unknown-death-record-20261211.html): 健康存摺對不上，不一定是盜刷，也可能是醫院打錯碼。看到沒去過的就醫紀錄或不符的診斷，打0800-030598問健保署。
+- [醫師在住家或工作室幫你打針，沒招牌合法嗎？](https://sophieyubai.com/letters/178-doctor-injection-20261212.html): 醫療法寫明非醫療機構不得做醫療廣告，在住家、工作室接案又在網路招人，已經踩線。先查有沒有開業執照，再看收據。
+- [BMI過27又沒糖尿病，減肥針健保會給付嗎？](https://sophieyubai.com/letters/177-blood-sugar-weight-loss-20261210.html): 不會。沒有糖尿病、只為了變瘦打減肥針，就算BMI超過27，健保都不給付；拿糖尿病用藥來打，出了嚴重副作用拿不到藥害救濟。
+- [70歲做醫美要麻醉，衰弱量表第幾級就算高風險？](https://sophieyubai.com/letters/176-aesthetic-medicine-risk-20261209.html): 70歲做要麻醉的醫美，先用衰弱量表看自己落在第幾級，第5級以上屬高風險；魚油、銀杏、中藥和抗凝血藥全部帶去給醫師看。
+- [每天多走10分鐘、飲料換無糖，真的會瘦嗎？](https://sophieyubai.com/letters/175-walking-sugar-free-weight-loss-20261212.html): 會有幫助，但要走到稍微喘還能說話才算數；過重的人每週要累積250到300分鐘，再搭配飲食調整。
+- [打完玻尿酸皮膚發白發紫，是瘀青還是血管栓塞？](https://sophieyubai.com/letters/174-hyaluronic-acid-uric-acid-20261211.html): 可能是瘀青，也可能是血管被堵住，在家用眼睛分不出來。顏色不對當天就回原診所，看東西模糊直接掛急診。
+- [埋線拉提後多久能正常吃東西，要看天數還是看臉頰？](https://sophieyubai.com/letters/173-thread-lift-eating-recovery-timeline-20261210.html): 做過埋線拉提，照醫師交代的時間恢復飲食；咀嚼時臉頰越來越痛、越來越腫，或摸到凸起的線頭，就回診。
+- [少吃又運動還是胖？你每週真的動到300分鐘嗎？](https://sophieyubai.com/letters/172-exercise-300-minutes-weight-loss-20261209.html): 多半是運動量只到維持線。每週150分鐘只夠維持，要動到300分鐘以上，再給自己一年；BMI27以上有慢性病找醫師。
 - [台南吳姓醫師假學歷考上國考，病人怎麼查醫師？](https://sophieyubai.com/letters/171-fake-diploma-doctor-license-check-20261212.html): 考試院已撤銷吳姓醫師的國考及格資格。看診前上衛福部醫事查詢系統查醫師姓名和執業地點，查不到或對不上就先別看診。
 - [吳紹琥改名吳芮醫師續看診，醫美前怎麼查醫師本名？](https://sophieyubai.com/letters/170-doctor-aesthetic-medicine-20261208.html): 打算做醫美的人，預約前先問醫師本名，到衛福部醫事查詢系統核對。經紀人汪曉虎指稱吳紹琥改用「吳芮醫師」宣傳。
 - [台中和平區衛生所猛健樂案是怎麼回事？](https://sophieyubai.com/letters/169-taichung-health-center-mounjaro-case-20261208.html): 和平區衛生所藥師、護理師涉嫌用衛生所名義訂猛健樂，轉賣給無處方者，案子還在偵查；有人私下賣針，先問哪位醫師開的處方。

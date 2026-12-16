@@ -38,7 +38,7 @@ BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
 POSITIONING = ("蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，"
                "把複雜的健康與療程資訊翻成一般人看得懂的判斷。")
-ASSET_VER = "20261216a"
+ASSET_VER = "20261217a"
 FOOTER_NOTE = "內容僅供衛教與消費判斷參考，不取代醫師診療或個別法律意見。"
 # 文章列表的主題篩選鈕：（顯示文字, 關鍵字以 | 分隔，比對標題＋摘要）
 CHIPS = [
@@ -644,6 +644,34 @@ def ensure_img_attrs(text: str, page_dir: Path, fallback_alt: str = "") -> str:
     return re.sub(r"<img\b[^>]*>", repl, text)
 
 
+def label_tables(text: str) -> str:
+    """文章表格每一格記上自己的欄名（data-l），手機上才能把一列變成一張卡片（樣式在 yubai.css）。
+    手機版把表格改成區塊排版，瀏覽器會忘記它是表格，所以補 role，螢幕報讀照樣唸得出第幾列第幾欄。可重複執行，結果不變。"""
+    def one(m: re.Match) -> str:
+        t = re.sub(r' (?:data-l="[^"]*"|role="(?:table|rowgroup|row|columnheader|cell)")', "", m.group(0))
+        head = re.search(r"<thead\b.*?</thead>", t, re.S)
+        if not head:
+            return t
+        names = [_plain(x) for x in re.findall(r"<th\b[^>]*>(.*?)</th>", head.group(0), re.S)]
+
+        def row(r: re.Match) -> str:
+            n = iter(range(99))
+
+            def cell(c: re.Match) -> str:
+                i = next(n)
+                lab = f' data-l="{esc(names[i])}"' if 0 < i < len(names) and "colspan" not in c.group(1) else ""
+                return f'<td{c.group(1)} role="cell"{lab}>'
+            return re.sub(r"<td\b([^>]*)>", cell, r.group(0))
+        t = re.sub(r"<tr\b.*?</tr>", row, t, flags=re.S)
+        for a, b in (("table", "table"), ("thead", "rowgroup"), ("tbody", "rowgroup"), ("tr", "row"), ("th", "columnheader")):
+            t = re.sub(rf"<{a}(?=[\s>])", f'<{a} role="{b}"', t)
+        return t
+    m = re.search(r'<article class="letter-body">.*?</article>', text, re.S)
+    if not m:
+        return text
+    return text[:m.start()] + re.sub(r"<table\b.*?</table>", one, m.group(0), flags=re.S) + text[m.end():]
+
+
 def swap_webp(text: str, page_dir: Path, make: bool) -> str:
     def repl(m: re.Match) -> str:
         src = m.group(2)
@@ -697,6 +725,7 @@ def theme_page(text: str, p: str, page_path: Path | None = None, make_webp: bool
         # 統一站內舊連結指向 canonical 根路徑（./、../、letters/），消除 index.html 權重分散
         text = re.sub(r'href="(\./|\.\./)index\.html"', r'href="\1"', text)
         text = re.sub(r'href="(\.\./)?letters/index\.html"', r'href="\1letters/"', text)
+        text = label_tables(text)
         text = swap_webp(text, page_path.parent, make_webp)
         text = absolute_og(text, page_path)
         text = enhance_page(text, page_path, metas)

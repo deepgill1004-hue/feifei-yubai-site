@@ -362,3 +362,22 @@ document.addEventListener("click", (e) => {
   if (!a || typeof window.gtag !== "function") return;
   window.gtag("event", "image_download", { image_file: a.getAttribute("download"), image_page: location.pathname });
 });
+
+/* 手機讀文章時，浮動 LINE 鈕不蓋內文（2026-12-16）：往下讀收起來，往回滑出現一下，離開內文就一直在 */
+(() => {
+  const fab = document.querySelector(".y-line-fab"), body = document.querySelector("article.letter-body");
+  if (!fab || !body || !window.matchMedia) return;
+  const phone = window.matchMedia("(max-width: 640px)");
+  let last = window.scrollY, timer = 0;
+  const off = (v) => fab.classList.toggle("y-fab-off", v);
+  const reading = () => { const r = body.getBoundingClientRect(); return r.top < window.innerHeight - 90 && r.bottom > window.innerHeight; };
+  const move = () => {
+    const y = window.scrollY, up = y < last - 3, down = y > last + 3;
+    if (!phone.matches || !reading()) { clearTimeout(timer); off(false); }
+    else if (up) { off(false); clearTimeout(timer); timer = setTimeout(() => { if (phone.matches && reading()) off(true); }, 2500); }
+    else if (down) { clearTimeout(timer); off(true); }
+    if (up || down) last = y;
+  };
+  window.addEventListener("scroll", move, { passive: true });
+  window.addEventListener("load", () => { if (phone.matches && reading()) off(true); });
+})();

@@ -441,3 +441,24 @@ a.y-yt:hover .y-yt-play, a.y-yt:focus-visible .y-yt-play { background: var(--y-w
 .letter-body .y-save .y-dl { display: flex; align-items: center; justify-content: center; max-width: 620px; min-height: 54px; margin: 16px auto 0; border-radius: 999px; background: var(--y-wine); color: #fffdf9; font-weight: 700; font-size: 17px; text-decoration: none; }
 .letter-body .y-save .y-dl:active { transform: scale(0.98); }
 .letter-body .y-save figcaption { max-width: 620px; margin: 12px auto 0; font-size: 13.5px; line-height: 1.8; color: var(--y-muted); }
+
+/* 手機不准被撐寬（2026-12-16，開工單 1-215；凱菲：「不需要左右滑动就可以直接看…但版面的精致度不可以被省略」） */
+.letter-reading-grid > * { min-width: 0; }
+.letter-body li, .letter-body li a, .letter-body figcaption { overflow-wrap: anywhere; }
+/* 手機上的表格：一列一張卡片，第一欄當標題，其他欄「欄名在上、內容在下」。欄名由 yubai_site.label_tables 寫進 data-l */
+@media (max-width: 720px) {
+  .letter-body .y-table { margin: 26px 0 36px; overflow: visible; }
+  .letter-body table, .letter-body tbody, .letter-body tr, .letter-body td { display: block; width: auto; }
+  .letter-body table { background: none; font-size: inherit; line-height: inherit; border: 0; }
+  .letter-body thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .letter-body tbody { display: grid; gap: 18px; }
+  .letter-body tbody tr { position: relative; padding: 22px 22px 24px; border: 1px solid var(--y-line); border-radius: 16px; background: var(--y-paper); box-shadow: 0 18px 34px -30px rgba(60, 40, 25, 0.55); overflow: hidden; }
+  .letter-body tbody tr::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, var(--y-wine), var(--y-gold)); }
+  .letter-body td { padding: 0; border: 0; font-size: 17px; line-height: 1.85; color: #2f2924; overflow-wrap: anywhere; text-wrap: pretty; }
+  .letter-body td:first-child { padding-bottom: 14px; border-bottom: 1px solid var(--y-line); font-family: var(--y-serif); font-weight: 900; font-size: 21px; line-height: 1.5; color: var(--y-ink); }
+  .letter-body td:not(:first-child) { margin-top: 16px; }
+  .letter-body td[data-l]::before { content: attr(data-l); display: block; margin-bottom: 3px; font-size: 15.5px; line-height: 1.6; font-weight: 700; color: var(--y-wine); }
+}
+/* 浮動 LINE 鈕：手機讀內文時收起來不蓋字，往回滑或讀完就出現（頁首的「加入 LINE」一直都在） */
+.y-line-fab { transition: transform 0.35s var(--y-ease), opacity 0.35s var(--y-ease), visibility 0.35s; }
+@media (max-width: 640px) { .y-line-fab.y-fab-off { transform: translateY(90px); opacity: 0; visibility: hidden; pointer-events: none; } }
