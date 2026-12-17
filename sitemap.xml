@@ -15,13 +15,13 @@
 <image:image><image:loc>https://sophieyubai.com/assets/home/why-plum.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/door.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/checklist.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261215-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-17-%E6%99%82%E4%BA%8B-%E6%A3%AE%E9%9B%85%E9%86%AB%E7%BE%8E%E6%AC%A0%E8%96%AA%E6%AD%87%E6%A5%AD.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-16-%E6%99%82%E4%BA%8B-%E9%99%B6%E6%99%B6%E7%91%A9%E5%96%8A%E9%9B%99%E5%9F%8E%E9%86%AB%E7%BE%8E%E4%BA%A4%E6%B5%81%E7%BE%8E%E5%AE%B9_2.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E7%98%A6%E7%98%A6%E9%87%9D%E8%83%B0%E5%A6%A5%E8%AE%9A%E7%B4%8D%E5%81%A5%E4%BF%9D6%E5%B9%B4%E6%98%8E.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E8%8A%B1%E8%93%AE%E4%B8%80%E5%80%8B%E8%A9%90%E4%BF%9D%E9%9B%86%E5%9C%982023.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261214-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-13_30ac982b.webp</image:loc></image:image>
-<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W50/hero_gen_2026-12-07_041a6e77.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/hero-plum.webp</image:loc></image:image>
 </url>
   <url>
@@ -82,6 +82,7 @@
     <loc>https://sophieyubai.com/letters/</loc>
     <lastmod>2026-12-17</lastmod>
 <image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-cup.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261215-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-17-%E6%99%82%E4%BA%8B-%E6%A3%AE%E9%9B%85%E9%86%AB%E7%BE%8E%E6%AC%A0%E8%96%AA%E6%AD%87%E6%A5%AD.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-16-%E6%99%82%E4%BA%8B-%E9%99%B6%E6%99%B6%E7%91%A9%E5%96%8A%E9%9B%99%E5%9F%8E%E9%86%AB%E7%BE%8E%E4%BA%A4%E6%B5%81%E7%BE%8E%E5%AE%B9_2.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/2026-12-15-%E6%99%82%E4%BA%8B-%E7%98%A6%E7%98%A6%E9%87%9D%E8%83%B0%E5%A6%A5%E8%AE%9A%E7%B4%8D%E5%81%A5%E4%BF%9D6%E5%B9%B4%E6%98%8E.webp</image:loc></image:image>
@@ -1016,5 +1017,9 @@
 </url>
   <url><loc>https://sophieyubai.com/letters/189-weight-loss-diet-hair-loss-20261215.html</loc><lastmod>2026-12-15</lastmod>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261215-daily.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/190-hyaluronic-acid-uric-acid-20261216.html</loc><lastmod>2026-12-16</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W51/hero_gen_20261216-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letter-diagrams/2026-W51/cheek-filler-removal-check-material-first.webp</image:loc></image:image>
 </url>
 </urlset>
