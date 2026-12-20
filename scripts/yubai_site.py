@@ -1190,11 +1190,13 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
 <meta property="og:description" content="做醫美前，先把療程、預算、風險與診所話術看懂。" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="{SITE_URL}/" />
-<meta property="og:image" content="{SITE_URL}/assets/sophie-lib/formal-seated.jpg" />
+<meta property="og:image" content="{SITE_URL}/assets/og/sophieyubai-share.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="蘇菲餘白｜醫美判斷力與療程諮詢筆記" />
 <meta name="twitter:description" content="做醫美前，先把療程、預算、風險與診所話術看懂。" />
-<meta name="twitter:image" content="{SITE_URL}/assets/sophie-lib/formal-seated.jpg" />
+<meta name="twitter:image" content="{SITE_URL}/assets/og/sophieyubai-share.jpg" />
 <link rel="canonical" href="{SITE_URL}/" />
 <link rel="alternate" type="application/rss+xml" title="{BRAND}" href="feed.xml" />
 <link rel="sitemap" type="application/xml" href="sitemap.xml" />
@@ -1650,13 +1652,16 @@ TOPIC_PAGES = [
     ("水光", "topics/skinbooster.html", "水光|PN|PDRN|Skinbooster|skin booster|外泌體|皮秒|雷射|膚質|毛孔|痘疤"),
 ]
 
+# 2026-12-20：連結卡片（Threads、FB）會把圖從中間裁成 1.91:1，直式人像會被裁掉頭（她截圖：「直接没有头诶」）；
+# 分享圖一律用橫式 1200x630 的 SHARE_IMG（她選方案二：照片＋品牌字），JSON-LD 的人物照照舊。
+SHARE_IMG = f"{SITE_URL}/assets/og/sophieyubai-share.jpg"
 PAGE_OG_IMG = {
-    "about.html": f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg",
+    "about.html": SHARE_IMG,
     "treatments.html": f"{SITE_URL}/assets/sophie-lib/consult-reading.jpg",
     "faq.html": f"{SITE_URL}/assets/sophie-lib/consult-listen-beige.jpg",
     "consult.html": f"{SITE_URL}/assets/sophie-lib/consent-signing.jpg",
     "help.html": f"{SITE_URL}/assets/sophie-lib/consult-listen-cup.jpg",
-    "privacy.html": f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg",
+    "privacy.html": SHARE_IMG,
     "picks.html": f"{SITE_URL}/assets/sophie-portrait-laugh.jpg",
 }
 SOCIAL_RE = re.compile(r"\s*<!--yubai:social-->.*?<!--/yubai:social-->", re.S)
@@ -1812,7 +1817,7 @@ def ensure_social_meta(text: str, page_path: Path, root: Path) -> str:
     desc = _meta_content(text, "name", "description") or _meta_content(text, "property", "og:description") or PAGE_DESC.get(rel) or SITE_DESC
     og_title = _meta_content(text, "property", "og:title") or title
     og_desc = _meta_content(text, "property", "og:description") or desc
-    og_img = _meta_content(text, "property", "og:image") or PAGE_OG_IMG.get(rel) or f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg"
+    og_img = _meta_content(text, "property", "og:image") or PAGE_OG_IMG.get(rel) or SHARE_IMG
     og_type = "article" if (page_path.parent.name in ("letters", "topics", "picks")) else "website"
     tags = []
     if 'property="og:site_name"' not in text:
@@ -2221,7 +2226,7 @@ def render_videos_page(videos: list[dict], metas: list[dict]) -> str:
                      f'              <p>{html.escape(v["description"], quote=False)}</p>\n'
                      f'              <p class="y-yt-links">{"".join(links)}</p>\n            </article>')
     desc = "蘇菲餘白的 YouTube 短影片總覽：一支影片只講一個醫美或健康判斷題，有寫成文章的，影片下面直接附上完整文章。"
-    og_img = f"{SITE_URL}/assets/sophie-lib/formal-seated.jpg"
+    og_img = SHARE_IMG
     ld = ld_block([
         {
             "@type": "CollectionPage", "name": f"{BRAND}短影片", "url": page_url, "inLanguage": "zh-Hant", "description": desc,
