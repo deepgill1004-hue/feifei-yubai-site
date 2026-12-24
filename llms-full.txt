@@ -4,8 +4,32 @@
 
 網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。
 
-## 全部文章（共 186 篇）
+## 全部文章（共 210 篇）
 
+- [長輩不肯上健身房，一張有扶手的椅子能練什麼？](https://sophieyubai.com/letters/210-senior-chair-exercises-20261224.html): 先用「長者量六力」自評行動能力，亮燈就從國健署9個在家動作練起，每週至少5天、每天30分鐘，痛或喘就停。
+- [鼻子歪了診所說正常恢復期，能信到第3個月嗎？](https://sophieyubai.com/letters/209-recovery-clinic-20261224.html): 鼻整形後大部分的腫要2到3個月才明顯消。過了3個月還明顯歪，就回原診所問清楚；呼吸變差或鼻子塌，不用等。
+- [皮秒打完一個月反黑，該馬上再打一次皮秒嗎？](https://sophieyubai.com/letters/208-picosecond-rebound-pigmentation-retreatment-20261223.html): 反黑這時候不該補打。雷射後三到四週變深是暫時現象，快則一到兩個月、慢則四到六個月退，回原診所給醫師看，半年後再談。
+- [晏安診所涉賣不實診斷書：診斷證明書怎麼看出有問題？](https://sophieyubai.com/letters/207-fake-medical-certificate-clinic-20261224.html): 要拿或要收診斷證明的人都該注意。先查醫師執業資料和健保違規名冊，再問病名根據哪項檢查，答不出來就不要用。
+- [想減內臟脂肪，每天做仰臥起坐有用嗎？](https://sophieyubai.com/letters/206-visceral-fat-sit-ups-20261223.html): 仰臥起坐練的是腹肌，減不掉蓋在上面的脂肪。想讓肚子的油變少，要靠游泳、健走、深蹲這類大肌群運動，把全身熱量消耗拉上去。
+- [狼醫查詢平台漏洞：醫師改名、舊案查得到嗎？](https://sophieyubai.com/letters/205-doctor-name-change-record-lookup-20261223.html): 不一定。要看診或做醫美的人，用醫師新舊名字到衛福部專區查；改名後更新可能落差，2023年前舊案多未收錄，查不到不等於清白。
+- [賈玲瘦下來被說顯老：減肥太快，臉會跟不上嗎？](https://sophieyubai.com/letters/204-rapid-weight-loss-face-aging-20261222.html): 常會。體重短時間掉很多，臉部皮膚常跟不上而顯得鬆垮；正在減肥的人先請醫師訂好速度，臉凹了先等體重穩定再評估。
+- [醫美診所前一天通知停業，刷卡儲值的錢拿得回來嗎？](https://sophieyubai.com/letters/203-aesthetic-medicine-clinic-20261222.html): 用信用卡付的，就算診所已經請款，還是可以帶刷卡簽單和停業訊息向發卡銀行申請爭議款。申請有期限，今天就打給銀行。
+- [黃褐斑其實是肝斑，打皮秒會不會越打越黑？](https://sophieyubai.com/letters/202-melasma-picosecond-laser-darkening-20261221.html): 黃褐斑多半是肝斑，淨膚雷射能淡化，但可能反黑、復發，不宜長期打。先請皮膚科醫師確認斑種，主力放在防曬和藥膏。
+- [醫美診所槍擊案判12年：在診所被邀投資、買套票要注意什麼？](https://sophieyubai.com/letters/201-aesthetic-medicine-clinic-20261221.html): 在診所被邀投資的人，先問清楚是哪家公司、有沒有書面合約；買套票的人，只買近期做得完的堂數。
+- [手術不滿意想發文討公道，先走醫療爭議調解嗎？](https://sophieyubai.com/letters/200-dispute-surgery-20261220.html): 手術結果不滿意，先回診讓醫師查原因，再申請醫療爭議調解；醫預法113年起調解先行，上網發文可能讓你反被提告。
+- [不想再挨餓，三餐蛋白質要吃多少？每餐一掌心夠嗎？](https://sophieyubai.com/letters/199-protein-per-meal-satiety-20261219.html): 每餐豆魚蛋肉吃到自己手掌心的大小和厚度，就達到一餐建議量；有腎臟病的人，照醫師和營養師的建議吃。
+- [台灣三年21件通報，GLP-1針副作用比較多嗎？](https://sophieyubai.com/letters/198-glp1-complications-20261219.html): 在打或想打GLP-1的人，台灣三年21件疑似通報、整體沒異常趨勢；要盯的是藥從哪來，和不舒服時馬上就醫。
+- [振興骨科主任朱唯廉涉詐保，假診斷證明怎麼過關？](https://sophieyubai.com/letters/197-fake-medical-certificate-insurance-fraud-20261219.html): 案子還在偵查。檢警指稱問題出在醫師源頭判斷；有人邀你住院領保險一律拒絕，並定期查自己名下就醫和理賠紀錄。
+- [肉毒三期試驗通過，還要等360天審查才能上市嗎？](https://sophieyubai.com/letters/196-botulinum-phase3-approval-wait-20261218.html): 三期過了還要送查驗登記，一般藥品審查天數360天，符合迫切需求或嚴重疾病才可能縮到240天以下，聽到快上市先別當真。
+- [產後多久可以開始瘦？要等6週回診過了嗎？](https://sophieyubai.com/letters/195-postpartum-weight-loss-timing-20261218.html): 產後先等6週回診，之後再開始瘦。餵母乳的人要等寶寶滿2個月、奶量穩定了，才大幅少吃，每週掉約670克就好。
+- [北市10歲男童和爸爸吵作業後離世，孩子吵完架衝出門怎麼辦？](https://sophieyubai.com/letters/194-child-runs-out-after-argument-20261218.html): 家有學齡孩子的家長該注意：孩子吵完架走出家門，先把人找回來陪著，對錯晚點談；孩子說想消失或吃睡變差，就帶去兒童心智科。
+- [週纖達和猛健樂差在哪？差一個GIP，禁忌卻一樣？](https://sophieyubai.com/letters/193-wegovy-vs-mounjaro-gip-difference-20261217.html): 週纖達只作用在GLP-1，猛健樂同時作用在GIP和GLP-1；兩支副作用相近、禁忌相同，該不該打由醫師看過家族史再決定。
+- [爬樓梯20分鐘比跑步機40分鐘減肚子？只燒一半不到](https://sophieyubai.com/letters/192-stair-climbing-treadmill-belly-fat-20261217.html): 跑步機40分鐘贏。一般速度爬樓梯20分鐘的消耗，不到慢跑40分鐘的一半；想減腰圍的人，先算總分鐘數，不是比哪個比較喘。
+- [燒肉粽事件翻版新莊墜樓：身邊人說想消失該當真嗎？](https://sophieyubai.com/letters/191-wanting-to-disappear-warning-sign-20261217.html): 要當真。家人朋友說想消失、開始交代事情或突然變平靜，就直接問他有沒有想過不想活，陪他掛身心科，或打安心專線1925。
+- [豐頰後悔想恢復原本的臉，非玻尿酸材質能取出嗎？](https://sophieyubai.com/letters/190-hyaluronic-acid-uric-acid-20261216.html): 能不能回到原本的臉，要看你打的是什麼。可吸收型還有機會處理，不可吸收型或非玻尿酸材質可能很難取出，有時取不出來。
+- [水煮餐減肥掉髮又暴躁，一天超過100根算異常嗎？](https://sophieyubai.com/letters/189-weight-loss-diet-hair-loss-20261215.html): 減肥期間只吃水煮餐、一天掉超過100根，先懷疑蛋白質、鐵、鋅不夠或瘦太快，帶著你的菜單去皮膚科查原因。
+- [森雅醫美分店歇業，預付療程的錢還拿得回來嗎？](https://sophieyubai.com/letters/188-prepaid-aesthetic-medicine-treatment-20261217.html): 有機會拿回，消保官已介入，已有200名以上會員完成退費。還沒拿到的人，先存好契約、付款證明和對話紀錄，向縣市政府申訴。
+- [陶晶瑩喊雙城醫美交流，去中國整形出事能求償嗎？](https://sophieyubai.com/letters/187-china-cosmetic-surgery-compensation-20261216.html): 可能求償無門。美容外科醫學會指出，打算去中國做醫美的人，要先確認仲介佣金、執刀醫師資格和回台後誰接手。
 - [胰妥讚明年降價放寬給付，想變瘦能用健保打嗎？](https://sophieyubai.com/letters/186-ozempic-nhi-coverage-weight-loss-20261215.html): 不能。健保明年元旦放寬的只有糖化血色素高於8.0%等符合條件的第二型糖友；不是糖友、想減重自費的人不在範圍內。
 - [花蓮慈濟骨科醫師涉假車禍詐保，病歷寫的跟做的對不上怎麼辦？](https://sophieyubai.com/letters/185-doctor-insurance-fraud-medical-records-20261215.html): 案子還在偵查。凡是看過診、要申請保險理賠的人，都該拿病歷和收據逐項核對：上面寫的處置，你今天有沒有真的做。
 - [打減肥針瘦很快，掉的是脂肪還是肌肉？](https://sophieyubai.com/letters/184-weight-loss-injection-fat-muscle-20261214.html): 兩種都會掉。用藥讓體重下降時，脂肪和一部分肌肉會一起流失；正在用藥的人，每週練二到三次肌力，才守得住肌肉。
