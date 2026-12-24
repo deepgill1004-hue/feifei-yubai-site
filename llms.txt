@@ -2,10 +2,11 @@
 
 > 蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，把複雜的健康與療程資訊翻成一般人看得懂的判斷。網站以醫美判斷力為核心：蘇菲以醫療、護理、醫療器材銷售與醫美營運現場的長期觀察為底，把醫美療程原理、診所諮詢流程、常見話術、風險與預算拆開，讓消費者知道下一步該問什麼。這裡不做診斷，也不取代醫師；內容僅供衛教與消費判斷參考。
 
-網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 210 篇文章索引見 https://sophieyubai.com/llms-full.txt。
+網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。 完整 211 篇文章索引見 https://sophieyubai.com/llms-full.txt。
 
-## 最新指標文章（前 20 篇／共 210 篇）
+## 最新指標文章（前 20 篇／共 211 篇）
 
+- [出國醫美出事，臺韓消保管道不收，還能求償嗎？](https://sophieyubai.com/letters/211-overseas-aesthetic-medicine-compensation-20261225.html): 可以爭取，但很難。跨境爭議屬私法紛爭，使館不介入，臺韓消保管道也排除醫美。出事先就醫留病歷，再找業者與發卡機構。
 - [長輩不肯上健身房，一張有扶手的椅子能練什麼？](https://sophieyubai.com/letters/210-senior-chair-exercises-20261224.html): 先用「長者量六力」自評行動能力，亮燈就從國健署9個在家動作練起，每週至少5天、每天30分鐘，痛或喘就停。
 - [鼻子歪了診所說正常恢復期，能信到第3個月嗎？](https://sophieyubai.com/letters/209-recovery-clinic-20261224.html): 鼻整形後大部分的腫要2到3個月才明顯消。過了3個月還明顯歪，就回原診所問清楚；呼吸變差或鼻子塌，不用等。
 - [皮秒打完一個月反黑，該馬上再打一次皮秒嗎？](https://sophieyubai.com/letters/208-picosecond-rebound-pigmentation-retreatment-20261223.html): 反黑這時候不該補打。雷射後三到四週變深是暫時現象，快則一到兩個月、慢則四到六個月退，回原診所給醫師看，半年後再談。
@@ -25,7 +26,6 @@
 - [北市10歲男童和爸爸吵作業後離世，孩子吵完架衝出門怎麼辦？](https://sophieyubai.com/letters/194-child-runs-out-after-argument-20261218.html): 家有學齡孩子的家長該注意：孩子吵完架走出家門，先把人找回來陪著，對錯晚點談；孩子說想消失或吃睡變差，就帶去兒童心智科。
 - [週纖達和猛健樂差在哪？差一個GIP，禁忌卻一樣？](https://sophieyubai.com/letters/193-wegovy-vs-mounjaro-gip-difference-20261217.html): 週纖達只作用在GLP-1，猛健樂同時作用在GIP和GLP-1；兩支副作用相近、禁忌相同，該不該打由醫師看過家族史再決定。
 - [爬樓梯20分鐘比跑步機40分鐘減肚子？只燒一半不到](https://sophieyubai.com/letters/192-stair-climbing-treadmill-belly-fat-20261217.html): 跑步機40分鐘贏。一般速度爬樓梯20分鐘的消耗，不到慢跑40分鐘的一半；想減腰圍的人，先算總分鐘數，不是比哪個比較喘。
-- [燒肉粽事件翻版新莊墜樓：身邊人說想消失該當真嗎？](https://sophieyubai.com/letters/191-wanting-to-disappear-warning-sign-20261217.html): 要當真。家人朋友說想消失、開始交代事情或突然變平靜，就直接問他有沒有想過不想活，陪他掛身心科，或打安心專線1925。
 
 ## 核心療程主題（Pillar Pages）
 
