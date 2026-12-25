@@ -1166,7 +1166,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
         vids = "\n        ".join(
             f'<li class="reveal" style="--d:{i * 70}ms">{fl(i + 1)}<div class="vcard"><div class="vthumb">{yt_player(v)}</div>'
             f'<span>{html.escape(v["title"], quote=False)}</span></div></div></li>'
-            for i, v in enumerate(_videos_sorted(shorts)[:4]))
+            for i, v in enumerate([x for x in _videos_sorted(shorts) if not x.get("wide")][:4]))      # 首頁四格是直式的框，橫式長片不放
     else:
         vids = "\n        ".join(
             f'<li class="reveal" style="--d:{i * 70}ms">{fl(i + 1)}<div class="vcard"><div class="vthumb">'
@@ -2131,8 +2131,8 @@ def videos_for(root: Path, article_rel: str) -> list[dict]:
     return [v for v in load_videos(root) if v["article"] == article_rel]
 
 
-def yt_watch(vid: str) -> str:
-    return f"https://www.youtube.com/shorts/{vid}"
+def yt_watch(vid: str, wide: bool = False) -> str:
+    return f"https://www.youtube.com/watch?v={vid}" if wide else f"https://www.youtube.com/shorts/{vid}"
 
 
 def yt_thumb(vid: str) -> str:
@@ -2151,7 +2151,7 @@ def video_ld(v: dict) -> dict:
     o = {"@type": "VideoObject", "name": v["title"], "description": v["description"], "thumbnailUrl": yt_thumb(vid)}
     if v.get("publishedDate"):
         o["uploadDate"] = ld_datetime(v["publishedDate"])
-    o.update({"embedUrl": f"https://www.youtube.com/embed/{vid}", "contentUrl": yt_watch(vid),
+    o.update({"embedUrl": f"https://www.youtube.com/embed/{vid}", "contentUrl": yt_watch(vid, bool(v.get("wide"))),
               "inLanguage": "zh-Hant", "publisher": _org()})
     return o
 
@@ -2170,6 +2170,10 @@ def yt_player(v: dict) -> str:
     fallback = ("var n=(this.dataset.next||'').split(' ').filter(Boolean);"
                 "if(n.length){this.src=n.shift();this.dataset.next=n.join(' ')}else{this.onerror=this.onload=null}")
     check = f"if(this.naturalWidth&&this.naturalWidth<=120){{{fallback}}}"
+    if v.get("wide"):      # 橫式長片（2026-12-25）：16:9 縮圖，點了到 YouTube 看（原地播放器是直式的框）
+        return (f'<a class="y-yt" style="aspect-ratio:16/9;max-width:none" href="{yt_watch(vid, True)}" rel="noopener" aria-label="到 YouTube 看影片：{esc(v["title"])}">'
+                f'<img loading="lazy" decoding="async" src="{urls[1]}" data-next="{urls[2]}" onerror="{fallback}" onload="{check}" alt="{esc(v["title"])} 影片縮圖" width="1280" height="720" />'
+                f'<span class="y-yt-play" aria-hidden="true"></span></a>')
     return (f'<a class="y-yt" href="{yt_watch(vid)}" data-yt="{vid}" rel="noopener" aria-label="播放影片：{esc(v["title"])}">'
             f'<img loading="lazy" decoding="async" src="{urls[0]}" data-next="{" ".join(urls[1:])}" onerror="{fallback}" onload="{check}" alt="{esc(v["title"])} 短影片縮圖" width="1080" height="1920" />'
             f'<span class="y-yt-play" aria-hidden="true"></span></a>')
@@ -2178,7 +2182,7 @@ def yt_player(v: dict) -> str:
 def article_video_block(vids: list[dict]) -> str:
     cards = "".join(
         f'<aside class="y-yt-card" aria-label="這篇的短影片">{yt_player(v)}<div class="y-yt-text">'
-        f'<p class="y-yt-label">這篇有短影片版</p><p class="y-yt-title">{html.escape(v["title"], quote=False)}</p>'
+        f'<p class="y-yt-label">這篇有{"完整影片" if v.get("wide") else "短影片"}版</p><p class="y-yt-title">{html.escape(v["title"], quote=False)}</p>'
         f'<p>先花一點時間看影片，再往下讀完整整理。</p>'
         f'<p class="y-yt-links"><a href="../videos.html">看全部短影片</a><a href="{YT_CHANNEL}" rel="noopener">到 YouTube 頻道</a></p>'
         f'</div></aside>' for v in vids)
@@ -2220,8 +2224,9 @@ def render_videos_page(videos: list[dict], metas: list[dict]) -> str:
             links.append(f'<a href="{esc(v["article"])}">完整文章：{html.escape(titles[v["article"]], quote=False)}</a>')
         elif tp := _topic_for(v.get("topic", "")):
             links.append(f'<a href="{tp[1]}">相關療程主題：{tp[0]}</a>')
-        links.append(f'<a href="{yt_watch(v["id"])}" rel="noopener">在 YouTube 看</a>')
-        cards.append(f'            <article class="y-vid">\n              {yt_player(v)}\n'
+        links.append(f'<a href="{yt_watch(v["id"], bool(v.get("wide")))}" rel="noopener">在 YouTube 看</a>')
+        span = ' style="grid-column:1/-1;max-width:680px"' if v.get("wide") else ""
+        cards.append(f'            <article class="y-vid"{span}>\n              {yt_player(v)}\n'
                      f'              <h2>{html.escape(v["title"], quote=False)}</h2>\n'
                      f'              <p>{html.escape(v["description"], quote=False)}</p>\n'
                      f'              <p class="y-yt-links">{"".join(links)}</p>\n            </article>')

@@ -20,6 +20,7 @@ python scripts/yubai_site.py apply-theme
 | `topic` | 否 | 字串 | 主題短詞，例如 `微針電波`、`瘦瘦針`、`水光`。沒有對應文章時，總覽頁會用它找相關療程主題頁（電波、音波、玻尿酸、肉毒、水光） |
 | `article` | 否 | 字串或 `null` | 對應文章，相對站台根目錄，例如 `letters/045-morpheus8-vs-monopolar-rf-20260705.html`。檔案不存在時當作 `null`。只有主題真的相符才填 |
 | `description` | 建議 | 字串 | 一兩句白話說明，給結構化資料與總覽頁用。沒填就用標題 |
+| `wide` | 否 | `true` | 橫式 16:9 的長片才填。影片頁用 16:9 縮圖、點了到 YouTube 看；首頁四格直式影片不放它 |
 
 ### 規則
 
