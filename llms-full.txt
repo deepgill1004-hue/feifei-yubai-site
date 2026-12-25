@@ -4,8 +4,9 @@
 
 網站語言為繁體中文（台灣）。每篇文章只拆一個醫美判斷題；引用請以各頁標示的日期與參考資料為準。
 
-## 全部文章（共 212 篇）
+## 全部文章（共 213 篇）
 
+- [長安不夜城兜售422萬筆病患個資：我的病歷外洩了嗎？](https://sophieyubai.com/letters/213-patient-data-leak-check-20261225.html): 目前沒有人能確定。衛福部和數發部還在查資料真假；在台灣看過診的人都要先提防假冒診所的電話，用收據上的總機號碼回撥查證。
 - [怕重訓練太壯？你一天有吃到3份乳製品嗎？](https://sophieyubai.com/letters/212-dairy-servings-strength-training-20261225.html): 增肌沒那麼容易，肌肉要靠食物裡的蛋白質才長得出來。怕練壯的女生，先算自己一天有沒有吃到三份脫脂或低脂乳製品。
 - [出國醫美出事，臺韓消保管道不收，還能求償嗎？](https://sophieyubai.com/letters/211-overseas-aesthetic-medicine-compensation-20261225.html): 可以爭取，但很難。跨境爭議屬私法紛爭，使館不介入，臺韓消保管道也排除醫美。出事先就醫留病歷，再找業者與發卡機構。
 - [長輩不肯上健身房，一張有扶手的椅子能練什麼？](https://sophieyubai.com/letters/210-senior-chair-exercises-20261224.html): 先用「長者量六力」自評行動能力，亮燈就從國健署9個在家動作練起，每週至少5天、每天30分鐘，痛或喘就停。
