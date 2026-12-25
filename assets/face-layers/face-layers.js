@@ -23,6 +23,12 @@
       var fw = Math.max(vw, vh * ar) * OVER, fh = fw / ar;
       var fx = vw <= 760 ? parseFloat(s.getAttribute("data-fx-m") || "0.5") : parseFloat(s.getAttribute("data-fx") || "0.5");
       var left = clamp(vw / 2 - fx * fw, vw - fw, 0);
+      if (vw <= 760 && s.getAttribute("data-fit-m") === "width") {   // 手機：剖面和人都要看得到，只取畫面 0.28～0.96、貼在下方
+        fw = vw / 0.68; fh = fw / ar; left = -0.28 * fw;
+        frame.style.width = fw + "px"; frame.style.height = fh + "px"; frame.style.left = left + "px"; frame.style.top = (vh - fh + vh * 0.035) + "px";
+        [].slice.call(s.querySelectorAll(".fl-mid,.fl-near")).forEach(function (el) { el._b = vw <= 760 ? el._bm : el._b0; });
+        s._h = s.offsetHeight; s._top = s.getBoundingClientRect().top + window.scrollY; return;
+      }
       frame.style.width = fw + "px"; frame.style.height = fh + "px";
       frame.style.left = left + "px"; frame.style.top = (vh - fh) / 2 + "px";
       [].slice.call(s.querySelectorAll(".fl-mid,.fl-near")).forEach(function (el) { el._b = vw <= 760 ? el._bm : el._b0; });
@@ -50,7 +56,9 @@
       var px = fine ? mx : 0, py = fine ? my : 0;
       if (bg) bg.style.transform = "translate3d(" + (px * -6) + "px," + ((0.5 - t) * vh * 0.05 + py * -4) + "px,0) scale(" + (1 + k * 0.05) + ")";
       if (mid) mid.style.transform = "translate3d(" + (px * 10) + "px," + ((0.5 - t) * vh * 0.09 + py * 6) + "px,0) scale(" + mid._b * (1 + k * 0.1) + ")";
-      if (near) near.style.transform = "translate3d(" + (px * 22) + "px," + (py * 14) + "px,0) scale(" + near._b * (1 + k * k * 0.85) + ")";
+      if (near) near.style.transform = near.getAttribute("data-motion") === "gentle"
+        ? "translate3d(" + (px * 16) + "px," + ((0.5 - t) * vh * 0.14 + py * 10) + "px,0) scale(" + near._b * (1 + k * 0.06) + ")"
+        : "translate3d(" + (px * 22) + "px," + (py * 14) + "px,0) scale(" + near._b * (1 + k * k * 0.85) + ")";
       if (title) { title.style.transform = "translate3d(0," + (-k * vh * 0.22) + "px,0)"; title.style.opacity = String(clamp(1 - k * 1.6, 0, 1)); }
     });
     if (depth) {
