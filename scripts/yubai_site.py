@@ -38,8 +38,8 @@ VOCUS_URL = "https://vocus.cc/salon/sophie-ceo-lab"
 SOCIAL = [LINE_URL, YT_CHANNEL, FB_PAGE, IG_URL, THREADS_URL, VOCUS_URL]         # Organization／Person 的 sameAs 共用；Threads、方格子 2026-12-26 加（看過沒有本名），TikTok 等名稱改成蘇菲餘白再加
 BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
-POSITIONING = ("蘇菲餘白專注大健康與自費醫美，由護理師、心臟醫材、醫美營運出身的蘇菲，"
-               "把複雜的健康與療程資訊翻成一般人看得懂的判斷。")
+POSITIONING = ("蘇菲餘白｜十年醫材＋醫美營運的業內人，教你看懂療程背後的儀器與帳。"
+               "醫學中心護理師 5 年、心臟醫材 10 年、醫美營運總監。")   # 凱菲 2026-12-26 選的（審56）
 ASSET_VER = "20261217a"
 FOOTER_NOTE = "內容僅供衛教與消費判斷參考，不取代醫師診療或個別法律意見。"
 # 文章列表的主題篩選鈕：（顯示文字, 關鍵字以 | 分隔，比對標題＋摘要）
@@ -274,7 +274,7 @@ ABOUT_URL = SITE_URL + "/about.html"
 AUTHOR_NAME = "蘇菲"
 PERSON_ID = ABOUT_URL + "#sophie"
 # 只能用 about.html 已經寫出來的事實；不加頭銜、年資、學歷、真名
-ABOUT_PERSON_DESC = ("蘇菲的內容來自醫療、護理、醫療器材銷售與醫美營運現場的長期觀察，"
+ABOUT_PERSON_DESC = (POSITIONING + "蘇菲的內容來自醫療、護理、醫療器材銷售與醫美營運現場的長期觀察，"
                      "把醫美療程原理、諮詢流程、常見話術、風險與預算拆開，讓消費者知道下一步該問什麼。")
 SITE_DESC = "醫美判斷力與療程諮詢筆記：整理醫美療程、抗老選擇、診所諮詢與消費判斷。"
 
