@@ -35,7 +35,8 @@ FB_PAGE = "https://www.facebook.com/sophieyubai"
 IG_URL = "https://www.instagram.com/sophie.beautylab/"   # 2026-11-03 蘇菲同意加入（Google AI 摘要主要引用這個帳號）
 THREADS_URL = "https://www.threads.com/@sophie.beautylab"
 VOCUS_URL = "https://vocus.cc/salon/sophie-ceo-lab"
-SOCIAL = [LINE_URL, YT_CHANNEL, FB_PAGE, IG_URL, THREADS_URL, VOCUS_URL]         # Organization／Person 的 sameAs 共用；Threads、方格子 2026-12-26 加（看過沒有本名），TikTok 等名稱改成蘇菲餘白再加
+TIKTOK_URL = "https://www.tiktok.com/@.su773"
+SOCIAL = [LINE_URL, YT_CHANNEL, FB_PAGE, IG_URL, THREADS_URL, VOCUS_URL, TIKTOK_URL]         # Organization／Person 的 sameAs 共用；Threads、方格子 2026-12-26 加（看過沒有本名），TikTok 名稱改成蘇菲餘白後同一天加
 BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
 POSITIONING = ("蘇菲餘白｜十年醫材＋醫美營運的業內人，教你看懂療程背後的儀器與帳。"
