@@ -41,7 +41,7 @@ BRAND = "蘇菲餘白"
 # 對外定位句：首頁、關於頁、llms.txt 三處用字完全一致（2026-10-20 協調員指定）；FB／YouTube 簡介第一句請貼同一句
 POSITIONING = ("蘇菲餘白｜十年醫材＋醫美營運的業內人，教你看懂療程背後的儀器與帳。"
                "醫學中心護理師 5 年、心臟醫材 10 年、醫美營運總監。")   # 凱菲 2026-12-26 選的（審56）
-ASSET_VER = "20261217a"
+ASSET_VER = "20261229a"
 FOOTER_NOTE = "內容僅供衛教與消費判斷參考，不取代醫師診療或個別法律意見。"
 # 文章列表的主題篩選鈕：（顯示文字, 關鍵字以 | 分隔，比對標題＋摘要）
 CHIPS = [
@@ -62,7 +62,8 @@ WEBP_MAX = 1600
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />'
          '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500'
-         '&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@500;700;900&amp;display=swap" rel="stylesheet" />')
+         '&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@500;700;900&amp;display=swap" rel="stylesheet" media="print" onload="this.media=&#39;all&#39;" />')
+# 字型清單 200 KB，不擋畫面：先用手機內建字顯示，載好再換（2026-12-29 開工單 1-357）
 
 esc = lambda s: html.escape(s, quote=True)  # noqa: E731
 
@@ -647,6 +648,25 @@ def ensure_img_attrs(text: str, page_dir: Path, fallback_alt: str = "") -> str:
     return re.sub(r"<img\b[^>]*>", repl, text)
 
 
+LAZY_CLIP_RE = re.compile(r'<video autoplay muted loop playsinline preload="metadata" poster="([^"]+)"')
+HERO_IMG_RE = re.compile(r'(<figure class="letter-portrait[^"]*">\s*<img )(?![^>]*fetchpriority=)([^>]*?)(\s*/?>)')
+
+
+def fast_media(text: str, page_dir: Path, make: bool) -> str:
+    """文章頁載入順序：主圖最先載；文章裡的循環動畫快捲到才載（yubai.js 補上封面圖和播放），封面圖換成 webp。
+    2026-12-29 開工單 1-357：手機慢網路主圖要 7 秒才出現，因為 1.3 MB 的動畫封面 png 和影片一開頁就一起搶網路。可重複執行，結果不變。"""
+    def video(m: re.Match) -> str:
+        src = m.group(1)
+        if not src.startswith(("http:", "https:", "data:")):
+            target = (page_dir / urllib.parse.unquote(src.split("?")[0])).resolve()
+            if make:
+                ensure_webp(target)
+            if target.with_suffix(".webp").exists():
+                src = re.sub(r"\.(png|jpe?g)$", ".webp", src, flags=re.I)
+        return f'<video data-lazy muted loop playsinline preload="none" data-poster="{src}"'
+    return HERO_IMG_RE.sub(r'\1\2 fetchpriority="high"\3', LAZY_CLIP_RE.sub(video, text), count=1)
+
+
 def label_tables(text: str) -> str:
     """文章表格每一格記上自己的欄名（data-l），手機上才能把一列變成一張卡片（樣式在 yubai.css）。
     手機版把表格改成區塊排版，瀏覽器會忘記它是表格，所以補 role，螢幕報讀照樣唸得出第幾列第幾欄。可重複執行，結果不變。"""
@@ -730,6 +750,7 @@ def theme_page(text: str, p: str, page_path: Path | None = None, make_webp: bool
         text = re.sub(r'href="(\.\./)?letters/index\.html"', r'href="\1letters/"', text)
         text = label_tables(text)
         text = swap_webp(text, page_path.parent, make_webp)
+        text = fast_media(text, page_path.parent, make_webp)
         text = absolute_og(text, page_path)
         text = enhance_page(text, page_path, metas)
         h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)

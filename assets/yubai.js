@@ -60,6 +60,26 @@
     setTimeout(() => items.forEach((el) => el.classList.add("in")), 1600);
   }
 
+  // 文章裡的循環動畫：快捲到才載封面圖和影片，不跟主圖搶網路
+  const clips = document.querySelectorAll("video[data-lazy]");
+  const playClip = (v) => {
+    if (v.dataset.poster) { v.poster = v.dataset.poster; v.removeAttribute("data-poster"); }
+    v.preload = "auto";
+    v.autoplay = true;
+    const p = v.play();
+    if (p) p.catch(() => { v.controls = true; });
+  };
+  if (!("IntersectionObserver" in window)) {
+    clips.forEach(playClip);
+  } else if (clips.length) {
+    const near = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { near.unobserve(e.target); playClip(e.target); } });
+    }, { rootMargin: "600px 0px" });
+    // 等整頁（主圖）載完才開始看，開頁那一刻不搶
+    if (document.readyState === "complete") clips.forEach((v) => near.observe(v));
+    else window.addEventListener("load", () => clips.forEach((v) => near.observe(v)));
+  }
+
   // 視差
   const para = [...document.querySelectorAll("[data-parallax]")];
   // 文章閱讀進度
