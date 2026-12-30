@@ -215,7 +215,7 @@ def render_article(post: dict[str, str], title: str, body: str) -> str:
 {sidebar_items}
             </ol>
             <div class="panel-actions">
-              <a class="button primary" href="https://line.me/R/ti/p/@371arhqu" rel="noopener">加入 LINE</a>
+              <a class="button primary" href="https://line.me/R/ti/p/@371arhqu" rel="noopener">領必問清單</a>
               <a class="button secondary" href="./index.html">回文章列表</a>
             </div>
           </aside>
@@ -226,7 +226,7 @@ def render_article(post: dict[str, str], title: str, body: str) -> str:
               <p>如果妳正在考慮療程，不要只問價格。先把擔心、預算、恢復期和期待效果寫下來，讓諮詢變成判斷，而不是被推銷。</p>
               <div class="panel-actions">
                 <a class="button primary" href="../consult.html">整理我的諮詢問題</a>
-                <a class="button secondary" href="https://line.me/R/ti/p/@371arhqu" rel="noopener">加入官方 LINE</a>
+                <a class="button secondary" href="https://line.me/R/ti/p/@371arhqu" rel="noopener">免費領必問清單</a>
               </div>
             </section>
           </article>

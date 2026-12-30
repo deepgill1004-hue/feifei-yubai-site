@@ -67,11 +67,11 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com" />'
 
 esc = lambda s: html.escape(s, quote=True)  # noqa: E731
 
-# 右下角浮動「加入 LINE」：全站每頁都有，跟著捲動（放在 footer 內，重套版型時一起換掉，不會重複）
+# 右下角浮動「領必問清單」：全站每頁都有，跟著捲動（放在 footer 內，重套版型時一起換掉，不會重複）
 LINE_FAB = ('<a class="y-line-fab" href="' + LINE_URL + '" rel="noopener" aria-label="加入蘇菲餘白官方 LINE">'
             '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 5C12.1 5 2.5 12.8 2.5 22.4c0 8.6 7.6 15.8 17.9 17.2.7.2 1.7.5 1.9 1.1.2.6.1 1.4.1 1.9l-.3 1.8c-.1.6-.4 2.2 1.9 1.2 2.3-1 12.3-7.3 16.8-12.4 3.1-3.4 4.6-6.9 4.6-10.8C45.5 12.8 35.9 5 24 5z"/>'
             '<text x="24" y="26.6" text-anchor="middle" font-size="10" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#06C755">LINE</text></svg>'
-            '<span>加入 LINE</span></a>')
+            '<span>領必問清單</span></a>')
 
 
 # ---------------------------------------------------------------- 共用區塊
@@ -107,7 +107,7 @@ def header_block(p: str) -> str:
             f'<a class="m-hide" href="{p}faq.html">FAQ</a>'
             f'<a class="m-hide" href="{p}consult.html">諮詢</a></nav>'
             f'<button class="y-menu-btn" type="button" aria-expanded="false" aria-controls="y-nav">選單</button>'
-            f'<a class="nav-cta" href="{LINE_URL}" rel="noopener">加入 LINE</a></div>\n'
+            f'<a class="nav-cta" href="{LINE_URL}" rel="noopener">領必問清單</a></div>\n'
             f'    </header>')
 
 
@@ -1058,7 +1058,7 @@ def render_letters_index(metas: list[dict]) -> str:
             <h1>《蘇菲餘白》</h1>
             <p class="letter-dek">寫給醫美消費者的判斷力文章。每篇只拆一個問題：療程、預算、風險、診所話術，或進諮詢室前該問出口的那句話。</p>
             <div class="hero-actions">
-              <a class="button primary" href="{LINE_URL}" rel="noopener">加入官方 LINE</a>
+              <a class="button primary" href="{LINE_URL}" rel="noopener">免費領必問清單</a>
               <a class="button secondary" href="#letters">看全部 {n} 篇</a>
             </div>
           </div>
@@ -1369,7 +1369,7 @@ def render_home(metas: list[dict], shorts: list[dict] | None = None) -> str:
       <h2 id="band-t" class="lines reveal" style="--d:80ms"><span>把想做的療程，</span><span>先整理成問得出口的問題。</span></h2>
       <ul class="band-items reveal" style="--d:140ms"><li>療程期待校準</li><li>諮詢問題整理</li><li>文章與知識地圖</li></ul>
       <div class="cta-row reveal" style="--d:200ms">
-        <a class="btn btn-p" href="{LINE_URL}" rel="noopener">加入官方 LINE <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-p" href="{LINE_URL}" rel="noopener">免費領必問清單 <span class="arr" aria-hidden="true">→</span></a>
         <a class="txt-link" href="consult.html">查看諮詢方式</a>
       </div>
     </div>
