@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sophieyubai.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
 <image:image><image:loc>https://sophieyubai.com/assets/home/ha-1.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/ha-2.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/ha-3.webp</image:loc></image:image>
@@ -15,13 +15,13 @@
 <image:image><image:loc>https://sophieyubai.com/assets/home/why-plum.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/door.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/checklist.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261230-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_2026-12-22_642c289e.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261229-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261228-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W52/hero_gen_2026-12-23_94070dc4.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W52/hero_gen_20261227-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W52/2026-12-26-%E6%99%82%E4%BA%8B-%E8%84%82%E8%82%AA%E8%82%9D%E5%90%83%E9%A3%AF%E5%A4%AA%E5%BF%AB%E8%B5%B0%E8%B7%AF%E5%A4%AA%E6%85%A2.webp</image:loc></image:image>
-<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W52/hero_gen_2026-12-21_b57b6459.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/home/hero-plum.webp</image:loc></image:image>
 </url>
   <url>
@@ -80,8 +80,9 @@
 </url>
   <url>
     <loc>https://sophieyubai.com/letters/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
 <image:image><image:loc>https://sophieyubai.com/assets/sophie-lib/consult-listen-cup.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261230-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_2026-12-22_642c289e.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261229-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261228-daily.webp</image:loc></image:image>
@@ -1176,5 +1177,9 @@
   <url><loc>https://sophieyubai.com/letters/222-acne-extraction-fatigue-before-laser-20261230.html</loc><lastmod>2026-12-30</lastmod>
 <image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261230-daily.webp</image:loc></image:image>
 <image:image><image:loc>https://sophieyubai.com/assets/letter-diagrams/2026-W53/squeezed-pimples-or-tired-before-laser-treatment.webp</image:loc></image:image>
+</url>
+  <url><loc>https://sophieyubai.com/letters/223-dry-run-test-page-20261231.html</loc><lastmod>2026-12-31</lastmod>
+<image:image><image:loc>https://sophieyubai.com/assets/fanggezi-2026-W53/hero_gen_20261231-daily.webp</image:loc></image:image>
+<image:image><image:loc>https://sophieyubai.com/assets/letter-diagrams/2026-W53/medical-dispute-mediation-timeline-before-signing.webp</image:loc></image:image>
 </url>
 </urlset>
