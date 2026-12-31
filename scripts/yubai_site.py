@@ -1597,6 +1597,7 @@ def _llms_sections(repo: Path, out: list[str]) -> None:
     out.append(f"- [Instagram @sophie.beautylab]({IG_URL}): {BRAND}的 Instagram，拆解醫美儀器與療程")
     out.append(f"- [Facebook 粉絲專頁]({FB_PAGE}): {BRAND} Facebook 專頁")
     out.append(f"- [官方 LINE @371arhqu]({LINE_URL}): 諮詢前問題整理與清單領取")
+    section("諮詢前免費清單", [repo / "checklist-50.html"])
     section("好物清單", [repo / "picks.html"] + sorted((repo / "picks").glob("*.html")))
     section("關於與編輯查證原則", [repo / "about.html", repo / "faq.html", repo / "consult.html", repo / "help.html", repo / "letters" / "index.html"])
     out += [
