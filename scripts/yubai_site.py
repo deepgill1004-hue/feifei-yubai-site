@@ -2002,11 +2002,14 @@ def _cols_html(metas: list[dict], prefix: str) -> str:
     return '<p class="y-h">欄目導覽</p><div class="y-cols">' + "".join(cols) + "</div>"
 
 
+FACE_LAYERS = "臉的老化，是一層一層發生的：每一層找哪種療程"      # 五個療程頁的延伸文章第一條（總PM 2027-01-01）
+
+
 def topic_aeo_block(label: str, metas: list[dict]) -> str:
     mine = sorted((a for a in metas if label in a["cats"]), key=lambda a: (-a["cats"][label], -int(a["issue"])))[:4]
     rel = ""
     if mine:
-        rel = ('<p class="y-h">這個主題的延伸文章</p><ul class="y-list">'
+        rel = ('<p class="y-h">這個主題的延伸文章</p><ul class="y-list">' + _li("face-aging-layers.html", FACE_LAYERS)
                + "".join(_li(f"../letters/{a['file']}", a["title"], f"<small>No.{a['issue']}</small>") for a in mine) + "</ul>")
     return ('<!--yubai:aeo-->\n      <section class="section y-topic-more"><div class="section-inner">' + rel
             + _cols_html(metas, "../") + '<p class="y-all"><a href="../letters/">看全部文章 →</a></p></div></section>\n      <!--/yubai:aeo-->')
