@@ -446,6 +446,9 @@ def topic_ld(text: str, page_path: Path, root: Path) -> list[dict]:
         page_obj["description"] = desc
     if img:
         page_obj["image"] = img
+    pub = _meta_content(text, "property", "article:published_time")[:10]
+    if pub:
+        page_obj["datePublished"] = ld_datetime(pub)
     lm = _sitemap_lastmod(root, url)
     if lm:
         page_obj["dateModified"] = ld_datetime(lm)
